@@ -691,16 +691,15 @@
     }
 
     .modal-close {
-      background: none;
       border: 1px solid var(--border-color);
       color: var(--navy-deep);
+      background: #ffffff;
       width: 32px;
       height: 32px;
       border-radius: 3px;
       font-size: 18px;
       line-height: 1;
       cursor: pointer;
-      background: #ffffff;
     }
 
     .modal-close:hover {
@@ -1095,8 +1094,8 @@
               <h4>工廠實地核驗與產線查核</h4>
               <p>核對營業執照與實際生產設備，降低空殼貿易商與轉包風險。</p>
               <div class="proof-actions">
-                <button class="link-btn" onclick="openImageModal('images/proof-01.jpg', '工廠實地核驗與產線查核')">放大查看</button>
-                <button class="link-btn" onclick="openCaseDoc('cases/paper.md', '紙品與辦公耗材案例')">查看相關案例</button>
+                <button type="button" class="link-btn" onclick="openImageModal('images/proof-01.jpg', '工廠實地核驗與產線查核')">放大查看</button>
+                <button type="button" class="link-btn" onclick="openCaseDoc('cases/paper.md', '紙品與辦公耗材案例')">查看相關案例</button>
               </div>
             </div>
           </div>
@@ -1114,8 +1113,8 @@
               <h4>出貨前品檢與設備狀態測試</h4>
               <p>核對規格、克重、型號相容性與功能測試，尾款放行前把關品質。</p>
               <div class="proof-actions">
-                <button class="link-btn" onclick="openImageModal('images/proof-02.jpg', '出貨前品檢與設備狀態測試')">放大查看</button>
-                <button class="link-btn" onclick="openCaseDoc('cases/copiers.md', '設備、零組件與工程案例')">查看相關案例</button>
+                <button type="button" class="link-btn" onclick="openImageModal('images/proof-02.jpg', '出貨前品檢與設備狀態測試')">放大查看</button>
+                <button type="button" class="link-btn" onclick="openCaseDoc('cases/copiers.md', '設備、零組件與工程案例')">查看相關案例</button>
               </div>
             </div>
           </div>
@@ -1133,8 +1132,8 @@
               <h4>裝櫃監控與跨境出貨協調</h4>
               <p>追蹤包裝防潮、櫃內排載與單證核對，確保整櫃與多品類順利發運。</p>
               <div class="proof-actions">
-                <button class="link-btn" onclick="openImageModal('images/proof-03.jpg', '裝櫃監控與跨境出貨協調')">放大查看</button>
-                <button class="link-btn" onclick="openCaseDoc('cases/electrical.md', '建材與電氣設備案例')">查看相關案例</button>
+                <button type="button" class="link-btn" onclick="openImageModal('images/proof-03.jpg', '裝櫃監控與跨境出貨協調')">放大查看</button>
+                <button type="button" class="link-btn" onclick="openCaseDoc('cases/electrical.md', '建材與電氣設備案例')">查看相關案例</button>
               </div>
             </div>
           </div>
@@ -1223,10 +1222,10 @@
         </div>
 
         <div class="filter-bar" role="group" aria-label="品類篩選">
-          <button class="filter-chip active" data-filter="all" onclick="filterCases('all', this)">全部品類</button>
-          <button class="filter-chip" data-filter="paper" onclick="filterCases('paper', this)">紙品與辦公耗材</button>
-          <button class="filter-chip" data-filter="equip" onclick="filterCases('equip', this)">設備、零組件與工程</button>
-          <button class="filter-chip" data-filter="materials" onclick="filterCases('materials', this)">原料與其他品類</button>
+          <button type="button" class="filter-chip active" data-filter="all" onclick="filterCases('all', this)">全部品類</button>
+          <button type="button" class="filter-chip" data-filter="paper" onclick="filterCases('paper', this)">紙品與辦公耗材</button>
+          <button type="button" class="filter-chip" data-filter="equip" onclick="filterCases('equip', this)">設備、零組件與工程</button>
+          <button type="button" class="filter-chip" data-filter="materials" onclick="filterCases('materials', this)">原料與其他品類</button>
         </div>
 
         <div class="table-wrap">
@@ -1245,7 +1244,7 @@
                 <td>影印紙、特種用紙、商業印刷用紙與標籤料</td>
                 <td>關注克重、捲筒／平張規格、包裝防潮與整櫃裝載率，核對廠家交期與出口單證。</td>
                 <td>
-                  <button class="btn-case" onclick="openCaseDoc('cases/paper.md', '紙品與辦公耗材案例')">查看案例</button>
+                  <button type="button" class="btn-case" onclick="openCaseDoc('cases/paper.md', '紙品與辦公耗材案例')">查看案例</button>
                 </td>
               </tr>
               <tr data-category="equip">
@@ -1254,8 +1253,8 @@
                 <td>重視型號相容性、測試狀態與供應鏈真實性；針對老舊型號或高單價設備需先確認可行性與驗機流程。</td>
                 <td>
                   <div style="display:flex; flex-direction:column; gap:6px;">
-                    <button class="btn-case" onclick="openCaseDoc('cases/copiers.md', '設備與整機檢測案例')">整機／設備案例</button>
-                    <button class="btn-case" onclick="openCaseDoc('cases/electrical.md', '機電與建築材料案例')">機電／建材案例</button>
+                    <button type="button" class="btn-case" onclick="openCaseDoc('cases/copiers.md', '設備與整機檢測案例')">整機／設備案例</button>
+                    <button type="button" class="btn-case" onclick="openCaseDoc('cases/electrical.md', '機電與建築材料案例')">機電／建材案例</button>
                   </div>
                 </td>
               </tr>
@@ -1264,7 +1263,7 @@
                 <td>化妝品原料、服裝庫存、商用電子產品</td>
                 <td>先做市場與廠家核查、樣品／規格確認與報價透明對齊，再安排後續打樣或大貨採購。</td>
                 <td>
-                  <button class="btn-case" onclick="openCaseDoc('cases/cosmetics.md', '原料與其他品類案例')">查看案例</button>
+                  <button type="button" class="btn-case" onclick="openCaseDoc('cases/cosmetics.md', '原料與其他品類案例')">查看案例</button>
                 </td>
               </tr>
             </tbody>
@@ -1351,7 +1350,7 @@
     <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <div class="modal-header">
         <div id="modalTitle" class="modal-title">Case Details</div>
-        <button class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
+        <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
       </div>
       <div id="modalBody" class="modal-body"></div>
     </div>
@@ -1659,6 +1658,7 @@
       const modal = document.getElementById('infoModal');
       const modalTitle = document.getElementById('modalTitle');
       const modalBody = document.getElementById('modalBody');
+      if (!modal || !modalTitle || !modalBody) return;
 
       modalTitle.textContent = title || docPath;
       modalBody.innerHTML = `<p>正在讀取 <code>${escapeHtml(docPath)}</code>...</p>`;
@@ -1679,11 +1679,10 @@
       }
     }
 
-function openImageModal(imgPath, title) {
+    function openImageModal(imgPath, title) {
       const modal = document.getElementById('infoModal');
       const modalTitle = document.getElementById('modalTitle');
       const modalBody = document.getElementById('modalBody');
-
       if (!modal || !modalTitle || !modalBody) return;
 
       modalTitle.textContent = title || '';

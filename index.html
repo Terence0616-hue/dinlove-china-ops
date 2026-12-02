@@ -1679,21 +1679,29 @@
       }
     }
 
-    function openImageModal(imgPath, title) {
+function openImageModal(imgPath, title) {
       const modal = document.getElementById('infoModal');
       const modalTitle = document.getElementById('modalTitle');
       const modalBody = document.getElementById('modalBody');
 
-      modalTitle.textContent = title || imgPath;
+      if (!modal || !modalTitle || !modalBody) return;
+
+      modalTitle.textContent = title || '';
       modalBody.innerHTML = `
         <img
           src="${escapeHtml(imgPath)}"
           alt="${escapeHtml(title)}"
-          style="display:block; width:100%; max-height:62vh; min-height:240px; object-fit:contain; background:#f8fafc; margin:0 auto; border-radius:3px;"
+          style="display:block; width:100%; max-height:70vh; min-height:240px; object-fit:contain; background:#f8fafc; margin:0 auto; border-radius:3px;"
         />
-        <p style="margin-top:10px; font-size:13px; color:#5b6777; text-align:center;">檔案路徑：<code>${escapeHtml(imgPath)}</code></p>
       `;
       modal.classList.add('open');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('infoModal');
+      if (modal) {
+        modal.classList.remove('open');
+      }
     }
 
     function handleBackdropClick(e) {
@@ -1703,7 +1711,9 @@
     }
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeModal();
+      if (e.key === 'Escape') {
+        closeModal();
+      }
     });
   </script>
 </body>

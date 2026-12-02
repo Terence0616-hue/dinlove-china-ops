@@ -431,6 +431,112 @@
       margin-bottom: 7px;
     }
 
+    /* Field Proof / Business Confidence Photos */
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-bottom: 20px;
+    }
+
+    .proof-card {
+      border: 1px solid var(--border-color);
+      border-top: 3px solid var(--gold-accent);
+      background: #ffffff;
+      border-radius: 3px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+
+    .proof-card:hover {
+      box-shadow: 0 8px 20px rgba(15, 37, 55, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .proof-img-wrap {
+      position: relative;
+      width: 100%;
+      height: 195px;
+      background: #eef2f6;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .proof-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .proof-placeholder {
+      display: none;
+      width: 100%;
+      height: 100%;
+      padding: 16px;
+      text-align: center;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    }
+
+    .proof-img-wrap.is-missing img {
+      display: none;
+    }
+
+    .proof-img-wrap.is-missing .proof-placeholder {
+      display: flex;
+    }
+
+    .proof-body {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-grow: 1;
+    }
+
+    .proof-body h4 {
+      font-size: 15.5px;
+      color: var(--navy-deep);
+      font-weight: 700;
+    }
+
+    .proof-body p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      flex-grow: 1;
+    }
+
+    .proof-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .link-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy-mid);
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .link-btn:hover {
+      color: var(--gold-hover);
+    }
+
     .badge-tag {
       display: inline-block;
       background: var(--gold-soft);
@@ -511,745 +617,4 @@
 
     th {
       background: var(--bg-light);
-      font-weight: 700;
-      font-size: 13px;
-      color: var(--navy-deep);
-    }
-
-    tr:last-child td {
-      border-bottom: none;
-    }
-
-    /* Inquiry Form */
-    .inquiry-box {
-      background: var(--bg-light);
-      border: 1px solid var(--border-color);
-      border-top: 3px solid var(--gold-accent);
-      padding: 28px;
-    }
-
-    .inquiry-box h3 {
-      color: var(--navy-deep);
-      font-size: 18px;
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-      margin-top: 16px;
-    }
-
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .form-group.full {
-      grid-column: 1 / -1;
-    }
-
-    .form-group label {
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--navy-deep);
-    }
-
-    .form-group input, .form-group select, .form-group textarea {
-      padding: 10px 12px;
-      border: 1px solid #cbd5e1;
-      background: #fff;
-      font-size: 14px;
-      border-radius: 2px;
-    }
-
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
-      outline: none;
-      border-color: var(--navy-mid);
-    }
-
-    .btn-submit {
-      background: var(--navy-deep);
-      color: #fde047;
-      border: 1px solid var(--gold-accent);
-      padding: 12px 28px;
-      font-size: 14.5px;
-      font-weight: 700;
-      cursor: pointer;
-      margin-top: 12px;
-      transition: background 0.2s, color 0.2s;
-    }
-
-    .btn-submit:hover {
-      background: var(--gold-accent);
-      color: var(--navy-deep);
-    }
-
-    /* Right-Side Floating Quick Contact Bar */
-    .floating-bar {
-      position: fixed;
-      right: 0;
-      top: 38%;
-      z-index: 999;
-      display: flex;
-      flex-direction: column;
-      box-shadow: -2px 2px 12px rgba(15, 37, 55, 0.18);
-      border-left: 2px solid var(--gold-accent);
-    }
-
-    .float-btn {
-      width: 44px;
-      height: 44px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #fff;
-      font-size: 17px;
-      cursor: pointer;
-      position: relative;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .float-btn:hover {
-      filter: brightness(1.12);
-    }
-
-    .float-btn .tooltip {
-      display: none;
-      position: absolute;
-      right: 46px;
-      background: var(--navy-deep);
-      color: #fde047;
-      border: 1px solid var(--gold-accent);
-      padding: 6px 12px;
-      font-size: 12.5px;
-      white-space: nowrap;
-      border-radius: 3px;
-    }
-
-    .float-btn:hover .tooltip {
-      display: block;
-    }
-
-    .fb-email { background: var(--navy-deep); }
-    .fb-wechat { background: #1e4620; }
-    .fb-whatsapp { background: #128c7e; }
-    .fb-phone { background: var(--navy-mid); }
-    .fb-top { background: var(--slate-dark); }
-
-    /* Footer */
-    footer {
-      background: var(--navy-deep);
-      color: #cbd5e1;
-      padding: 36px 0 24px;
-      font-size: 13.5px;
-      border-top: 4px solid var(--gold-accent);
-    }
-
-    .footer-grid {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 24px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .footer-bottom {
-      padding-top: 16px;
-      text-align: center;
-      font-size: 12.5px;
-      color: #94a3b8;
-    }
-
-    @media (max-width: 900px) {
-      .split-grid, .cards-3, .service-grid, .form-grid {
-        grid-template-columns: 1fr;
-      }
-      .angled-nav {
-        clip-path: none;
-        width: 100%;
-      }
-    }
-  </style>
-</head>
-<body>
-
-  <!-- Top Utility Bar -->
-  <div class="top-bar">
-    <div class="container">
-      <div class="top-notice" data-i18n="top_notice">
-        CHINA INTELLIGENCE + CHINA EXECUTION ｜ Independent Supplier Verification & Supply Chain Risk Control
-      </div>
-      <div class="lang-switch">
-        <button class="lang-btn active" onclick="setLang('en', this)">English</button>
-        <span class="lang-sep">|</span>
-        <button class="lang-btn" onclick="setLang('zh_tw', this)">繁體中文</button>
-        <span class="lang-sep">|</span>
-        <button class="lang-btn" onclick="setLang('zh_cn', this)">简体中文</button>
-        <span class="lang-sep">|</span>
-        <button class="lang-btn" onclick="setLang('es', this)">Español</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Brand Header -->
-  <header class="brand-header">
-    <div class="container">
-      <div class="brand-left">
-        <div class="logo-box">
-          <div class="logo-mark">DA</div>
-          <div class="logo-text">
-            <span class="logo-title">DINLOVE CHINA</span>
-            <span class="logo-sub">Operations & Risk Control</span>
-          </div>
-        </div>
-        <div class="brand-tagline" data-i18n="tagline">
-          Your trusted external operations & verification team in China — preventing supplier fraud, enforcing quality standards, and securing cross-border deliveries.
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Angled Executive Navigation & Search Bar -->
-  <div class="nav-wrapper">
-    <div class="container">
-      <div class="nav-bar-row">
-        <nav class="angled-nav" aria-label="Primary Tabs">
-          <ul class="nav-list">
-            <li class="nav-item"><button class="nav-btn active" onclick="switchTab('home', this)" data-i18n="nav_home">Home</button></li>
-            <li class="nav-item"><button class="nav-btn" onclick="switchTab('services', this)" data-i18n="nav_services">Risk Control & QC</button></li>
-            <li class="nav-item"><button class="nav-btn" onclick="switchTab('products', this)" data-i18n="nav_sourcing">OEM & Sourcing</button></li>
-            <li class="nav-item"><button class="nav-btn" onclick="switchTab('matrix', this)" data-i18n="nav_matrix">Project Matrix</button></li>
-            <li class="nav-item"><button class="nav-btn" onclick="switchTab('faq', this)" data-i18n="nav_faq">FAQ</button></li>
-            <li class="nav-item"><button class="nav-btn" onclick="switchTab('contact', this)" data-i18n="nav_contact">Contact Us</button></li>
-          </ul>
-        </nav>
-        <div class="search-box">
-          <input type="text" id="searchInput" placeholder="Search audit, QC, OEM, matrix..." onkeyup="handleSearch(event)" />
-          <button onclick="triggerSearch()">🔍</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Executive Sub-Hero Banner -->
-  <section class="hero-strip">
-    <div class="container">
-      <span class="hero-badge" data-i18n="hero_badge">GREATER BAY AREA · ZHONGSHAN, CHINA</span>
-      <h1 data-i18n="hero_title">Your Boots-on-the-Ground Operations & Risk Control Team in China</h1>
-      <p data-i18n="hero_sub">
-        Based in Zhongshan, Guangdong (Greater Bay Area), we verify genuine manufacturers, inspect shipments before balance release, and support reliable cross-border procurement and delivery.
-      </p>
-    </div>
-  </section>
-
-  <!-- Breadcrumb Bar -->
-  <div class="breadcrumb-bar">
-    <div class="container">
-      <span data-i18n="bread_prefix">Current Location:</span> Home &raquo; <span id="breadcrumbCurrent">Home & Contact</span>
-    </div>
-  </div>
-
-  <!-- Main Content -->
-  <main class="main-section">
-    <div class="container">
-
-      <!-- TAB 1: HOME -->
-      <div id="tab-home" class="tab-panel active">
-        <div class="split-grid">
-          <div class="pitch-box">
-            <h2 data-i18n="pitch_heading">
-              Partner With Your <span class="highlight">China Execution Team</span> Today
-            </h2>
-            <p data-i18n="pitch_p1">
-              Whether you are an overseas SME owner, engineering firm, importer, or project buyer, sourcing from China without reliable local oversight exposes you to shell trading companies, material substitution, and costly delays.
-            </p>
-            <p data-i18n="pitch_p2">
-              We are not a commission-only middleman. Based in Zhongshan, Guangdong (Greater Bay Area), we deliver disciplined factory verification, pre-shipment QC, and monthly external operations management.
-            </p>
-          </div>
-
-          <div class="cards-3">
-            <div class="info-card">
-              <h3>WeChat / Direct ID</h3>
-              <div class="value">21004498</div>
-              <div class="sub-note">Zhongshan, Guangdong, China</div>
-            </div>
-            <div class="info-card">
-              <h3>Phone / WhatsApp</h3>
-              <div class="value">+86 186 7616 5700</div>
-              <div class="sub-note">English / Cantonese / Mandarin</div>
-            </div>
-            <div class="info-card">
-              <h3>Direct Email</h3>
-              <div class="value">wzt0328@gmail.com</div>
-              <div class="sub-note">24-Hour Executive Response</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="section-header">
-          <h3 data-i18n="sec_services_title">Three Pillars of Our China External Team</h3>
-          <p data-i18n="sec_services_sub">Transparent, fixed-scope execution designed to protect your capital and supply chain.</p>
-        </div>
-
-        <div class="service-grid">
-          <div class="service-card">
-            <span class="badge-tag">PILLAR 01 · RISK FILTER</span>
-            <h4>On-Site Factory & Supplier Audit</h4>
-            <ul>
-              <li>Verify real manufacturing license vs. shell trading company</li>
-              <li>Unedited live video walkthrough of production lines & warehouse</li>
-              <li>Capacity, compliance, and historical export verification</li>
-              <li>Written risk assessment report within 48 hours of site visit</li>
-            </ul>
-          </div>
-          <div class="service-card">
-            <span class="badge-tag">PILLAR 02 · QUALITY CONTROL</span>
-            <h4>Pre-Shipment QC & Container Loading</h4>
-            <ul>
-              <li>Strict AQL sampling & functional hardware/material testing</li>
-              <li>Packaging, barcode, and destination compliance verification</li>
-              <li>Full supervision of 20GP / 40HQ container loading & sealing</li>
-              <li>Stop defective goods before you release final balance payment</li>
-            </ul>
-          </div>
-          <div class="service-card">
-            <span class="badge-tag">PILLAR 03 · RETAINER TEAM</span>
-            <h4>Monthly China Operations Partner</h4>
-            <ul>
-              <li>Dedicated external team managing multiple Chinese suppliers</li>
-              <li>Price benchmarking, sample consolidation & direct negotiation</li>
-              <li>Urgent dispute resolution & local compliance/customs liaison</li>
-              <li>Fraction of the cost of hiring an expat manager in China</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- TAB 2: CORE SERVICES -->
-      <div id="tab-services" class="tab-panel">
-        <div class="section-header">
-          <h3>Standardized Service Packages & Scope</h3>
-          <p>Clear deliverables with zero hidden markups on factory pricing.</p>
-        </div>
-        <div class="callout-box">
-          <strong>合作邊界說明（Collaboration Scope）：</strong>我們提供的是<strong>供應鏈尋源、工廠核查、議價對接、品管驗貨與出貨協調服務</strong>，不以單純「零配件現貨零售商」自居；特殊規格、老舊機型或特定料號會事先說明可行性與風險，維持透明合作機制。
-        </div>
-        <div class="service-grid">
-          <div class="service-card">
-            <span class="badge-tag">SINGLE AUDIT</span>
-            <h4>Supplier Background & Site Verification</h4>
-            <ul>
-              <li><strong>Ideal for:</strong> Before wiring deposits to a new Chinese supplier</li>
-              <li><strong>Deliverables:</strong> Corporate registration check, on-site factory video/photos, production capacity audit</li>
-              <li><strong>Coverage:</strong> Pearl River Delta (Zhongshan, Shenzhen, Guangzhou, Dongguan, Foshan) & nationwide</li>
-            </ul>
-          </div>
-          <div class="service-card">
-            <span class="badge-tag">ORDER SUPERVISION</span>
-            <h4>Production Follow-Up & QC Inspection</h4>
-            <ul>
-              <li><strong>Ideal for:</strong> OEM orders, custom parts, electrical/mechanical goods & paper/packaging</li>
-              <li><strong>Deliverables:</strong> Mid-production check, pre-shipment defect inspection, container loading supervision</li>
-              <li><strong>Result:</strong> Eliminates wrong specs, short-shipments, and transit damage</li>
-            </ul>
-          </div>
-          <div class="service-card">
-            <span class="badge-tag">MONTHLY RETAINER</span>
-            <h4>External China Procurement & Compliance Office</h4>
-            <ul>
-              <li><strong>Ideal for:</strong> Foreign engineering firms & SMEs with ongoing China manufacturing</li>
-              <li><strong>Deliverables:</strong> Weekly supplier tracking, local accounting/tax liaison, sample testing, logistics consolidation</li>
-              <li><strong>Advantage:</strong> Direct factory pricing passed 100% transparently to you</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- TAB 3: OEM & SOURCING -->
-      <div id="tab-products" class="tab-panel">
-        <div class="section-header">
-          <h3>Verified Supply Chain Categories & Localized OEM</h3>
-          <p>We do not hold speculative inventory—we connect you directly with audited manufacturers and manage custom packaging/OEM.</p>
-        </div>
-        <div class="service-grid">
-          <div class="service-card">
-            <h4>Office Paper & Commercial Printing</h4>
-            <ul>
-              <li>70gsm / 80gsm A4 Copy Paper (OEM Branded Cartons)</li>
-              <li>Offset paper, NCR carbonless paper, thermal rolls & labels</li>
-              <li>Mixed 20GP container consolidation for island & regional distributors</li>
-            </ul>
-          </div>
-          <div class="service-card">
-            <h4>Electrical, Hardware & Smart Access</h4>
-            <ul>
-              <li>Switches, sockets, PVC conduits & construction electrical supplies</li>
-              <li>Smart locks, automated gate motors & electronic assemblies</li>
-              <li>CE / FCC / EMC pre-compliance factory coordination</li>
-            </ul>
-          </div>
-          <div class="service-card">
-            <h4>Custom Packaging & Export Localization</h4>
-            <ul>
-              <li>Redesigning Chinese factory products for target market aesthetics</li>
-              <li>Multi-language manuals, compliance labeling & retail-ready boxes</li>
-              <li>Apparel stocklots & consumer goods quality sorting</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- TAB 4: PROJECT MATRIX -->
-      <div id="tab-matrix" class="tab-panel">
-        <div class="section-header">
-          <h3>跨品類採購與實務專案總覽（Category & Project Matrix）</h3>
-          <p>透過下方標籤篩選各類採購與實務執行重點。</p>
-        </div>
-
-        <div class="filter-bar" role="group" aria-label="品類篩選">
-          <button class="filter-chip active" data-filter="all" onclick="filterCases('all', this)">全部品類</button>
-          <button class="filter-chip" data-filter="paper" onclick="filterCases('paper', this)">紙品與辦公耗材</button>
-          <button class="filter-chip" data-filter="equip" onclick="filterCases('equip', this)">設備、零組件與工程</button>
-          <button class="filter-chip" data-filter="materials" onclick="filterCases('materials', this)">原料與其他品類</button>
-        </div>
-
-        <div class="table-wrap">
-          <table id="cases-table">
-            <thead>
-              <tr>
-                <th style="width:22%;">品類分類</th>
-                <th style="width:28%;">代表品項／方向</th>
-                <th style="width:50%;">執行重點與注意事項</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr data-category="paper">
-                <td><span class="badge-tag">紙品與辦公耗材</span></td>
-                <td>影印紙、特種用紙、商業印刷用紙與標籤料</td>
-                <td>關注克重、捲筒／平張規格、包裝防潮與整櫃裝載率，核對廠家交期與出口單證。</td>
-              </tr>
-              <tr data-category="equip">
-                <td><span class="badge-tag teal">設備、零組件與工程</span></td>
-                <td>辦公設備、控制板、伺服器硬體、機電與建築材料</td>
-                <td>重視型號相容性、測試狀態與供應鏈真實性；針對老舊型號或高單價設備需先確認可行性與驗機流程。</td>
-              </tr>
-              <tr data-category="materials">
-                <td><span class="badge-tag">原料與其他品類</span></td>
-                <td>化妝品原料、服裝庫存、商用電子產品</td>
-                <td>先做市場與廠家核查、樣品／規格確認與報價透明對齊，再安排後續打樣或大貨採購。</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- TAB 5: FAQ -->
-      <div id="tab-faq" class="tab-panel">
-        <div class="section-header">
-          <h3>Frequently Asked Questions</h3>
-          <p>How we protect overseas buyers and engineering partners</p>
-        </div>
-        <div class="service-grid" style="grid-template-columns: 1fr;">
-          <div class="service-card">
-            <h4>Q1: Are you a trading company that marks up factory prices?</h4>
-            <p style="font-size:14px; color:#475569;">No. We operate as your independent external operations and risk-control team. You pay factories directly (or under transparent cost-plus agreements), and we charge a clear service or retainer fee for verification, QC, and management.</p>
-          </div>
-          <div class="service-card">
-            <h4>Q2: Can you inspect a factory I already found on Alibaba or 1688?</h4>
-            <p style="font-size:14px; color:#475569;">Yes. Before you wire a 30% deposit, we visit the physical address, verify their business license, check actual production equipment, and send you an unedited video and written audit report.</p>
-          </div>
-          <div class="service-card">
-            <h4>Q3: Which languages do you work in?</h4>
-            <p style="font-size:14px; color:#475569;">We communicate fluently in English, Cantonese, and Mandarin, eliminating misunderstandings between overseas executives and local Chinese factory engineers.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- TAB 6: CONTACT US -->
-      <div id="tab-contact" class="tab-panel">
-        <div class="split-grid">
-          <div class="pitch-box">
-            <h2>Send Us Your <span class="highlight">China Requirement</span></h2>
-            <p>
-              Tell us what product you are sourcing, which supplier you need audited, or what supply chain bottleneck you are facing in China. We respond within 24 hours.
-            </p>
-            <p><strong>Direct WhatsApp / Tel:</strong> +86 186 7616 5700</p>
-            <p><strong>Email:</strong> wzt0328@gmail.com</p>
-            <p><strong>Base:</strong> Zhongshan, Guangdong, China (Greater Bay Area)</p>
-          </div>
-
-          <div class="inquiry-box">
-            <h3>Confidential Project Inquiry</h3>
-            <form onsubmit="submitInquiry(event)">
-              <div class="form-grid">
-                <div class="form-group">
-                  <label>Your Name / Company *</label>
-                  <input type="text" id="inqName" required placeholder="e.g. John Smith / ABC Engineering" />
-                </div>
-                <div class="form-group">
-                  <label>WhatsApp or Email *</label>
-                  <input type="text" id="inqContact" required placeholder="e.g. +1 555-0199 / name@company.com" />
-                </div>
-                <div class="form-group">
-                  <label>Service Needed</label>
-                  <select id="inqService">
-                    <option>On-Site Factory / Supplier Audit</option>
-                    <option>Pre-Shipment Quality Control (QC)</option>
-                    <option>Monthly China External Operations Team</option>
-                    <option>OEM Packaging & Product Sourcing</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label>Target Country / Region</label>
-                  <input type="text" id="inqCountry" placeholder="e.g. USA, Canada, Australia, Vanuatu, Malaysia" />
-                </div>
-                <div class="form-group full">
-                  <label>Project Details / Supplier Location</label>
-                  <textarea id="inqMsg" rows="4" placeholder="Briefly describe your product, supplier city, or timeline..."></textarea>
-                </div>
-              </div>
-              <button type="submit" class="btn-submit">Send Inquiry via Email</button>
-            </form>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </main>
-
-  <!-- Right-Side Floating Quick Contact Bar -->
-  <div class="floating-bar">
-    <a href="mailto:wzt0328@gmail.com" class="float-btn fb-email" title="Email">
-      ✉
-      <span class="tooltip">Email: wzt0328@gmail.com</span>
-    </a>
-    <div class="float-btn fb-wechat" onclick="alert('WeChat ID: 21004498
-Phone: +86 186 7616 5700')">
-      💬
-      <span class="tooltip">WeChat: 21004498</span>
-    </div>
-    <a href="https://wa.me/8618676165700" target="_blank" class="float-btn fb-whatsapp">
-      📱
-      <span class="tooltip">WhatsApp: +86 186 7616 5700</span>
-    </a>
-    <a href="tel:+8618676165700" class="float-btn fb-phone">
-      ☎
-      <span class="tooltip">Call: +86 186 7616 5700</span>
-    </a>
-    <div class="float-btn fb-top" onclick="window.scrollTo({top:0, behavior:'smooth'})">
-      ▲
-      <span class="tooltip">Back to Top</span>
-    </div>
-  </div>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <strong style="color:#fde047; font-size:16px; letter-spacing:0.5px;">DINLOVE CHINA OPERATIONS</strong>
-          <p style="margin-top:6px; max-width:460px; color:#cbd5e1;">
-            Independent China Supplier Verification, Quality Control & Cross-Border Execution Partner. Serving global SMEs and engineering firms from Zhongshan, Guangdong.
-          </p>
-        </div>
-        <div>
-          <p><strong style="color:#fde047;">Direct Executive Contact</strong></p>
-          <p style="margin-top:6px;">WhatsApp / Mobile: +86 186 7616 5700</p>
-          <p>Email: wzt0328@gmail.com</p>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        &copy; 2026 Zhongshan Dinlove Information Technology Co., Ltd. All Rights Reserved.
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    const tabNames = {
-      home: "Home & Contact",
-      services: "Risk Control & QC",
-      products: "OEM & Sourcing",
-      matrix: "Project Matrix",
-      faq: "FAQ",
-      contact: "Contact Us"
-    };
-
-    const tabOrder = ["home", "services", "products", "matrix", "faq", "contact"];
-
-    function switchTab(tabId, btnElement) {
-      if (!tabNames[tabId]) return;
-      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-      const targetPanel = document.getElementById('tab-' + tabId);
-      if (targetPanel) {
-        targetPanel.classList.add('active');
-      }
-
-      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
-      if (btnElement) {
-        btnElement.classList.add('active');
-      } else {
-        const idx = tabOrder.indexOf(tabId);
-        const navBtns = document.querySelectorAll('.nav-btn');
-        if (idx >= 0 && navBtns[idx]) navBtns[idx].classList.add('active');
-      }
-      document.getElementById('breadcrumbCurrent').innerText = tabNames[tabId] || "Home";
-
-      const newHash = '#tab-' + tabId;
-      if (window.location.hash !== newHash) {
-        history.replaceState(null, '', newHash);
-      }
-    }
-
-    function filterCases(category, chipEl) {
-      document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
-      if (chipEl) chipEl.classList.add('active');
-
-      document.querySelectorAll('#cases-table tbody tr').forEach(row => {
-        const match = category === 'all' || row.getAttribute('data-category') === category;
-        row.style.display = match ? '' : 'none';
-      });
-    }
-
-    function triggerSearch() {
-      const q = document.getElementById('searchInput').value.toLowerCase().trim();
-      if (!q) return;
-      if (q.includes('matrix') || q.includes('paper') || q.includes('紙') || q.includes('專案') || q.includes('品類')) {
-        switchTab('matrix');
-      } else if (q.includes('oem') || q.includes('product') || q.includes('包裝')) {
-        switchTab('products');
-      } else if (q.includes('qc') || q.includes('audit') || q.includes('驗廠') || q.includes('service')) {
-        switchTab('services');
-      } else {
-        switchTab('contact');
-      }
-    }
-
-    function handleSearch(e) {
-      if (e.key === 'Enter') triggerSearch();
-    }
-
-    function submitInquiry(e) {
-      e.preventDefault();
-      const name = document.getElementById('inqName').value;
-      const contact = document.getElementById('inqContact').value;
-      const service = document.getElementById('inqService').value;
-      const country = document.getElementById('inqCountry').value;
-      const msg = document.getElementById('inqMsg').value;
-
-      const subject = encodeURIComponent(`[China Ops Inquiry] ${service} - ${name}`);
-      const body = encodeURIComponent(
-        `Name/Company: ${name}
-Contact: ${contact}
-Service: ${service}
-Country: ${country}
-
-Details:
-${msg}`
-      );
-      window.location.href = `mailto:wzt0328@gmail.com?subject=${subject}&body=${body}`;
-    }
-
-    const i18n = {
-      en: {
-        top_notice: "CHINA INTELLIGENCE + CHINA EXECUTION ｜ Independent Supplier Verification & Supply Chain Risk Control",
-        tagline: "Your trusted external operations & verification team in China — preventing supplier fraud, enforcing quality standards, and securing cross-border deliveries.",
-        nav_home: "Home",
-        nav_services: "Risk Control & QC",
-        nav_sourcing: "OEM & Sourcing",
-        nav_matrix: "Project Matrix",
-        nav_faq: "FAQ",
-        nav_contact: "Contact Us",
-        hero_badge: "GREATER BAY AREA · ZHONGSHAN, CHINA",
-        hero_title: "Your Boots-on-the-Ground Operations & Risk Control Team in China",
-        hero_sub: "Based in Zhongshan, Guangdong (Greater Bay Area), we verify genuine manufacturers, inspect shipments before balance release, and support reliable cross-border procurement and delivery.",
-        bread_prefix: "Current Location:",
-        pitch_heading: "Partner With Your <span class='highlight'>China Execution Team</span> Today",
-        pitch_p1: "Whether you are an overseas SME owner, engineering firm, importer, or project buyer, sourcing from China without reliable local oversight exposes you to shell trading companies, material substitution, and costly delays.",
-        pitch_p2: "We are not a commission-only middleman. Based in Zhongshan, Guangdong (Greater Bay Area), we deliver disciplined factory verification, pre-shipment QC, and monthly external operations management.",
-        sec_services_title: "Three Pillars of Our China External Team",
-        sec_services_sub: "Transparent, fixed-scope execution designed to protect your capital and supply chain."
-      },
-      zh_tw: {
-        top_notice: "中國商業情報 ＋ 中國實地執行 ｜ 獨立供應商核查、品質監督與跨境風險控制",
-        tagline: "您在中國值得信賴的外部營運與風控團隊 — 杜絕虛假貿易商、嚴控產品質量、保障準時交付。",
-        nav_home: "首頁",
-        nav_services: "核心風控與QC",
-        nav_sourcing: "OEM與供應鏈",
-        nav_matrix: "品類專案看板",
-        nav_faq: "常見問題",
-        nav_contact: "聯繫我們",
-        hero_badge: "粵港澳大灣區核心 · 廣東中山",
-        hero_title: "您在中國的實地營運與供應鏈風控外部團隊",
-        hero_sub: "立足廣東中山（粵港澳大灣區核心），實地核查工廠真偽、發貨前嚴格品控，支援穩健的跨境採購與交付。",
-        bread_prefix: "當前所在位置：",
-        pitch_heading: "立即與您的 <span class='highlight'>中國實地執行團隊</span> 建立合作",
-        pitch_p1: "無論您是海外中小企業主、工程技術公司、進口商還是項目採購方，在缺乏可靠本地監督的情況下對華採購，極易面臨皮包公司欺詐、偷換材料及交期延誤風險。",
-        pitch_p2: "我們不是單純賺差價的中介。立足廣東中山（粵港澳大灣區核心），我們提供透明的實地驗廠、裝櫃前質檢（QC）及月度駐華外部團隊託管服務。",
-        sec_services_title: "駐華外部團隊三大核心服務支柱",
-        sec_services_sub: "邊界清晰、報價透明的實地執行方案，全力守護您的資金與供應鏈安全。"
-      },
-      zh_cn: {
-        top_notice: "中国商业情报 ＋ 中国实地执行 ｜ 独立供应商核查、质量监督与跨境风险控制",
-        tagline: "您在中国值得信赖的外部运营与风控团队 — 杜绝虚假贸易商、严控产品质量、保障准时交付。",
-        nav_home: "首页",
-        nav_services: "核心风控与QC",
-        nav_sourcing: "OEM与供应链",
-        nav_matrix: "品类项目看板",
-        nav_faq: "常见问题",
-        nav_contact: "联系我们",
-        hero_badge: "粤港澳大湾区核心 · 广东中山",
-        hero_title: "您在中国的实地运营与供应链风控外部团队",
-        hero_sub: "立足广东中山（粤港澳大湾区核心），实地核查工厂真伪、发货前严格品控，支持稳健的跨境采购与交付。",
-        bread_prefix: "当前所在位置：",
-        pitch_heading: "立即与您的 <span class='highlight'>中国实地执行团队</span> 建立合作",
-        pitch_p1: "无论您是海外中小企业主、工程技术公司、进口商还是项目采购方，在缺乏可靠本地监督的情况下对华采购，极易面临皮包公司欺诈、偷换材料及交期延误风险。",
-        pitch_p2: "我们不是单纯赚差价的中介。立足广东中山（粤港澳大湾区核心），我们提供透明的实地验厂、装柜前质检（QC）及月度驻华外部团队托管服务。",
-        sec_services_title: "驻华外部团队三大核心服务支柱",
-        sec_services_sub: "边界清晰、报价透明的实地执行方案，全力守护您的资金与供应链安全。"
-      },
-      es: {
-        top_notice: "INTELIGENCIA Y EJECUCIÓN EN CHINA ｜ Verificación Independiente y Control de Riesgos",
-        tagline: "Su equipo externo de operaciones y control de calidad en China: evitamos fraudes y aseguramos sus envíos.",
-        nav_home: "Inicio",
-        nav_services: "Auditoría y QC",
-        nav_sourcing: "OEM y Compras",
-        nav_matrix: "Matriz Proyectos",
-        nav_faq: "Preguntas",
-        nav_contact: "Contacto",
-        hero_badge: "GRAN ÁREA DE LA BAHÍA · ZHONGSHAN, CHINA",
-        hero_title: "Su Equipo de Operaciones y Control de Riesgos en China",
-        hero_sub: "Con base en Zhongshan, Guangdong, verificamos fabricantes reales, inspeccionamos envíos antes del pago final y respaldamos la entrega transfronteriza.",
-        bread_prefix: "Ubicación actual:",
-        pitch_heading: "Asóciese Hoy Con Su <span class='highlight'>Equipo Ejecutivo en China</span>",
-        pitch_p1: "Ya sea importador, empresa de ingeniería o comprador mayorista, comprar en China sin supervisión local conlleva riesgos de intermediarios falsos y retrasos.",
-        pitch_p2: "Con base en Zhongshan, Guangdong, ofrecemos auditorías de fábrica presenciales, control de calidad (QC) y gestión mensual externa.",
-        sec_services_title: "Tres Pilares de Nuestro Equipo en China",
-        sec_services_sub: "Ejecución transparente diseñada para proteger su capital y cadena de suministro."
-      }
-    };
-
-    function setLang(lang, btn) {
-      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-      if (btn) btn.classList.add('active');
-      const dict = i18n[lang];
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (dict[key]) {
-          el.innerHTML = dict[key];
-        }
-      });
-    }
-
-    (function initHashTab() {
-      const match = window.location.hash.match(/^#tab-([a-z0-9-]+)$/i);
-      if (match && tabNames[match[1]]) {
-        switchTab(match[1]);
-      }
-    })();
-  </script>
-</body>
-</html>
+      font-weight

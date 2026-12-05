@@ -258,13 +258,13 @@
       from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    /* Split Pitch + Right Column (3 Contact Cards + US$1 Quote Visual) */
+    /* Split Pitch + Right Column (3 Contact Cards + Compact US$1 Quote Visual) */
     .split-grid {
       display: grid;
-      grid-template-columns: 1.02fr 1.98fr;
-      gap: 32px;
+      grid-template-columns: 1.05fr 1.95fr;
+      gap: 28px;
       align-items: start;
-      margin-bottom: 42px;
+      margin-bottom: 38px;
     }
     .pitch-box h2 {
       font-size: 25px;
@@ -324,15 +324,17 @@
     /* Right-Column Compact US$1 Quote Image + Action Strip */
     .right-quote-card {
       display: grid;
-      grid-template-columns: 1.05fr 1fr;
-      gap: 16px;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 12px;
       align-items: center;
       background: linear-gradient(115deg, #0f2537 0%, #1a365d 100%);
       color: #ffffff;
       border: 1px solid var(--gold-accent);
       border-top: 3px solid var(--gold-accent);
       border-radius: 4px;
-      padding: 14px;
+      padding: 10px;
+      max-width: 660px;
+      width: 100%;
       box-shadow: 0 8px 22px rgba(15, 37, 55, 0.1);
     }
     .quote-visual-trigger {
@@ -341,7 +343,7 @@
       overflow: hidden;
       border: 1px solid rgba(250, 204, 21, 0.45);
       background: #091826;
-      height: 156px;
+      height: 132px;
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -359,10 +361,10 @@
     }
     .quote-visual-fallback {
       display: none;
-      padding: 14px;
+      padding: 12px;
       text-align: center;
       flex-direction: column;
-      gap: 6px;
+      gap: 4px;
     }
     .quote-visual-trigger.is-missing img {
       display: none;
@@ -372,40 +374,40 @@
     }
     .quote-click-pill {
       position: absolute;
-      bottom: 8px;
-      right: 8px;
+      bottom: 7px;
+      right: 7px;
       background: rgba(15, 37, 55, 0.92);
       color: #fde047;
       border: 1px solid var(--gold-accent);
-      padding: 4px 9px;
+      padding: 3px 8px;
       border-radius: 3px;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
     }
     .right-quote-info h4 {
-      font-size: 16.5px;
+      font-size: 15px;
       color: #fde047;
       line-height: 1.3;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
     .right-quote-info p {
-      font-size: 12.5px;
+      font-size: 12px;
       color: #e2e8f0;
-      line-height: 1.45;
-      margin-bottom: 10px;
+      line-height: 1.4;
+      margin-bottom: 8px;
     }
     .right-quote-foot {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       flex-wrap: wrap;
     }
     .btn-gold-cta {
       background: var(--gold-accent);
       color: var(--navy-deep);
       border: none;
-      padding: 8px 15px;
-      font-size: 13px;
+      padding: 8px 14px;
+      font-size: 12.5px;
       font-weight: 800;
       border-radius: 3px;
       cursor: pointer;
@@ -416,7 +418,7 @@
       transform: translateY(-1px);
     }
     .quote-note-inline {
-      font-size: 11.5px;
+      font-size: 11px;
       color: #cbd5e1;
     }
     /* Section Header */
@@ -584,11 +586,11 @@
       background: var(--gold-soft);
       border: 1px solid rgba(197, 155, 39, 0.45);
       color: var(--gold-hover);
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
-      padding: 2px 8px;
+      padding: 2px 7px;
       border-radius: 2px;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
       letter-spacing: 0.4px;
       align-self: flex-start;
     }
@@ -662,10 +664,10 @@
       background: var(--navy-deep);
       color: #fde047;
       border: 1px solid var(--gold-accent);
-      padding: 6px 12px;
+      padding: 7px 13px;
       font-size: 12.5px;
       font-weight: 700;
-      border-radius: 2px;
+      border-radius: 3px;
       cursor: pointer;
       white-space: nowrap;
       transition: background 0.2s, color 0.2s;
@@ -674,7 +676,7 @@
       background: var(--gold-accent);
       color: var(--navy-deep);
     }
-    /* Modal for Markdown Cases, OEM Pitch, US$1 Quote & Image Preview */
+    /* Modal for Markdown Cases, OEM Pitch, US$1 Quote, Payment & Image Preview */
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -792,6 +794,69 @@
     }
     .quote-preview-box.visible {
       display: block;
+    }
+    /* Payment Method Selector Cards */
+    .payment-summary-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: var(--bg-light);
+      border: 1px solid var(--border-color);
+      padding: 12px 16px;
+      border-radius: 3px;
+      margin-bottom: 16px;
+    }
+    .payment-amount {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--navy-deep);
+    }
+    .payment-methods-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .pay-method-btn {
+      text-align: left;
+      border: 1px solid var(--border-color);
+      background: #ffffff;
+      padding: 14px;
+      border-radius: 3px;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .pay-method-btn:hover {
+      border-color: var(--navy-mid);
+      background: #f8fafc;
+    }
+    .pay-method-btn.selected {
+      border-color: var(--gold-hover);
+      background: var(--gold-soft);
+      box-shadow: 0 0 0 2px rgba(197, 155, 39, 0.25);
+    }
+    .pay-method-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--navy-deep);
+    }
+    .pay-method-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .pay-detail-panel {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--gold-accent);
+      padding: 14px 16px;
+      border-radius: 3px;
+      font-size: 13.5px;
+      margin-bottom: 14px;
     }
     /* Inquiry Form */
     .inquiry-box {
@@ -918,8 +983,9 @@
       color: #94a3b8;
     }
     @media (max-width: 900px) {
-      .split-grid, .cards-3, .service-grid, .proof-grid, .form-grid, .right-quote-card {
+      .split-grid, .cards-3, .service-grid, .proof-grid, .form-grid, .right-quote-card, .payment-methods-grid {
         grid-template-columns: 1fr;
+        max-width: 100%;
       }
       .angled-nav {
         clip-path: none;
@@ -1005,7 +1071,7 @@
   <!-- Breadcrumb Bar -->
   <div class="breadcrumb-bar">
     <div class="container">
-      <span data-i18n="bread_prefix">Current Location:</span> Home &raquo; <span id="breadcrumbCurrent">Home &amp; Contact</span>
+      <span data-i18n="bread_prefix">Current Location:</span> Home &raquo; <span id="breadcrumbCurrent" data-i18n="bread_home">Home &amp; Contact</span>
     </div>
   </div>
 
@@ -1027,7 +1093,7 @@
             </p>
           </div>
 
-          <!-- Right Column: 3 Contact Cards + US$1 Quote Visual Card in the Blank Area -->
+          <!-- Right Column: 3 Contact Cards + Compact US$1 Quote Visual Card -->
           <div class="right-top-stack">
             <div class="cards-3">
               <div class="info-card">
@@ -1052,8 +1118,8 @@
                 <img src="images/us1-quote-banner.jpg" alt="Get a China Quote for Just US$1" onerror="markMissingImage(this)" />
                 <div class="quote-visual-fallback">
                   <span class="badge-tag" style="align-self:center;margin-bottom:2px;">US$1 QUICK QUOTE</span>
-                  <strong style="font-size:14.5px;color:#fde047;">DINLOVE CHINA · PRICE CHECK</strong>
-                  <span style="font-size:11.5px;color:#cbd5e1;">Click to open US$1 quote form</span>
+                  <strong style="font-size:14px;color:#fde047;">DINLOVE CHINA · PRICE CHECK</strong>
+                  <span style="font-size:11px;color:#cbd5e1;" data-i18n="qq_fallback_sub">Click to open US$1 quote form</span>
                 </div>
                 <span class="quote-click-pill" data-i18n="qq_click_banner">Click Image to Open Form →</span>
               </div>
@@ -1371,7 +1437,7 @@
       📱<span class="tooltip">WhatsApp / Tel: +86 186 7616 5700</span>
     </div>
     <div class="float-btn fb-phone" onclick="openQuickQuoteModal()">
-      $1<span class="tooltip">US$1 Quick Quote</span>
+      $1<span class="tooltip" data-i18n="qq_cta_btn">Get My China Quote (US$1)</span>
     </div>
     <div class="float-btn fb-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
       ↑<span class="tooltip">Top</span>
@@ -1406,46 +1472,94 @@
   <div id="quickQuoteModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('quickQuoteModal')">
     <div class="modal-panel">
       <div class="modal-header">
-        <div class="modal-title" id="qqModalTitle">China Product Quote Request — US$1</div>
+        <div class="modal-title" id="qqModalTitle" data-i18n="qq_modal_title">China Product Quote Request — US$1</div>
         <button type="button" class="modal-close" onclick="closeModal('quickQuoteModal')" aria-label="Close">&times;</button>
       </div>
       <div class="modal-body">
-        <div class="quote-modal-banner" id="qqModalBanner">
+        <div class="quote-modal-banner" id="qqModalBanner" data-i18n="qq_modal_banner">
           <strong>Quotation Request Fee: US$1.00</strong> — One product, one specification, one quantity, and one destination per request. Creditable toward formal sourcing orders. Indicative price research only (not a guaranteed factory quote or full supplier audit).
         </div>
         <form id="quickQuoteForm" onsubmit="handleQuickQuoteSubmit(event)">
           <div class="form-grid" style="margin-top:0;">
             <div class="form-group">
-              <label for="qqProduct">1. What product do you need? *</label>
-              <input type="text" id="qqProduct" required placeholder="e.g., 12W LED Downlight / A4 80gsm Copy Paper" />
+              <label for="qqProduct" data-i18n="qq_lbl_product">1. What product do you need? *</label>
+              <input type="text" id="qqProduct" required data-i18n-placeholder="qq_ph_product" placeholder="e.g., 12W LED Downlight / A4 80gsm Copy Paper" />
             </div>
             <div class="form-group">
-              <label for="qqSpecs">2. Product specifications *</label>
-              <input type="text" id="qqSpecs" required placeholder="e.g., AC110-240V, IP44, CRI>80, custom logo" />
+              <label for="qqSpecs" data-i18n="qq_lbl_specs">2. Product specifications *</label>
+              <input type="text" id="qqSpecs" required data-i18n-placeholder="qq_ph_specs" placeholder="e.g., AC110-240V, IP44, CRI>80, custom logo" />
             </div>
             <div class="form-group">
-              <label for="qqQty">3. Estimated quantity *</label>
-              <input type="text" id="qqQty" required placeholder="e.g., 1,000 pcs or 1 x 20GP" />
+              <label for="qqQty" data-i18n="qq_lbl_qty">3. Estimated quantity *</label>
+              <input type="text" id="qqQty" required data-i18n-placeholder="qq_ph_qty" placeholder="e.g., 1,000 pcs or 1 x 20GP" />
             </div>
             <div class="form-group">
-              <label for="qqDest">4. Destination country *</label>
-              <input type="text" id="qqDest" required placeholder="e.g., Fiji, France, Mexico" />
+              <label for="qqDest" data-i18n="qq_lbl_dest">4. Destination country *</label>
+              <input type="text" id="qqDest" required data-i18n-placeholder="qq_ph_dest" placeholder="e.g., Fiji, France, Mexico" />
             </div>
             <div class="form-group">
-              <label for="qqLink">5. Product link or reference (optional)</label>
-              <input type="text" id="qqLink" placeholder="URL or photo/model reference note" />
+              <label for="qqLink" data-i18n="qq_lbl_link">5. Product link or reference (optional)</label>
+              <input type="text" id="qqLink" data-i18n-placeholder="qq_ph_link" placeholder="URL or photo/model reference note" />
             </div>
             <div class="form-group">
-              <label for="qqEmail">6. Your email address *</label>
-              <input type="email" id="qqEmail" required placeholder="buyer@company.com" />
+              <label for="qqEmail" data-i18n="qq_lbl_email">6. Your email address *</label>
+              <input type="email" id="qqEmail" required data-i18n-placeholder="qq_ph_email" placeholder="buyer@company.com" />
             </div>
           </div>
-          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:14px;">
-            <button type="submit" class="btn-gold-cta">Review My US$1 Request</button>
-            <button type="button" class="btn-case" onclick="sendQuoteToContactForm()">Send to Contact Form Instead</button>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
+            <button type="button" class="btn-gold-cta" onclick="openPaymentModalFromQuote()" data-i18n="qq_btn_pay">Select Payment Method (US$1) →</button>
+            <button type="submit" class="btn-case" data-i18n="qq_btn_review">Review Summary</button>
+            <button type="button" class="btn-case" onclick="sendQuoteToContactForm()" data-i18n="qq_btn_contact">Send to Contact Form Instead</button>
           </div>
         </form>
         <div id="qqPreviewBox" class="quote-preview-box"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4: Payment Method & Checkout Selector -->
+  <div id="paymentModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('paymentModal')">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div class="modal-title" id="payModalTitle" data-i18n="pay_modal_title">Select Payment Method — US$1.00</div>
+        <button type="button" class="modal-close" onclick="closeModal('paymentModal')" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="payment-summary-bar">
+          <div>
+            <div style="font-size:12px;color:#5b6777;" data-i18n="pay_item_label">Single-Product Indicative Price Check (Creditable)</div>
+            <div id="payProductSummary" style="font-size:14px;font-weight:700;color:#0f2537;margin-top:2px;">—</div>
+          </div>
+          <div class="payment-amount">US$1.00</div>
+        </div>
+
+        <div style="font-size:13px;font-weight:700;color:#0f2537;margin-bottom:10px;" data-i18n="pay_choose_prompt">Choose your preferred payment method:</div>
+        <div class="payment-methods-grid" id="paymentMethodsGrid">
+          <button type="button" class="pay-method-btn selected" data-method="card" onclick="selectPaymentMethod('card', this)">
+            <span class="pay-method-title" data-i18n="pay_m_card">💳 Credit / Debit Card (Stripe)</span>
+            <span class="pay-method-sub" data-i18n="pay_m_card_sub">Visa, Mastercard, Amex · Instant international checkout</span>
+          </button>
+          <button type="button" class="pay-method-btn" data-method="paypal" onclick="selectPaymentMethod('paypal', this)">
+            <span class="pay-method-title" data-i18n="pay_m_paypal">🅿️ PayPal</span>
+            <span class="pay-method-sub" data-i18n="pay_m_paypal_sub">Pay with PayPal balance or linked card</span>
+          </button>
+          <button type="button" class="pay-method-btn" data-method="ewallet" onclick="selectPaymentMethod('ewallet', this)">
+            <span class="pay-method-title" data-i18n="pay_m_ewallet">📱 WeChat Pay / Alipay</span>
+            <span class="pay-method-sub" data-i18n="pay_m_ewallet_sub">Direct QR / account settlement for China &amp; HK</span>
+          </button>
+          <button type="button" class="pay-method-btn" data-method="direct" onclick="selectPaymentMethod('direct', this)">
+            <span class="pay-method-title" data-i18n="pay_m_direct">🧾 Payment Link / Direct Desk</span>
+            <span class="pay-method-sub" data-i18n="pay_m_direct_sub">Send inquiry &amp; get payment link via email/WhatsApp</span>
+          </button>
+        </div>
+
+        <div id="payDetailPanel" class="pay-detail-panel"></div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;">
+          <button type="button" class="btn-case" onclick="backToQuoteModal()" data-i18n="pay_btn_back">← Back to Quote Form</button>
+          <button type="button" class="btn-gold-cta" onclick="confirmPaymentSelection()" data-i18n="pay_btn_confirm">Confirm Payment Method &amp; Prepare Order</button>
+        </div>
+        <div id="payConfirmBox" class="quote-preview-box"></div>
       </div>
     </div>
   </div>
@@ -1471,6 +1585,7 @@
 
   <script>
     let currentLang = 'en';
+    let selectedPayMethod = 'card';
 
     const I18N = {
       en: {
@@ -1488,6 +1603,7 @@
         hero_title: 'Your Boots-on-the-Ground Operations & Risk Control Team in China',
         hero_sub: 'Based in Zhongshan, Guangdong (Greater Bay Area), we verify genuine manufacturers, inspect shipments before balance release, and support reliable cross-border procurement and delivery.',
         bread_prefix: 'Current Location:',
+        bread_home: 'Home & Contact',
         pitch_heading: 'Partner With Your <span class="highlight">China Execution Team</span> Today',
         pitch_p1: 'Whether you are an overseas SME owner, engineering firm, importer, or project buyer, sourcing from China without reliable local oversight exposes you to shell trading companies, material substitution, and costly delays.',
         pitch_p2: 'We are not a commission-only middleman. Based in Zhongshan, Guangdong (Greater Bay Area), we deliver disciplined factory verification, pre-shipment QC, and monthly external operations management.',
@@ -1504,7 +1620,38 @@
         qq_desc: '1 product, 1 spec, 1 qty & 1 destination — indicative China supply price & initial sourcing check (deductible toward formal sourcing).',
         qq_cta_btn: 'Get My China Quote (US$1)',
         qq_click_banner: 'Click Image to Open Form →',
+        qq_fallback_sub: 'Click to open US$1 quote form',
         qq_disclaimer_short: 'Indicative reference only.',
+        qq_modal_title: 'China Product Quote Request — US$1',
+        qq_modal_banner: '<strong>Quotation Request Fee: US$1.00</strong> — One product, one specification, one quantity, and one destination per request. Creditable toward formal sourcing orders. Indicative price research only (not a guaranteed factory quote or full supplier audit).',
+        qq_lbl_product: '1. What product do you need? *',
+        qq_ph_product: 'e.g., 12W LED Downlight / A4 80gsm Copy Paper',
+        qq_lbl_specs: '2. Product specifications *',
+        qq_ph_specs: 'e.g., AC110-240V, IP44, CRI>80, custom logo',
+        qq_lbl_qty: '3. Estimated quantity *',
+        qq_ph_qty: 'e.g., 1,000 pcs or 1 x 20GP',
+        qq_lbl_dest: '4. Destination country *',
+        qq_ph_dest: 'e.g., Fiji, France, Mexico',
+        qq_lbl_link: '5. Product link or reference (optional)',
+        qq_ph_link: 'URL or photo/model reference note',
+        qq_lbl_email: '6. Your email address *',
+        qq_ph_email: 'buyer@company.com',
+        qq_btn_pay: 'Select Payment Method (US$1) →',
+        qq_btn_review: 'Review Summary',
+        qq_btn_contact: 'Send to Contact Form Instead',
+        pay_modal_title: 'Select Payment Method — US$1.00',
+        pay_item_label: 'Single-Product Indicative Price Check (Creditable)',
+        pay_choose_prompt: 'Choose your preferred payment method:',
+        pay_m_card: '💳 Credit / Debit Card (Stripe)',
+        pay_m_card_sub: 'Visa, Mastercard, Amex · Instant international checkout',
+        pay_m_paypal: '🅿️ PayPal',
+        pay_m_paypal_sub: 'Pay with PayPal balance or linked card',
+        pay_m_ewallet: '📱 WeChat Pay / Alipay',
+        pay_m_ewallet_sub: 'Direct QR / account settlement for China & HK',
+        pay_m_direct: '🧾 Payment Link / Direct Desk',
+        pay_m_direct_sub: 'Send inquiry & get payment link via email/WhatsApp',
+        pay_btn_back: '← Back to Quote Form',
+        pay_btn_confirm: 'Confirm Payment Method & Prepare Order',
         o1_hint: 'Click for Private Label Copy Paper OEM Details',
         btn_zoom: 'Zoom View',
         btn_view_case: 'View Case',
@@ -1525,6 +1672,7 @@
         hero_title: '你在中國的實地營運與供應鏈風險管控團隊',
         hero_sub: '立足廣東中山（粵港澳大灣區），協助核實真實工廠、在付尾款前完成出貨品檢，並支援穩健的跨境採購與交付執行。',
         bread_prefix: '目前位置：',
+        bread_home: '首頁與聯絡',
         pitch_heading: '立即與你的<span class="highlight">中國執行團隊</span>合作',
         pitch_p1: '無論你是海外中小企業主、工程公司、進口商或專案買家，缺乏在地把關的中國採購容易面臨空殼貿易商、材質替換與交期延誤等風險。',
         pitch_p2: '我們不是只抽佣的中間商。立足廣東中山，我們提供嚴謹的實地驗廠、出貨前品檢與包月外部營運管理。',
@@ -1541,7 +1689,38 @@
         qq_desc: '1 種產品、1 項規格、1 個數量與 1 個目的國——查詢中國指示性供應價格與初步採購評估（後續轉正式採購可抵扣）。',
         qq_cta_btn: '取得我的中國報價（US$1）',
         qq_click_banner: '點擊圖片開啟表單 →',
+        qq_fallback_sub: '點擊開啟 US$1 報價表單',
         qq_disclaimer_short: '僅供初步參考。',
+        qq_modal_title: '中國產品初步報價申請 — US$1',
+        qq_modal_banner: '<strong>報價查詢費：US$1.00</strong> —— 每次限 1 種產品、1 項規格、1 個數量與 1 個目的國；後續轉正式採購可抵扣。僅供初步價格參考，非保證工廠合約報價或完整驗廠。',
+        qq_lbl_product: '1. 你需要什麼產品？ *',
+        qq_ph_product: '例如：12W LED 筒燈 / A4 80gsm 影印紙',
+        qq_lbl_specs: '2. 產品規格要求 *',
+        qq_ph_specs: '例如：AC110-240V、IP44、顯指>80、自有 Logo',
+        qq_lbl_qty: '3. 預估採購數量 *',
+        qq_ph_qty: '例如：1,000 件 或 1 x 20GP',
+        qq_lbl_dest: '4. 目的國家／港口 *',
+        qq_ph_dest: '例如：斐濟、法國、墨西哥',
+        qq_lbl_link: '5. 產品連結或參考說明（選填）',
+        qq_ph_link: '網址或型號／圖片參考說明',
+        qq_lbl_email: '6. 你的電子信箱 *',
+        qq_ph_email: 'buyer@company.com',
+        qq_btn_pay: '選擇支付方式（US$1）→',
+        qq_btn_review: '預覽申請摘要',
+        qq_btn_contact: '改送至聯絡表單',
+        pay_modal_title: '選擇支付方式 — US$1.00',
+        pay_item_label: '單品初步報價查詢（可抵扣後續正式採購）',
+        pay_choose_prompt: '請選擇你要使用的支付方式：',
+        pay_m_card: '💳 信用卡 / 簽帳金融卡（Stripe）',
+        pay_m_card_sub: '支援 Visa、Mastercard、Amex · 國際即時結帳',
+        pay_m_paypal: '🅿️ PayPal',
+        pay_m_paypal_sub: '使用 PayPal 帳戶餘額或綁定卡片支付',
+        pay_m_ewallet: '📱 微信支付 / 支付寶',
+        pay_m_ewallet_sub: '適合中國大陸與港澳地區 QR / 帳號收款',
+        pay_m_direct: '🧾 付款連結 / 人工對接',
+        pay_m_direct_sub: '先帶入表單或透過信箱／WhatsApp 取得收款連結',
+        pay_btn_back: '← 返回報價表單',
+        pay_btn_confirm: '確認支付方式並產生訂單摘要',
         o1_hint: '點擊查看「你的紙張，你的品牌」自有品牌影印紙方案',
         btn_zoom: '放大檢視',
         btn_view_case: '查看案例',
@@ -1550,7 +1729,7 @@
       zh_cn: {
         top_notice: '中国情报 ＋ 中国落地执行 ｜ 独立供应商核实与供应链风险管控',
         logo_sub: '运营与风险管控',
-        tagline: '你在中国的外部运营与核查团队——防范空壳贸易商与以次充好、严守品质标准、保障跨境交付。',
+        tagline: '你在中国值得信赖的外部运营与核查团队——防范空壳贸易商与以次充好、严守品质标准、保障跨境交付。',
         nav_home: '首页',
         nav_services: '风控与品检',
         nav_sourcing: 'OEM 与寻源',
@@ -1562,6 +1741,7 @@
         hero_title: '你在中国的实地运营与供应链风险管控团队',
         hero_sub: '立足广东中山（粤港澳大湾区），协助核实真实工厂、在支付尾款前完成出货品检，并支持可靠的跨境采购与交付。',
         bread_prefix: '当前位置：',
+        bread_home: '首页与联系',
         pitch_heading: '立即与你的<span class="highlight">中国执行团队</span>合作',
         pitch_p1: '无论你是海外中小企业主、工程公司、进口商或项目买家，缺乏本地把关的中国采购容易面临空壳贸易商、材质替换与交期延误等风险。',
         pitch_p2: '我们不是只赚佣金的中间商。立足广东中山，我们提供严谨的实地验厂、出货前品检与包月外部运营管理。',
@@ -1578,7 +1758,38 @@
         qq_desc: '1 种产品、1 项规格、1 个数量与 1 个目的国——查询中国指示性供应价格与初步采购评估（后续转正式采购可抵扣）。',
         qq_cta_btn: '获取我的中国报价（US$1）',
         qq_click_banner: '点击图片打开表单 →',
+        qq_fallback_sub: '点击打开 US$1 报价表单',
         qq_disclaimer_short: '仅供初步参考。',
+        qq_modal_title: '中国产品初步报价申请 — US$1',
+        qq_modal_banner: '<strong>报价查询费：US$1.00</strong> —— 每次限 1 种产品、1 项规格、1 个数量与 1 个目的国；后续转正式采购可抵扣。仅供初步价格参考，非保证工厂合约报价或完整验厂。',
+        qq_lbl_product: '1. 你需要什么产品？ *',
+        qq_ph_product: '例如：12W LED 筒灯 / A4 80gsm 复印纸',
+        qq_lbl_specs: '2. 产品规格要求 *',
+        qq_ph_specs: '例如：AC110-240V、IP44、显指>80、自有 Logo',
+        qq_lbl_qty: '3. 预估采购数量 *',
+        qq_ph_qty: '例如：1,000 件 或 1 x 20GP',
+        qq_lbl_dest: '4. 目的国家／港口 *',
+        qq_ph_dest: '例如：斐济、法国、墨西哥',
+        qq_lbl_link: '5. 产品链接或参考说明（选填）',
+        qq_ph_link: '网址或型号／图片参考说明',
+        qq_lbl_email: '6. 你的电子邮箱 *',
+        qq_ph_email: 'buyer@company.com',
+        qq_btn_pay: '选择支付方式（US$1）→',
+        qq_btn_review: '预览申请摘要',
+        qq_btn_contact: '改送至联系表单',
+        pay_modal_title: '选择支付方式 — US$1.00',
+        pay_item_label: '单品初步报价查询（可抵扣后续正式采购）',
+        pay_choose_prompt: '请选择你要使用的支付方式：',
+        pay_m_card: '💳 信用卡 / 借记卡（Stripe）',
+        pay_m_card_sub: '支持 Visa、Mastercard、Amex · 国际即时结账',
+        pay_m_paypal: '🅿️ PayPal',
+        pay_m_paypal_sub: '使用 PayPal 账户余额或绑定银行卡支付',
+        pay_m_ewallet: '📱 微信支付 / 支付宝',
+        pay_m_ewallet_sub: '适合中国大陆与港澳地区扫码／账号收款',
+        pay_m_direct: '🧾 付款链接 / 人工对接',
+        pay_m_direct_sub: '先带入表单或通过邮箱／WhatsApp 获取收款链接',
+        pay_btn_back: '← 返回报价表单',
+        pay_btn_confirm: '确认支付方式并生成订单摘要',
         o1_hint: '点击查看「你的纸张，你的品牌」自有品牌复印纸方案',
         btn_zoom: '放大查看',
         btn_view_case: '查看案例',
@@ -1599,6 +1810,7 @@
         hero_title: 'Su Equipo Operativo y de Control de Riesgos en China',
         hero_sub: 'Con base en Zhongshan, Guangdong, verificamos fabricantes reales, inspeccionamos cargas antes del pago final y respaldamos entregas transfronterizas.',
         bread_prefix: 'Ubicación actual:',
+        bread_home: 'Inicio y Contacto',
         pitch_heading: 'Asóciese Hoy con Su <span class="highlight">Equipo en China</span>',
         pitch_p1: 'Comprar en China sin supervisión local expone a empresas intermediarias ficticias, cambios de material y retrasos costosos.',
         pitch_p2: 'No somos un simple intermediario a comisión. Desde Zhongshan ofrecemos auditorías de fábrica, inspección previa al envío y gestión operativa mensual.',
@@ -1615,11 +1827,85 @@
         qq_desc: '1 producto, 1 especificación, 1 cantidad y 1 destino — precio indicativo y revisión inicial (acreditable en pedidos formales).',
         qq_cta_btn: 'Solicitar Cotización US$1',
         qq_click_banner: 'Clic en la Imagen →',
+        qq_fallback_sub: 'Clic para abrir formulario de US$1',
         qq_disclaimer_short: 'Referencia indicativa.',
+        qq_modal_title: 'Solicitud de Cotización en China — US$1',
+        qq_modal_banner: '<strong>Tarifa de Cotización: US$1.00</strong> — Un producto, una especificación, una cantidad y un destino por solicitud. Acreditable en pedidos formales. Referencia indicativa únicamente.',
+        qq_lbl_product: '1. ¿Qué producto necesita? *',
+        qq_ph_product: 'Ej.: Downlight LED 12W / Papel copia A4 80gsm',
+        qq_lbl_specs: '2. Especificaciones del producto *',
+        qq_ph_specs: 'Ej.: AC110-240V, IP44, CRI>80, logo propio',
+        qq_lbl_qty: '3. Cantidad estimada *',
+        qq_ph_qty: 'Ej.: 1,000 uds o 1 x 20GP',
+        qq_lbl_dest: '4. País de destino *',
+        qq_ph_dest: 'Ej.: Fiyi, Francia, México',
+        qq_lbl_link: '5. Enlace o referencia (opcional)',
+        qq_ph_link: 'URL o nota de modelo/foto',
+        qq_lbl_email: '6. Su correo electrónico *',
+        qq_ph_email: 'comprador@empresa.com',
+        qq_btn_pay: 'Elegir Método de Pago (US$1) →',
+        qq_btn_review: 'Revisar Resumen',
+        qq_btn_contact: 'Enviar al Formulario de Contacto',
+        pay_modal_title: 'Elegir Método de Pago — US$1.00',
+        pay_item_label: 'Consulta Indicativa por Producto (Acreditable)',
+        pay_choose_prompt: 'Seleccione su método de pago preferido:',
+        pay_m_card: '💳 Tarjeta de Crédito / Débito (Stripe)',
+        pay_m_card_sub: 'Visa, Mastercard, Amex · Pago internacional inmediato',
+        pay_m_paypal: '🅿️ PayPal',
+        pay_m_paypal_sub: 'Pague con su saldo PayPal o tarjeta asociada',
+        pay_m_ewallet: '📱 WeChat Pay / Alipay',
+        pay_m_ewallet_sub: 'Liquidación directa para China y HK',
+        pay_m_direct: '🧾 Enlace de Pago / Atención Directa',
+        pay_m_direct_sub: 'Envíe su consulta y reciba enlace por correo o WhatsApp',
+        pay_btn_back: '← Volver al Formulario',
+        pay_btn_confirm: 'Confirmar Método y Preparar Orden',
         o1_hint: 'Clic para Ver Detalles OEM de Papel de Copia Marca Propia',
         btn_zoom: 'Ampliar',
         btn_view_case: 'Ver Caso',
         img_placeholder_hint: 'Se mostrará automáticamente tras subir la imagen a images/'
+      }
+    };
+
+    const PAYMENT_DETAILS = {
+      zh_tw: {
+        card: '<strong>信用卡 / 簽帳金融卡（Stripe）：</strong>支援國際信用卡即時支付 US$1.00。正式上線時可將確認按鈕綁定至你的 Stripe Payment Link 或 Checkout Session。',
+        paypal: '<strong>PayPal：</strong>支援全球買家使用 PayPal 支付 US$1.00，交易紀錄清楚、對帳方便。正式上線時可綁定你的 PayPal.me 或 PayPal Checkout 按鈕。',
+        ewallet: '<strong>微信支付 / 支付寶：</strong>適合中國大陸、香港或熟悉人民幣／跨境錢包支付的客戶（WeChat：<code>21004498</code>），亦可搭配收款 QR Code 或跨境收款連結。',
+        direct: '<strong>付款連結 / 人工對接：</strong>不想直接線上刷卡時，可一鍵將報價明細帶入聯絡表單，或直接透過信箱 <code>wzt0328@gmail.com</code> / WhatsApp <code>+86 186 7616 5700</code> 取得收款連結。',
+        confirmedTitle: '已選擇支付方式與訂單摘要（US$1.00）',
+        copyBtn: '複製訂單摘要',
+        toContactBtn: '帶入聯絡表單送出 →',
+        copiedAlert: '已複製訂單摘要。'
+      },
+      zh_cn: {
+        card: '<strong>信用卡 / 借记卡（Stripe）：</strong>支持国际信用卡即时支付 US$1.00。正式上线时可将确认按钮绑定至你的 Stripe Payment Link 或 Checkout Session。',
+        paypal: '<strong>PayPal：</strong>支持全球买家使用 PayPal 支付 US$1.00，交易记录清晰、对账便捷。正式上线时可绑定你的 PayPal.me 或 PayPal Checkout 按钮。',
+        ewallet: '<strong>微信支付 / 支付宝：</strong>适合中国大陆、香港或使用微信／支付宝的客户（WeChat：<code>21004498</code>），也可搭配收款二维码或支付链接。',
+        direct: '<strong>付款链接 / 人工对接：</strong>若暂不直接线上支付，可一键将报价明细带入联系表单，或通过邮箱 <code>wzt0328@gmail.com</code> / WhatsApp <code>+86 186 7616 5700</code> 获取收款链接。',
+        confirmedTitle: '已选择支付方式与订单摘要（US$1.00）',
+        copyBtn: '复制订单摘要',
+        toContactBtn: '带入联系表单提交 →',
+        copiedAlert: '已复制订单摘要。'
+      },
+      en: {
+        card: '<strong>Credit / Debit Card (Stripe):</strong> Instant international card checkout for US$1.00. Connect the confirm button to your Stripe Payment Link or Checkout when going live.',
+        paypal: '<strong>PayPal:</strong> Convenient checkout via PayPal balance or linked card for US$1.00. Connect your PayPal.me or PayPal Checkout link when going live.',
+        ewallet: '<strong>WeChat Pay / Alipay:</strong> Suitable for China & HK settlements (WeChat: <code>21004498</code>), or pair with your QR / payment link.',
+        direct: '<strong>Payment Link / Direct Desk:</strong> Prefill the contact form with your quote details, or reach out via <code>wzt0328@gmail.com</code> / WhatsApp <code>+86 186 7616 5700</code> to receive a payment link.',
+        confirmedTitle: 'Payment Method Selected & Order Summary (US$1.00)',
+        copyBtn: 'Copy Order Summary',
+        toContactBtn: 'Send to Contact Form →',
+        copiedAlert: 'Order summary copied.'
+      },
+      es: {
+        card: '<strong>Tarjeta de Crédito / Débito (Stripe):</strong> Pago internacional inmediato de US$1.00. Conecte su enlace de pago de Stripe al publicar en producción.',
+        paypal: '<strong>PayPal:</strong> Pago ágil de US$1.00 con saldo PayPal o tarjeta vinculada. Conecte su enlace de PayPal al publicar.',
+        ewallet: '<strong>WeChat Pay / Alipay:</strong> Ideal para liquidaciones en China y HK (WeChat: <code>21004498</code>) o mediante código QR.',
+        direct: '<strong>Enlace de Pago / Atención Directa:</strong> Lleve los datos al formulario de contacto o escriba a <code>wzt0328@gmail.com</code> / WhatsApp <code>+86 186 7616 5700</code> para recibir el enlace de pago.',
+        confirmedTitle: 'Método Seleccionado y Resumen (US$1.00)',
+        copyBtn: 'Copiar Resumen',
+        toContactBtn: 'Pasar al Formulario de Contacto →',
+        copiedAlert: 'Resumen copiado.'
       }
     };
 
@@ -1732,6 +2018,14 @@
           el.setAttribute('placeholder', dict[key]);
         }
       });
+
+      // Refresh payment modal details and info modal if open
+      renderPaymentDetailPanel();
+      updatePaymentSummaryHeader();
+      const infoModal = document.getElementById('infoModal');
+      if (infoModal && infoModal.classList.contains('open') && infoModal.dataset.mode === 'paper_oem') {
+        openPrivateLabelPaperModal();
+      }
     }
 
     function switchTab(tabId, btnEl) {
@@ -1767,19 +2061,23 @@
 
     function openPrivateLabelPaperModal() {
       const payload = PRIVATE_LABEL_PAPER_CONTENT[currentLang] || PRIVATE_LABEL_PAPER_CONTENT.zh_tw;
+      const modal = document.getElementById('infoModal');
+      modal.dataset.mode = 'paper_oem';
       document.getElementById('infoModalTitle').textContent = payload.title;
       document.getElementById('infoModalBody').innerHTML = payload.html;
-      document.getElementById('infoModal').classList.add('open');
+      modal.classList.add('open');
     }
 
     function openCaseDoc(path, title) {
+      const modal = document.getElementById('infoModal');
+      modal.dataset.mode = 'case_doc';
       document.getElementById('infoModalTitle').textContent = title || 'Case Study';
       document.getElementById('infoModalBody').innerHTML = `
         <h1>${title || 'Case Study'}</h1>
         <p><strong>Reference File:</strong> <code>${path}</code></p>
         <p>This case record is stored in your repository under <code>${path}</code>. Upload or view the markdown file in your GitHub repository for full project notes.</p>
       `;
-      document.getElementById('infoModal').classList.add('open');
+      modal.classList.add('open');
     }
 
     function openImageModal(src, title) {
@@ -1794,6 +2092,138 @@
       const preview = document.getElementById('qqPreviewBox');
       if (preview) preview.classList.remove('visible');
       document.getElementById('quickQuoteModal').classList.add('open');
+    }
+
+    function openPaymentModalFromQuote() {
+      closeModal('quickQuoteModal');
+      updatePaymentSummaryHeader();
+      renderPaymentDetailPanel();
+      const confirmBox = document.getElementById('payConfirmBox');
+      if (confirmBox) confirmBox.classList.remove('visible');
+      document.getElementById('paymentModal').classList.add('open');
+    }
+
+    function backToQuoteModal() {
+      closeModal('paymentModal');
+      document.getElementById('quickQuoteModal').classList.add('open');
+    }
+
+    function selectPaymentMethod(methodKey, btnEl) {
+      selectedPayMethod = methodKey;
+      document.querySelectorAll('.pay-method-btn').forEach(b => b.classList.remove('selected'));
+      if (btnEl) btnEl.classList.add('selected');
+      renderPaymentDetailPanel();
+    }
+
+    function updatePaymentSummaryHeader() {
+      const p = (document.getElementById('qqProduct')?.value || '').trim();
+      const q = (document.getElementById('qqQty')?.value || '').trim();
+      const d = (document.getElementById('qqDest')?.value || '').trim();
+      const el = document.getElementById('payProductSummary');
+      if (!el) return;
+      const parts = [p, q, d].filter(Boolean);
+      const fallbackByLang = {
+        zh_tw: '尚未填寫產品明細（可先選支付方式或返回填寫）',
+        zh_cn: '尚未填写产品明细（可先选支付方式或返回填写）',
+        en: 'No product details entered yet (select a method or go back)',
+        es: 'Sin detalles de producto aún (elija un método o vuelva atrás)'
+      };
+      el.textContent = parts.length ? parts.join(' · ') : (fallbackByLang[currentLang] || fallbackByLang.en);
+    }
+
+    function renderPaymentDetailPanel() {
+      const panel = document.getElementById('payDetailPanel');
+      if (!panel) return;
+      const d = PAYMENT_DETAILS[currentLang] || PAYMENT_DETAILS.en;
+      panel.innerHTML = d[selectedPayMethod] || d.card;
+    }
+
+    function getPaymentMethodLabel(methodKey) {
+      const dict = I18N[currentLang] || I18N.en;
+      const map = {
+        card: dict.pay_m_card,
+        paypal: dict.pay_m_paypal,
+        ewallet: dict.pay_m_ewallet,
+        direct: dict.pay_m_direct
+      };
+      return map[methodKey] || methodKey;
+    }
+
+    function buildLocalizedQuoteSummary(payMethodLabel) {
+      const product = (document.getElementById('qqProduct')?.value || '').trim() || 'N/A';
+      const specs = (document.getElementById('qqSpecs')?.value || '').trim() || 'N/A';
+      const qty = (document.getElementById('qqQty')?.value || '').trim() || 'N/A';
+      const dest = (document.getElementById('qqDest')?.value || '').trim() || 'N/A';
+      const link = (document.getElementById('qqLink')?.value || '').trim() || 'N/A';
+      const email = (document.getElementById('qqEmail')?.value || '').trim() || 'N/A';
+
+      if (currentLang === 'zh_tw') {
+        return [
+          '【US$1 中國初步報價申請】',
+          `1. 產品：${product}`,
+          `2. 規格：${specs}`,
+          `3. 預估數量：${qty}`,
+          `4. 目的國家／港口：${dest}`,
+          `5. 連結／參考：${link}`,
+          `6. 電子信箱：${email}`,
+          ...(payMethodLabel ? [`支付方式：${payMethodLabel}`] : []),
+          '查詢費用：US$1.00（後續轉正式採購可抵扣；僅供初步價格參考）'
+        ].join('\n');
+      }
+      if (currentLang === 'zh_cn') {
+        return [
+          '【US$1 中国初步报价申请】',
+          `1. 产品：${product}`,
+          `2. 规格：${specs}`,
+          `3. 预估数量：${qty}`,
+          `4. 目的国家／港口：${dest}`,
+          `5. 链接／参考：${link}`,
+          `6. 电子邮箱：${email}`,
+          ...(payMethodLabel ? [`支付方式：${payMethodLabel}`] : []),
+          '查询费用：US$1.00（后续转正式采购可抵扣；仅供初步价格参考）'
+        ].join('\n');
+      }
+      if (currentLang === 'es') {
+        return [
+          '[Solicitud de Cotización Rápida en China - US$1]',
+          `1. Producto: ${product}`,
+          `2. Especificaciones: ${specs}`,
+          `3. Cantidad estimada: ${qty}`,
+          `4. Destino: ${dest}`,
+          `5. Enlace / Referencia: ${link}`,
+          `6. Correo: ${email}`,
+          ...(payMethodLabel ? [`Método de pago: ${payMethodLabel}`] : []),
+          'Tarifa: US$1.00 (Acreditable en pedidos formales; referencia indicativa)'
+        ].join('\n');
+      }
+      return [
+        '[US$1 China Quick Quote Request]',
+        `1. Product: ${product}`,
+        `2. Specs: ${specs}`,
+        `3. Estimated Quantity: ${qty}`,
+        `4. Destination: ${dest}`,
+        `5. Link / Reference: ${link}`,
+        `6. Email: ${email}`,
+        ...(payMethodLabel ? [`Payment Method: ${payMethodLabel}`] : []),
+        'Fee: US$1.00 (Creditable toward formal sourcing; indicative price check only)'
+      ].join('\n');
+    }
+
+    function confirmPaymentSelection() {
+      const d = PAYMENT_DETAILS[currentLang] || PAYMENT_DETAILS.en;
+      const methodLabel = getPaymentMethodLabel(selectedPayMethod);
+      const summaryText = buildLocalizedQuoteSummary(methodLabel);
+      const box = document.getElementById('payConfirmBox');
+      if (!box) return;
+      box.innerHTML = `
+        <strong style="color:#0f2537;">${d.confirmedTitle}</strong>
+        <pre style="white-space:pre-wrap;margin:10px 0;font-family:inherit;background:#ffffff;padding:10px;border:1px solid #dce2ea;border-radius:3px;">${summaryText.replace(/</g, '&lt;')}</pre>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button type="button" class="btn-case" onclick="copyTextToClipboard(\`${summaryText.replace(/`/g, '\\`')}\`)">${d.copyBtn}</button>
+          <button type="button" class="btn-gold-cta" onclick="sendQuoteToContactForm(true)">${d.toContactBtn}</button>
+        </div>
+      `;
+      box.classList.add('visible');
     }
 
     function closeModal(id) {
@@ -1857,59 +2287,39 @@
 
     function handleQuickQuoteSubmit(e) {
       e.preventDefault();
-      const product = document.getElementById('qqProduct').value.trim();
-      const specs = document.getElementById('qqSpecs').value.trim();
-      const qty = document.getElementById('qqQty').value.trim();
-      const dest = document.getElementById('qqDest').value.trim();
-      const link = document.getElementById('qqLink').value.trim();
-      const email = document.getElementById('qqEmail').value.trim();
-
-      const summaryText = [
-        '[US$1 China Quick Quote Request]',
-        `1. Product: ${product}`,
-        `2. Specs: ${specs}`,
-        `3. Estimated Quantity: ${qty}`,
-        `4. Destination: ${dest}`,
-        `5. Link / Reference: ${link || 'N/A'}`,
-        `6. Email: ${email}`,
-        'Fee: US$1.00 (Creditable toward formal sourcing; indicative price check only)'
-      ].join('\n');
-
+      const summaryText = buildLocalizedQuoteSummary('');
       const box = document.getElementById('qqPreviewBox');
       box.innerHTML = `
-        <strong style="color:#0f2537;">Request Summary Ready (Fee: US$1.00)</strong>
+        <strong style="color:#0f2537;">US$1.00</strong>
         <pre style="white-space:pre-wrap;margin:10px 0;font-family:inherit;background:#ffffff;padding:10px;border:1px solid #dce2ea;border-radius:3px;">${summaryText.replace(/</g, '&lt;')}</pre>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <button type="button" class="btn-case" onclick="copyTextToClipboard(\`${summaryText.replace(/`/g, '\\`')}\`)">Copy Summary</button>
-          <button type="button" class="btn-gold-cta" onclick="sendQuoteToContactForm()">Fill Into Contact Form &amp; Jump</button>
+          <button type="button" class="btn-gold-cta" onclick="openPaymentModalFromQuote()">${(I18N[currentLang] || I18N.en).qq_btn_pay}</button>
+          <button type="button" class="btn-case" onclick="sendQuoteToContactForm(false)">${(I18N[currentLang] || I18N.en).qq_btn_contact}</button>
         </div>
-        <p style="margin-top:8px;font-size:12px;color:#5b6777;">Note: Wire your live payment checkout (e.g., Stripe / PayPal / payment link) to this step when ready for automated micro-payments.</p>
       `;
       box.classList.add('visible');
     }
 
-    function sendQuoteToContactForm() {
-      const product = document.getElementById('qqProduct')?.value.trim() || '';
-      const specs = document.getElementById('qqSpecs')?.value.trim() || '';
-      const qty = document.getElementById('qqQty')?.value.trim() || '';
-      const dest = document.getElementById('qqDest')?.value.trim() || '';
-      const link = document.getElementById('qqLink')?.value.trim() || '';
-      const email = document.getElementById('qqEmail')?.value.trim() || '';
+    function sendQuoteToContactForm(includePayment) {
+      const dest = (document.getElementById('qqDest')?.value || '').trim();
+      const email = (document.getElementById('qqEmail')?.value || '').trim();
+      const methodLabel = includePayment ? getPaymentMethodLabel(selectedPayMethod) : '';
 
       closeModal('quickQuoteModal');
+      closeModal('paymentModal');
       jumpToContact('US$1 Quick Price Quote');
 
       if (email) document.getElementById('cEmail').value = email;
       if (dest) document.getElementById('cDest').value = dest;
-      document.getElementById('cMessage').value =
-        `[US$1 Quick Price Quote]\nProduct: ${product}\nSpecifications: ${specs}\nEstimated Quantity: ${qty}\nDestination: ${dest}\nReference/Link: ${link || 'N/A'}`;
+      document.getElementById('cMessage').value = buildLocalizedQuoteSummary(methodLabel);
     }
 
     function copyTextToClipboard(txt) {
+      const d = PAYMENT_DETAILS[currentLang] || PAYMENT_DETAILS.en;
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt).then(() => alert('Summary copied.'));
+        navigator.clipboard.writeText(txt).then(() => alert(d.copiedAlert));
       } else {
-        alert('Please select and copy the summary box.');
+        alert(d.copiedAlert);
       }
     }
 
@@ -1917,6 +2327,9 @@
       e.preventDefault();
       alert('Thank you. Your inquiry has been prepared on screen — please also send via email (wzt0328@gmail.com), WeChat (21004498), or WhatsApp (+86 186 7616 5700) if your form endpoint is not yet connected.');
     }
+
+    // Initialize payment detail text on load
+    renderPaymentDetailPanel();
   </script>
 </body>
 </html>

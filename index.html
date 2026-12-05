@@ -258,7 +258,7 @@
       from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    /* Split Pitch + Right Column (3 Contact Cards + Compact US$1 Quote Visual) */
+    /* Split Pitch + Right Column */
     .split-grid {
       display: grid;
       grid-template-columns: 1.05fr 1.95fr;
@@ -676,7 +676,7 @@
       background: var(--gold-accent);
       color: var(--navy-deep);
     }
-    /* Modal for Markdown Cases, OEM Pitch, US$1 Quote, Payment & Image Preview */
+    /* Modal Styles */
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -756,11 +756,6 @@
       color: var(--navy-mid);
       margin: 18px 0 8px;
     }
-    .md-content h3 {
-      font-size: 15.5px;
-      color: var(--navy-deep);
-      margin: 14px 0 6px;
-    }
     .md-content p {
       margin-bottom: 10px;
       color: #334155;
@@ -802,16 +797,17 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 10px;
-      background: var(--bg-light);
-      border: 1px solid var(--border-color);
-      padding: 12px 16px;
-      border-radius: 3px;
+      background: linear-gradient(115deg, #0f2537 0%, #1a365d 100%);
+      color: #ffffff;
+      border: 1px solid var(--gold-accent);
+      padding: 14px 18px;
+      border-radius: 4px;
       margin-bottom: 16px;
     }
     .payment-amount {
-      font-size: 20px;
+      font-size: 22px;
       font-weight: 800;
-      color: var(--navy-deep);
+      color: #fde047;
     }
     .payment-methods-grid {
       display: grid;
@@ -822,23 +818,26 @@
     .pay-method-btn {
       text-align: left;
       border: 1px solid var(--border-color);
+      border-top: 3px solid var(--navy-mid);
       background: #ffffff;
       padding: 14px;
       border-radius: 3px;
       cursor: pointer;
-      transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+      transition: border-color 0.2s, background 0.2s, box-shadow 0.2s, transform 0.15s;
       display: flex;
       flex-direction: column;
       gap: 4px;
     }
     .pay-method-btn:hover {
-      border-color: var(--navy-mid);
+      border-top-color: var(--gold-accent);
       background: #f8fafc;
+      transform: translateY(-1px);
     }
     .pay-method-btn.selected {
       border-color: var(--gold-hover);
+      border-top: 3px solid var(--gold-accent);
       background: var(--gold-soft);
-      box-shadow: 0 0 0 2px rgba(197, 155, 39, 0.25);
+      box-shadow: 0 6px 16px rgba(15, 37, 55, 0.08);
     }
     .pay-method-title {
       font-size: 14.5px;
@@ -849,14 +848,106 @@
       font-size: 12px;
       color: var(--text-muted);
     }
+    /* Dynamic Payment Channel Card */
     .pay-detail-panel {
-      background: #f8fafc;
+      background: #ffffff;
       border: 1px solid var(--border-color);
-      border-left: 4px solid var(--gold-accent);
-      padding: 14px 16px;
-      border-radius: 3px;
+      border-top: 3px solid var(--gold-accent);
+      padding: 18px;
+      border-radius: 4px;
       font-size: 13.5px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 14px rgba(15, 37, 55, 0.05);
+    }
+    .pay-channel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .pay-channel-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--navy-deep);
+    }
+    .pay-privacy-badge {
+      background: #f0fdfa;
+      border: 1px solid rgba(15, 118, 110, 0.35);
+      color: #0f766e;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 3px;
+    }
+    /* Dual QR Grid for WeChat Pay & Alipay on the Same Panel */
+    .qr-dual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .qr-box-card {
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      padding: 14px;
+      background: #f8fafc;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .qr-box-card.wechat-accent {
+      border-top: 3px solid #16a34a;
+    }
+    .qr-box-card.alipay-accent {
+      border-top: 3px solid #0284c7;
+    }
+    .qr-img-frame {
+      width: 175px;
+      height: 175px;
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .qr-img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .qr-img-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      padding: 8px;
+    }
+    .qr-img-frame.is-missing img {
+      display: none;
+    }
+    .qr-img-frame.is-missing .qr-img-fallback {
+      display: flex;
+    }
+    .pay-action-strip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
     }
     /* Inquiry Form */
     .inquiry-box {
@@ -983,7 +1074,7 @@
       color: #94a3b8;
     }
     @media (max-width: 900px) {
-      .split-grid, .cards-3, .service-grid, .proof-grid, .form-grid, .right-quote-card, .payment-methods-grid {
+      .split-grid, .cards-3, .service-grid, .proof-grid, .form-grid, .right-quote-card, .payment-methods-grid, .qr-dual-grid {
         grid-template-columns: 1fr;
         max-width: 100%;
       }
@@ -1509,7 +1600,7 @@
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
             <button type="button" class="btn-gold-cta" onclick="openPaymentModalFromQuote()" data-i18n="qq_btn_pay">Select Payment Method (US$1) →</button>
             <button type="submit" class="btn-case" data-i18n="qq_btn_review">Review Summary</button>
-            <button type="button" class="btn-case" onclick="sendQuoteToContactForm()" data-i18n="qq_btn_contact">Send to Contact Form Instead</button>
+            <button type="button" class="btn-case" onclick="sendQuoteToContactForm(false)" data-i18n="qq_btn_contact">Send to Contact Form Instead</button>
           </div>
         </form>
         <div id="qqPreviewBox" class="quote-preview-box"></div>
@@ -1517,7 +1608,7 @@
     </div>
   </div>
 
-  <!-- Modal 4: Payment Method & Checkout Selector -->
+  <!-- Modal 4: Payment Method & Checkout Selector (Privacy-Protected, Direct PayPal Email Connected) -->
   <div id="paymentModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('paymentModal')">
     <div class="modal-panel">
       <div class="modal-header">
@@ -1527,37 +1618,38 @@
       <div class="modal-body">
         <div class="payment-summary-bar">
           <div>
-            <div style="font-size:12px;color:#5b6777;" data-i18n="pay_item_label">Single-Product Indicative Price Check (Creditable)</div>
-            <div id="payProductSummary" style="font-size:14px;font-weight:700;color:#0f2537;margin-top:2px;">—</div>
+            <div style="font-size:12px;color:#cbd5e1;" data-i18n="pay_item_label">Single-Product Indicative Price Check (Creditable)</div>
+            <div id="payProductSummary" style="font-size:14px;font-weight:700;color:#ffffff;margin-top:2px;">—</div>
           </div>
           <div class="payment-amount">US$1.00</div>
         </div>
 
         <div style="font-size:13px;font-weight:700;color:#0f2537;margin-bottom:10px;" data-i18n="pay_choose_prompt">Choose your preferred payment method:</div>
         <div class="payment-methods-grid" id="paymentMethodsGrid">
-          <button type="button" class="pay-method-btn selected" data-method="card" onclick="selectPaymentMethod('card', this)">
+          <button type="button" class="pay-method-btn selected" data-method="paypal" onclick="selectPaymentMethod('paypal', this)">
+            <span class="pay-method-title" data-i18n="pay_m_paypal">🅿️ PayPal Checkout</span>
+            <span class="pay-method-sub" data-i18n="pay_m_paypal_sub">Pay securely via PayPal gateway (US$1.00)</span>
+          </button>
+          <button type="button" class="pay-method-btn" data-method="ewallet" onclick="selectPaymentMethod('ewallet', this)">
+            <span class="pay-method-title" data-i18n="pay_m_ewallet">📱 WeChat Pay &amp; Alipay QR</span>
+            <span class="pay-method-sub" data-i18n="pay_m_ewallet_sub">Scan WeChat Pay or Alipay QR code on one screen</span>
+          </button>
+          <button type="button" class="pay-method-btn" data-method="card" onclick="selectPaymentMethod('card', this)">
             <span class="pay-method-title" data-i18n="pay_m_card">💳 Credit / Debit Card (Stripe)</span>
             <span class="pay-method-sub" data-i18n="pay_m_card_sub">Visa, Mastercard, Amex · Instant international checkout</span>
           </button>
-          <button type="button" class="pay-method-btn" data-method="paypal" onclick="selectPaymentMethod('paypal', this)">
-            <span class="pay-method-title" data-i18n="pay_m_paypal">🅿️ PayPal</span>
-            <span class="pay-method-sub" data-i18n="pay_m_paypal_sub">Pay with PayPal balance or linked card</span>
-          </button>
-          <button type="button" class="pay-method-btn" data-method="ewallet" onclick="selectPaymentMethod('ewallet', this)">
-            <span class="pay-method-title" data-i18n="pay_m_ewallet">📱 WeChat Pay / Alipay</span>
-            <span class="pay-method-sub" data-i18n="pay_m_ewallet_sub">Direct QR / account settlement for China &amp; HK</span>
-          </button>
           <button type="button" class="pay-method-btn" data-method="direct" onclick="selectPaymentMethod('direct', this)">
             <span class="pay-method-title" data-i18n="pay_m_direct">🧾 Payment Link / Direct Desk</span>
-            <span class="pay-method-sub" data-i18n="pay_m_direct_sub">Send inquiry &amp; get payment link via email/WhatsApp</span>
+            <span class="pay-method-sub" data-i18n="pay_m_direct_sub">Submit request first &amp; receive payment link</span>
           </button>
         </div>
 
+        <!-- Dynamic Payment Info Panel -->
         <div id="payDetailPanel" class="pay-detail-panel"></div>
 
         <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;">
           <button type="button" class="btn-case" onclick="backToQuoteModal()" data-i18n="pay_btn_back">← Back to Quote Form</button>
-          <button type="button" class="btn-gold-cta" onclick="confirmPaymentSelection()" data-i18n="pay_btn_confirm">Confirm Payment Method &amp; Prepare Order</button>
+          <button type="button" class="btn-gold-cta" onclick="confirmPaymentSelection()" data-i18n="pay_btn_confirm">Confirm &amp; Generate Order Summary</button>
         </div>
         <div id="payConfirmBox" class="quote-preview-box"></div>
       </div>
@@ -1585,7 +1677,16 @@
 
   <script>
     let currentLang = 'en';
-    let selectedPayMethod = 'card';
+    let selectedPayMethod = 'paypal';
+
+    // Backend payment configuration (your receiving email is never printed in the UI)
+    const PAYMENT_GATEWAY_CONFIG = {
+      paypalRecipientEmail: 'wzt0328@gmail.com',
+      paypalCheckoutUrl: '',
+      stripeCheckoutUrl: '',
+      wechatQrImage: 'images/wechat-qr.jpg',
+      alipayQrImage: 'images/alipay-qr.jpg'
+    };
 
     const I18N = {
       en: {
@@ -1644,14 +1745,14 @@
         pay_choose_prompt: 'Choose your preferred payment method:',
         pay_m_card: '💳 Credit / Debit Card (Stripe)',
         pay_m_card_sub: 'Visa, Mastercard, Amex · Instant international checkout',
-        pay_m_paypal: '🅿️ PayPal',
-        pay_m_paypal_sub: 'Pay with PayPal balance or linked card',
-        pay_m_ewallet: '📱 WeChat Pay / Alipay',
-        pay_m_ewallet_sub: 'Direct QR / account settlement for China & HK',
+        pay_m_paypal: '🅿️ PayPal Checkout',
+        pay_m_paypal_sub: 'Pay securely via PayPal gateway (US$1.00)',
+        pay_m_ewallet: '📱 WeChat Pay & Alipay QR',
+        pay_m_ewallet_sub: 'Scan WeChat Pay or Alipay QR code on one screen',
         pay_m_direct: '🧾 Payment Link / Direct Desk',
-        pay_m_direct_sub: 'Send inquiry & get payment link via email/WhatsApp',
+        pay_m_direct_sub: 'Submit request first & receive payment link',
         pay_btn_back: '← Back to Quote Form',
-        pay_btn_confirm: 'Confirm Payment Method & Prepare Order',
+        pay_btn_confirm: 'Confirm & Generate Order Summary',
         o1_hint: 'Click for Private Label Copy Paper OEM Details',
         btn_zoom: 'Zoom View',
         btn_view_case: 'View Case',
@@ -1713,14 +1814,14 @@
         pay_choose_prompt: '請選擇你要使用的支付方式：',
         pay_m_card: '💳 信用卡 / 簽帳金融卡（Stripe）',
         pay_m_card_sub: '支援 Visa、Mastercard、Amex · 國際即時結帳',
-        pay_m_paypal: '🅿️ PayPal',
-        pay_m_paypal_sub: '使用 PayPal 帳戶餘額或綁定卡片支付',
-        pay_m_ewallet: '📱 微信支付 / 支付寶',
-        pay_m_ewallet_sub: '適合中國大陸與港澳地區 QR / 帳號收款',
-        pay_m_direct: '🧾 付款連結 / 人工對接',
-        pay_m_direct_sub: '先帶入表單或透過信箱／WhatsApp 取得收款連結',
+        pay_m_paypal: '🅿️ PayPal 安全結帳',
+        pay_m_paypal_sub: '透過 PayPal 結帳通道支付 US$1.00（不公開個人帳號）',
+        pay_m_ewallet: '📱 微信支付 & 支付寶二維碼',
+        pay_m_ewallet_sub: '同一畫面顯示微信與支付寶收款碼，掃碼即付',
+        pay_m_direct: '🧾 付款連結 / 客服對接',
+        pay_m_direct_sub: '先送出查詢明細並取得專屬付款連結',
         pay_btn_back: '← 返回報價表單',
-        pay_btn_confirm: '確認支付方式並產生訂單摘要',
+        pay_btn_confirm: '確認並產生訂單摘要',
         o1_hint: '點擊查看「你的紙張，你的品牌」自有品牌影印紙方案',
         btn_zoom: '放大檢視',
         btn_view_case: '查看案例',
@@ -1782,14 +1883,14 @@
         pay_choose_prompt: '请选择你要使用的支付方式：',
         pay_m_card: '💳 信用卡 / 借记卡（Stripe）',
         pay_m_card_sub: '支持 Visa、Mastercard、Amex · 国际即时结账',
-        pay_m_paypal: '🅿️ PayPal',
-        pay_m_paypal_sub: '使用 PayPal 账户余额或绑定银行卡支付',
-        pay_m_ewallet: '📱 微信支付 / 支付宝',
-        pay_m_ewallet_sub: '适合中国大陆与港澳地区扫码／账号收款',
-        pay_m_direct: '🧾 付款链接 / 人工对接',
-        pay_m_direct_sub: '先带入表单或通过邮箱／WhatsApp 获取收款链接',
+        pay_m_paypal: '🅿️ PayPal 安全结账',
+        pay_m_paypal_sub: '通过 PayPal 结账通道支付 US$1.00（不公开个人账号）',
+        pay_m_ewallet: '📱 微信支付 & 支付宝二维码',
+        pay_m_ewallet_sub: '同一页面显示微信与支付宝收款码，扫码即付',
+        pay_m_direct: '🧾 付款链接 / 客服对接',
+        pay_m_direct_sub: '先提交查询明细并获取专属付款链接',
         pay_btn_back: '← 返回报价表单',
-        pay_btn_confirm: '确认支付方式并生成订单摘要',
+        pay_btn_confirm: '确认并生成订单摘要',
         o1_hint: '点击查看「你的纸张，你的品牌」自有品牌复印纸方案',
         btn_zoom: '放大查看',
         btn_view_case: '查看案例',
@@ -1851,14 +1952,14 @@
         pay_choose_prompt: 'Seleccione su método de pago preferido:',
         pay_m_card: '💳 Tarjeta de Crédito / Débito (Stripe)',
         pay_m_card_sub: 'Visa, Mastercard, Amex · Pago internacional inmediato',
-        pay_m_paypal: '🅿️ PayPal',
-        pay_m_paypal_sub: 'Pague con su saldo PayPal o tarjeta asociada',
-        pay_m_ewallet: '📱 WeChat Pay / Alipay',
-        pay_m_ewallet_sub: 'Liquidación directa para China y HK',
+        pay_m_paypal: '🅿️ Pago Seguro PayPal',
+        pay_m_paypal_sub: 'Pague mediante pasarela PayPal (US$1.00)',
+        pay_m_ewallet: '📱 QR WeChat Pay y Alipay',
+        pay_m_ewallet_sub: 'Escanee código QR de WeChat o Alipay en la misma vista',
         pay_m_direct: '🧾 Enlace de Pago / Atención Directa',
-        pay_m_direct_sub: 'Envíe su consulta y reciba enlace por correo o WhatsApp',
+        pay_m_direct_sub: 'Envíe su solicitud y reciba enlace de pago',
         pay_btn_back: '← Volver al Formulario',
-        pay_btn_confirm: 'Confirmar Método y Preparar Orden',
+        pay_btn_confirm: 'Confirmar y Generar Resumen',
         o1_hint: 'Clic para Ver Detalles OEM de Papel de Copia Marca Propia',
         btn_zoom: 'Ampliar',
         btn_view_case: 'Ver Caso',
@@ -1866,43 +1967,95 @@
       }
     };
 
-    const PAYMENT_DETAILS = {
+    const PAYMENT_CHANNEL_TEXT = {
       zh_tw: {
-        card: '<strong>信用卡 / 簽帳金融卡（Stripe）：</strong>支援國際信用卡即時支付 US$1.00。正式上線時可將確認按鈕綁定至你的 Stripe Payment Link 或 Checkout Session。',
-        paypal: '<strong>PayPal：</strong>支援全球買家使用 PayPal 支付 US$1.00，交易紀錄清楚、對帳方便。正式上線時可綁定你的 PayPal.me 或 PayPal Checkout 按鈕。',
-        ewallet: '<strong>微信支付 / 支付寶：</strong>適合中國大陸、香港或熟悉人民幣／跨境錢包支付的客戶（WeChat：<code>21004498</code>），亦可搭配收款 QR Code 或跨境收款連結。',
-        direct: '<strong>付款連結 / 人工對接：</strong>不想直接線上刷卡時，可一鍵將報價明細帶入聯絡表單，或直接透過信箱 <code>wzt0328@gmail.com</code> / WhatsApp <code>+86 186 7616 5700</code> 取得收款連結。',
-        confirmedTitle: '已選擇支付方式與訂單摘要（US$1.00）',
+        privacyBadge: '隱私保護 · 不公開個人收款帳號',
+        cardTitle: '信用卡 / 簽帳金融卡安全結帳（Stripe）',
+        cardDesc: '支援 Visa、Mastercard、American Express 國際信用卡即時支付 US$1.00。結帳全程透過加密通道完成，頁面不顯示任何個人銀行資訊。',
+        cardBtn: '前往信用卡安全支付（US$1.00）→',
+        paypalTitle: 'PayPal 國際安全結帳通道',
+        paypalDesc: '點擊下方按鈕前往 PayPal 官方結帳頁面完成 US$1.00 付款（系統已直接連接後台收款信箱，不在網頁畫面上公開顯示個人 PayPal 帳號）。',
+        paypalBtn: '前往 PayPal 安全支付（US$1.00）→',
+        qrTitle: '微信支付 & 支付寶收款二維碼（同一頁面掃碼）',
+        qrDesc: '請使用手機微信或支付寶掃描下方對應二維碼支付 US$1.00（約人民幣 7.2 元），付款備註請填寫你的信箱或產品名稱。點擊二維碼可放大檢視。',
+        wechatLabel: '微信支付 WeChat Pay',
+        alipayLabel: '支付寶 Alipay',
+        qrUploadHint: '上傳至 GitHub 後自動顯示',
+        qrZoomHint: '點擊放大掃碼',
+        directTitle: '付款連結 / 客服人工對接',
+        directDesc: '若你需要專案報價單、多品項打包或指定收款連結，請點擊下方按鈕將已填寫的產品明細帶入聯絡表單，我們將在 24 小時內回覆。',
+        directBtn: '帶入聯絡表單並取得付款連結 →',
+        gatewayNotConfigured: '後台收款連結尚未綁定：已為你自動生成訂單摘要，請點擊下方「帶入聯絡表單送出」或複製摘要發送給我們以取得即時付款連結。',
+        confirmedTitle: '已確認支付方式與訂單摘要（US$1.00）',
         copyBtn: '複製訂單摘要',
         toContactBtn: '帶入聯絡表單送出 →',
         copiedAlert: '已複製訂單摘要。'
       },
       zh_cn: {
-        card: '<strong>信用卡 / 借记卡（Stripe）：</strong>支持国际信用卡即时支付 US$1.00。正式上线时可将确认按钮绑定至你的 Stripe Payment Link 或 Checkout Session。',
-        paypal: '<strong>PayPal：</strong>支持全球买家使用 PayPal 支付 US$1.00，交易记录清晰、对账便捷。正式上线时可绑定你的 PayPal.me 或 PayPal Checkout 按钮。',
-        ewallet: '<strong>微信支付 / 支付宝：</strong>适合中国大陆、香港或使用微信／支付宝的客户（WeChat：<code>21004498</code>），也可搭配收款二维码或支付链接。',
-        direct: '<strong>付款链接 / 人工对接：</strong>若暂不直接线上支付，可一键将报价明细带入联系表单，或通过邮箱 <code>wzt0328@gmail.com</code> / WhatsApp <code>+86 186 7616 5700</code> 获取收款链接。',
-        confirmedTitle: '已选择支付方式与订单摘要（US$1.00）',
+        privacyBadge: '隐私保护 · 不公开个人收款账号',
+        cardTitle: '信用卡 / 借记卡安全结账（Stripe）',
+        cardDesc: '支持 Visa、Mastercard、American Express 国际信用卡即时支付 US$1.00。结账全程通过加密通道完成，页面不显示任何个人银行信息。',
+        cardBtn: '前往信用卡安全支付（US$1.00）→',
+        paypalTitle: 'PayPal 国际安全结账通道',
+        paypalDesc: '点击下方按钮前往 PayPal 官方结账页面完成 US$1.00 付款（系统已直接连接后台收款邮箱，不在网页画面上公开显示个人 PayPal 账号）。',
+        paypalBtn: '前往 PayPal 安全支付（US$1.00）→',
+        qrTitle: '微信支付 & 支付宝收款二维码（同一页面扫码）',
+        qrDesc: '请使用手机微信或支付宝扫描下方对应二维码支付 US$1.00（约人民币 7.2 元），付款备注请填写你的邮箱或产品名称。点击二维码可放大查看。',
+        wechatLabel: '微信支付 WeChat Pay',
+        alipayLabel: '支付宝 Alipay',
+        qrUploadHint: '上传至 GitHub 后自动显示',
+        qrZoomHint: '点击放大扫码',
+        directTitle: '付款链接 / 客服人工对接',
+        directDesc: '若你需要项目报价单、多品项打包或指定收款链接，请点击下方按钮将已填写的产品明细带入联系表单，我们将在 24 小时内回复。',
+        directBtn: '带入联系表单并获取付款链接 →',
+        gatewayNotConfigured: '后台收款链接尚未绑定：已为你自动生成订单摘要，请点击下方「带入联系表单提交」或复制摘要发送给我们以获取即时付款链接。',
+        confirmedTitle: '已确认支付方式与订单摘要（US$1.00）',
         copyBtn: '复制订单摘要',
         toContactBtn: '带入联系表单提交 →',
         copiedAlert: '已复制订单摘要。'
       },
       en: {
-        card: '<strong>Credit / Debit Card (Stripe):</strong> Instant international card checkout for US$1.00. Connect the confirm button to your Stripe Payment Link or Checkout when going live.',
-        paypal: '<strong>PayPal:</strong> Convenient checkout via PayPal balance or linked card for US$1.00. Connect your PayPal.me or PayPal Checkout link when going live.',
-        ewallet: '<strong>WeChat Pay / Alipay:</strong> Suitable for China & HK settlements (WeChat: <code>21004498</code>), or pair with your QR / payment link.',
-        direct: '<strong>Payment Link / Direct Desk:</strong> Prefill the contact form with your quote details, or reach out via <code>wzt0328@gmail.com</code> / WhatsApp <code>+86 186 7616 5700</code> to receive a payment link.',
-        confirmedTitle: 'Payment Method Selected & Order Summary (US$1.00)',
+        privacyBadge: 'Privacy Protected · No Personal Account Exposed',
+        cardTitle: 'Credit / Debit Card Checkout (Stripe)',
+        cardDesc: 'Pay US$1.00 securely with Visa, Mastercard, or American Express. Processed via encrypted checkout without exposing personal banking details.',
+        cardBtn: 'Proceed to Card Checkout (US$1.00) →',
+        paypalTitle: 'PayPal Secure Gateway',
+        paypalDesc: 'Click below to pay US$1.00 via PayPal checkout. Connected directly to the receiving account in the backend without displaying personal PayPal details on this page.',
+        paypalBtn: 'Proceed to PayPal Checkout (US$1.00) →',
+        qrTitle: 'WeChat Pay & Alipay QR Codes (Side-by-Side)',
+        qrDesc: 'Scan either QR code below with WeChat or Alipay to pay US$1.00 (~RMB 7.2). Include your email or product name in the payment note. Click any QR code to zoom.',
+        wechatLabel: 'WeChat Pay',
+        alipayLabel: 'Alipay',
+        qrUploadHint: 'Displays once uploaded to GitHub',
+        qrZoomHint: 'Click to zoom QR',
+        directTitle: 'Payment Link / Direct Desk',
+        directDesc: 'Prefer an invoice link or multi-item bundle? Transfer your filled product details into our contact form and receive a direct payment link within 24 hours.',
+        directBtn: 'Send to Contact Form for Payment Link →',
+        gatewayNotConfigured: 'Live checkout link is not yet connected in backend config: your order summary has been generated below — click "Send to Contact Form" or copy the summary to receive your link.',
+        confirmedTitle: 'Payment Method Confirmed & Order Summary (US$1.00)',
         copyBtn: 'Copy Order Summary',
         toContactBtn: 'Send to Contact Form →',
         copiedAlert: 'Order summary copied.'
       },
       es: {
-        card: '<strong>Tarjeta de Crédito / Débito (Stripe):</strong> Pago internacional inmediato de US$1.00. Conecte su enlace de pago de Stripe al publicar en producción.',
-        paypal: '<strong>PayPal:</strong> Pago ágil de US$1.00 con saldo PayPal o tarjeta vinculada. Conecte su enlace de PayPal al publicar.',
-        ewallet: '<strong>WeChat Pay / Alipay:</strong> Ideal para liquidaciones en China y HK (WeChat: <code>21004498</code>) o mediante código QR.',
-        direct: '<strong>Enlace de Pago / Atención Directa:</strong> Lleve los datos al formulario de contacto o escriba a <code>wzt0328@gmail.com</code> / WhatsApp <code>+86 186 7616 5700</code> para recibir el enlace de pago.',
-        confirmedTitle: 'Método Seleccionado y Resumen (US$1.00)',
+        privacyBadge: 'Privacidad Protegida · Sin Datos Personales Expuestos',
+        cardTitle: 'Pago con Tarjeta de Crédito / Débito (Stripe)',
+        cardDesc: 'Pague US$1.00 de forma segura con Visa, Mastercard o American Express mediante pasarela cifrada.',
+        cardBtn: 'Ir al Pago con Tarjeta (US$1.00) →',
+        paypalTitle: 'Pasarela Segura PayPal',
+        paypalDesc: 'Haga clic abajo para pagar US$1.00 a través de PayPal. Conectado directamente en segundo plano sin mostrar su cuenta personal en la página.',
+        paypalBtn: 'Ir al Pago con PayPal (US$1.00) →',
+        qrTitle: 'Códigos QR de WeChat Pay y Alipay (En la Misma Vista)',
+        qrDesc: 'Escanee cualquiera de los códigos QR con WeChat o Alipay para pagar US$1.00 (~RMB 7.2). Indique su correo o producto en la nota. Haga clic para ampliar.',
+        wechatLabel: 'WeChat Pay',
+        alipayLabel: 'Alipay',
+        qrUploadHint: 'Se mostrará al subir a GitHub',
+        qrZoomHint: 'Clic para ampliar QR',
+        directTitle: 'Enlace de Pago / Atención Directa',
+        directDesc: '¿Prefiere un enlace de pago directo? Pase los datos de su producto al formulario de contacto y le responderemos en 24 horas.',
+        directBtn: 'Enviar al Formulario de Contacto →',
+        gatewayNotConfigured: 'El enlace de pago automático aún no está conectado: hemos preparado su resumen abajo para enviarlo por el formulario de contacto.',
+        confirmedTitle: 'Método Confirmado y Resumen (US$1.00)',
         copyBtn: 'Copiar Resumen',
         toContactBtn: 'Pasar al Formulario de Contacto →',
         copiedAlert: 'Resumen copiado.'
@@ -2019,7 +2172,6 @@
         }
       });
 
-      // Refresh payment modal details and info modal if open
       renderPaymentDetailPanel();
       updatePaymentSummaryHeader();
       const infoModal = document.getElementById('infoModal');
@@ -2112,6 +2264,8 @@
       selectedPayMethod = methodKey;
       document.querySelectorAll('.pay-method-btn').forEach(b => b.classList.remove('selected'));
       if (btnEl) btnEl.classList.add('selected');
+      const confirmBox = document.getElementById('payConfirmBox');
+      if (confirmBox) confirmBox.classList.remove('visible');
       renderPaymentDetailPanel();
     }
 
@@ -2134,8 +2288,109 @@
     function renderPaymentDetailPanel() {
       const panel = document.getElementById('payDetailPanel');
       if (!panel) return;
-      const d = PAYMENT_DETAILS[currentLang] || PAYMENT_DETAILS.en;
-      panel.innerHTML = d[selectedPayMethod] || d.card;
+      const t = PAYMENT_CHANNEL_TEXT[currentLang] || PAYMENT_CHANNEL_TEXT.en;
+
+      if (selectedPayMethod === 'paypal') {
+        panel.innerHTML = `
+          <div class="pay-channel-header">
+            <span class="pay-channel-title">${t.paypalTitle}</span>
+            <span class="pay-privacy-badge">${t.privacyBadge}</span>
+          </div>
+          <p style="color:#475569;line-height:1.55;">${t.paypalDesc}</p>
+          <div class="pay-action-strip">
+            <button type="button" class="btn-gold-cta" onclick="launchGatewayCheckout('paypal')">${t.paypalBtn}</button>
+          </div>
+        `;
+      } else if (selectedPayMethod === 'ewallet') {
+        panel.innerHTML = `
+          <div class="pay-channel-header">
+            <span class="pay-channel-title">${t.qrTitle}</span>
+            <span class="pay-privacy-badge">${t.privacyBadge}</span>
+          </div>
+          <p style="color:#475569;line-height:1.55;">${t.qrDesc}</p>
+          <div class="qr-dual-grid">
+            <div class="qr-box-card wechat-accent">
+              <strong style="color:#15803d;font-size:14px;">${t.wechatLabel}</strong>
+              <div class="qr-img-frame" onclick="openImageModal('${PAYMENT_GATEWAY_CONFIG.wechatQrImage}', '${t.wechatLabel}')">
+                <img src="${PAYMENT_GATEWAY_CONFIG.wechatQrImage}" alt="${t.wechatLabel}" onerror="markMissingQr(this)" />
+                <div class="qr-img-fallback">
+                  <strong>images/wechat-qr.jpg</strong>
+                  <span>${t.qrUploadHint}</span>
+                </div>
+              </div>
+              <button type="button" class="link-btn" onclick="openImageModal('${PAYMENT_GATEWAY_CONFIG.wechatQrImage}', '${t.wechatLabel}')">${t.qrZoomHint}</button>
+            </div>
+            <div class="qr-box-card alipay-accent">
+              <strong style="color:#0369a1;font-size:14px;">${t.alipayLabel}</strong>
+              <div class="qr-img-frame" onclick="openImageModal('${PAYMENT_GATEWAY_CONFIG.alipayQrImage}', '${t.alipayLabel}')">
+                <img src="${PAYMENT_GATEWAY_CONFIG.alipayQrImage}" alt="${t.alipayLabel}" onerror="markMissingQr(this)" />
+                <div class="qr-img-fallback">
+                  <strong>images/alipay-qr.jpg</strong>
+                  <span>${t.qrUploadHint}</span>
+                </div>
+              </div>
+              <button type="button" class="link-btn" onclick="openImageModal('${PAYMENT_GATEWAY_CONFIG.alipayQrImage}', '${t.alipayLabel}')">${t.qrZoomHint}</button>
+            </div>
+          </div>
+        `;
+      } else if (selectedPayMethod === 'card') {
+        panel.innerHTML = `
+          <div class="pay-channel-header">
+            <span class="pay-channel-title">${t.cardTitle}</span>
+            <span class="pay-privacy-badge">${t.privacyBadge}</span>
+          </div>
+          <p style="color:#475569;line-height:1.55;">${t.cardDesc}</p>
+          <div class="pay-action-strip">
+            <button type="button" class="btn-gold-cta" onclick="launchGatewayCheckout('card')">${t.cardBtn}</button>
+          </div>
+        `;
+      } else {
+        panel.innerHTML = `
+          <div class="pay-channel-header">
+            <span class="pay-channel-title">${t.directTitle}</span>
+            <span class="pay-privacy-badge">${t.privacyBadge}</span>
+          </div>
+          <p style="color:#475569;line-height:1.55;">${t.directDesc}</p>
+          <div class="pay-action-strip">
+            <button type="button" class="btn-gold-cta" onclick="sendQuoteToContactForm(true)">${t.directBtn}</button>
+          </div>
+        `;
+      }
+    }
+
+    function buildPayPalCheckoutUrl() {
+      const customUrl = (PAYMENT_GATEWAY_CONFIG.paypalCheckoutUrl || '').trim();
+      if (customUrl) return customUrl;
+
+      const recipient = (PAYMENT_GATEWAY_CONFIG.paypalRecipientEmail || '').trim();
+      if (!recipient) return '';
+
+      const product = (document.getElementById('qqProduct')?.value || 'China Indicative Price Check').trim();
+      const qty = (document.getElementById('qqQty')?.value || '1').trim();
+      const itemName = `${product} (${qty}) - US$1 Quote`;
+
+      const params = new URLSearchParams({
+        cmd: '_xclick',
+        business: recipient,
+        item_name: itemName,
+        amount: '1.00',
+        currency_code: 'USD',
+        no_shipping: '1'
+      });
+
+      return `https://www.paypal.com/cgi-bin/webscr?${params.toString()}`;
+    }
+
+    function launchGatewayCheckout(channel) {
+      const url = channel === 'paypal'
+        ? buildPayPalCheckoutUrl()
+        : (PAYMENT_GATEWAY_CONFIG.stripeCheckoutUrl || '').trim();
+
+      if (url) {
+        window.open(url, '_blank', 'noopener,noreferrer');
+      } else {
+        confirmPaymentSelection(true);
+      }
     }
 
     function getPaymentMethodLabel(methodKey) {
@@ -2209,18 +2464,22 @@
       ].join('\n');
     }
 
-    function confirmPaymentSelection() {
-      const d = PAYMENT_DETAILS[currentLang] || PAYMENT_DETAILS.en;
+    function confirmPaymentSelection(showNotConfiguredNotice) {
+      const t = PAYMENT_CHANNEL_TEXT[currentLang] || PAYMENT_CHANNEL_TEXT.en;
       const methodLabel = getPaymentMethodLabel(selectedPayMethod);
       const summaryText = buildLocalizedQuoteSummary(methodLabel);
       const box = document.getElementById('payConfirmBox');
       if (!box) return;
+      const noticeHtml = showNotConfiguredNotice
+        ? `<p style="color:#92400e;background:#fef3c7;border:1px solid #f59e0b;padding:8px 10px;border-radius:3px;margin-bottom:10px;font-size:12.5px;">${t.gatewayNotConfigured}</p>`
+        : '';
       box.innerHTML = `
-        <strong style="color:#0f2537;">${d.confirmedTitle}</strong>
+        ${noticeHtml}
+        <strong style="color:#0f2537;">${t.confirmedTitle}</strong>
         <pre style="white-space:pre-wrap;margin:10px 0;font-family:inherit;background:#ffffff;padding:10px;border:1px solid #dce2ea;border-radius:3px;">${summaryText.replace(/</g, '&lt;')}</pre>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <button type="button" class="btn-case" onclick="copyTextToClipboard(\`${summaryText.replace(/`/g, '\\`')}\`)">${d.copyBtn}</button>
-          <button type="button" class="btn-gold-cta" onclick="sendQuoteToContactForm(true)">${d.toContactBtn}</button>
+          <button type="button" class="btn-case" onclick="copyTextToClipboard(\`${summaryText.replace(/`/g, '\\`')}\`)">${t.copyBtn}</button>
+          <button type="button" class="btn-gold-cta" onclick="sendQuoteToContactForm(true)">${t.toContactBtn}</button>
         </div>
       `;
       box.classList.add('visible');
@@ -2233,6 +2492,11 @@
 
     function markMissingImage(imgEl) {
       const wrap = imgEl.closest('.proof-img-wrap, .quote-visual-trigger');
+      if (wrap) wrap.classList.add('is-missing');
+    }
+
+    function markMissingQr(imgEl) {
+      const wrap = imgEl.closest('.qr-img-frame');
       if (wrap) wrap.classList.add('is-missing');
     }
 
@@ -2315,11 +2579,11 @@
     }
 
     function copyTextToClipboard(txt) {
-      const d = PAYMENT_DETAILS[currentLang] || PAYMENT_DETAILS.en;
+      const t = PAYMENT_CHANNEL_TEXT[currentLang] || PAYMENT_CHANNEL_TEXT.en;
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt).then(() => alert(d.copiedAlert));
+        navigator.clipboard.writeText(txt).then(() => alert(t.copiedAlert));
       } else {
-        alert(d.copiedAlert);
+        alert(t.copiedAlert);
       }
     }
 
@@ -2328,7 +2592,6 @@
       alert('Thank you. Your inquiry has been prepared on screen — please also send via email (wzt0328@gmail.com), WeChat (21004498), or WhatsApp (+86 186 7616 5700) if your form endpoint is not yet connected.');
     }
 
-    // Initialize payment detail text on load
     renderPaymentDetailPanel();
   </script>
 </body>

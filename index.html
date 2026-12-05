@@ -344,6 +344,32 @@
       background: #f8fafc;
       border-top: 3px solid var(--navy-deep);
       border-radius: 2px;
+      display: flex;
+      flex-direction: column;
+    }
+    .service-card.interactive-card {
+      cursor: pointer;
+      transition: box-shadow 0.2s, border-color 0.2s, transform 0.2s, background 0.2s;
+    }
+    .service-card.interactive-card:hover {
+      border-top-color: var(--gold-accent);
+      background: #ffffff;
+      box-shadow: 0 10px 24px rgba(15, 37, 55, 0.09);
+      transform: translateY(-2px);
+    }
+    .card-cta-hint {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border-color);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold-hover);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .service-card.interactive-card:hover .card-cta-hint {
+      color: var(--navy-deep);
     }
     .service-card h4 {
       font-size: 17px;
@@ -461,6 +487,7 @@
       border-radius: 2px;
       margin-bottom: 10px;
       letter-spacing: 0.4px;
+      align-self: flex-start;
     }
     .badge-tag.teal {
       background: #f0fdfa;
@@ -544,7 +571,7 @@
       background: var(--gold-accent);
       color: var(--navy-deep);
     }
-    /* Modal for Markdown Cases & Image Preview */
+    /* Modal for Markdown Cases, OEM Pitch & Image Preview */
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -564,12 +591,15 @@
       border-top: 4px solid var(--gold-accent);
       border-radius: 4px;
       width: 100%;
-      max-width: 780px;
-      max-height: 86vh;
+      max-width: 820px;
+      max-height: 88vh;
       display: flex;
       flex-direction: column;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
       overflow: hidden;
+    }
+    .modal-panel.wide-modal {
+      max-width: 980px;
     }
     .modal-header {
       display: flex;
@@ -605,6 +635,9 @@
       overflow-y: auto;
       font-size: 14.5px;
       color: var(--text-main);
+    }
+    .modal-body.no-pad {
+      padding: 0;
     }
     .md-content h1 {
       font-size: 22px;
@@ -858,7 +891,7 @@
   <!-- Breadcrumb Bar -->
   <div class="breadcrumb-bar">
     <div class="container">
-      <span data-i18n="bread_prefix">Current Location:</span> Home &raquo; <span id="breadcrumbCurrent" data-i18n="bc_home">Home & Contact</span>
+      <span data-i18n="bread_prefix">Current Location:</span> Home &raquo; <span id="breadcrumbCurrent">Home & Contact</span>
     </div>
   </div>
   <!-- Main Content -->
@@ -934,8 +967,8 @@
         </div>
         <!-- Business Confidence Photos Section -->
         <div class="section-header">
-          <h3 data-i18n="proof_sec_title">Field Proof & On-Site Execution（現場實證與履約實拍）</h3>
-          <p data-i18n="proof_sec_sub">實地核廠、品檢測試與裝櫃發運現場照片（存放於 GitHub <code>images/</code> 資料夾，更新圖片無需更動主頁骨架）。</p>
+          <h3 data-i18n="proof_sec_title">Field Proof & On-Site Execution</h3>
+          <p data-i18n="proof_sec_sub">On-site factory checks, QC testing, and container loading photos stored in GitHub <code>images/</code>.</p>
         </div>
         <div class="proof-grid">
           <div class="proof-card">
@@ -943,16 +976,16 @@
               <img src="images/proof-01.jpg" alt="工廠實地核驗與產線查核" onerror="markMissingImage(this)" />
               <div class="proof-placeholder">
                 <strong>images/proof-01.jpg</strong>
-                <span data-i18n="img_placeholder_hint">上傳實拍照片後將自動顯示</span>
+                <span data-i18n="img_placeholder_hint">Will display automatically after uploading photo</span>
               </div>
             </div>
             <div class="proof-body">
               <span class="badge-tag" data-i18n="proof1_badge">ON-SITE AUDIT</span>
-              <h4 data-i18n="proof1_title">工廠實地核驗與產線查核</h4>
-              <p data-i18n="proof1_desc">核對營業執照與實際生產設備，降低空殼貿易商與轉包風險。</p>
+              <h4 data-i18n="proof1_title">On-Site Factory Audit & Production Check</h4>
+              <p data-i18n="proof1_desc">Verify business licenses and actual machinery to reduce shell-trader and subcontracting risks.</p>
               <div class="proof-actions">
-                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-01.jpg', getProofTitle('proof1'))">放大查看</button>
-                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/paper.md', getCaseTitle('paper'))">查看相關案例</button>
+                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-01.jpg', getProofTitle('proof1'))">Zoom View</button>
+                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/paper.md', getCaseTitle('paper'))">View Case</button>
               </div>
             </div>
           </div>
@@ -961,16 +994,16 @@
               <img src="images/proof-02.jpg" alt="出貨前品檢與設備狀態測試" onerror="markMissingImage(this)" />
               <div class="proof-placeholder">
                 <strong>images/proof-02.jpg</strong>
-                <span data-i18n="img_placeholder_hint">上傳實拍照片後將自動顯示</span>
+                <span data-i18n="img_placeholder_hint">Will display automatically after uploading photo</span>
               </div>
             </div>
             <div class="proof-body">
               <span class="badge-tag teal" data-i18n="proof2_badge">QC & TESTING</span>
-              <h4 data-i18n="proof2_title">出貨前品檢與設備狀態測試</h4>
-              <p data-i18n="proof2_desc">核對規格、克重、型號相容性與功能測試，尾款放行前把關品質。</p>
+              <h4 data-i18n="proof2_title">Pre-Shipment QC & Equipment Testing</h4>
+              <p data-i18n="proof2_desc">Check specifications, paper weight, model compatibility, and function before balance release.</p>
               <div class="proof-actions">
-                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-02.jpg', getProofTitle('proof2'))">放大查看</button>
-                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/copiers.md', getCaseTitle('copiers'))">查看相關案例</button>
+                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-02.jpg', getProofTitle('proof2'))">Zoom View</button>
+                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/copiers.md', getCaseTitle('copiers'))">View Case</button>
               </div>
             </div>
           </div>
@@ -979,16 +1012,16 @@
               <img src="images/proof-03.jpg" alt="裝櫃監控與跨境出貨協調" onerror="markMissingImage(this)" />
               <div class="proof-placeholder">
                 <strong>images/proof-03.jpg</strong>
-                <span data-i18n="img_placeholder_hint">上傳實拍照片後將自動顯示</span>
+                <span data-i18n="img_placeholder_hint">Will display automatically after uploading photo</span>
               </div>
             </div>
             <div class="proof-body">
               <span class="badge-tag" data-i18n="proof3_badge">SHIPMENT & LOGISTICS</span>
-              <h4 data-i18n="proof3_title">裝櫃監控與跨境出貨協調</h4>
-              <p data-i18n="proof3_desc">追蹤包裝防潮、櫃內排載與單證核對，確保整櫃與多品類順利發運。</p>
+              <h4 data-i18n="proof3_title">Container Loading & Export Coordination</h4>
+              <p data-i18n="proof3_desc">Track moisture protection, container stowage, and shipping documents for smooth dispatch.</p>
               <div class="proof-actions">
-                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-03.jpg', getProofTitle('proof3'))">放大查看</button>
-                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/electrical.md', getCaseTitle('electrical'))">查看相關案例</button>
+                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-03.jpg', getProofTitle('proof3'))">Zoom View</button>
+                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/electrical.md', getCaseTitle('electrical'))">View Case</button>
               </div>
             </div>
           </div>
@@ -1001,7 +1034,7 @@
           <p data-i18n="srv_sec_sub">Clear deliverables with zero hidden markups on factory pricing.</p>
         </div>
         <div class="callout-box" data-i18n="srv_callout">
-          <strong>合作邊界說明（Collaboration Scope）：</strong>我們提供的是<strong>供應鏈尋源、工廠核查、議價對接、品管驗貨與出貨協調服務</strong>，不以單純「零配件現貨零售商」自居；特殊規格、老舊機型或特定料號會事先說明可行性與風險，維持透明合作機制。
+          <strong>Collaboration Scope:</strong> We provide <strong>supply chain sourcing, factory audits, price negotiation, quality inspection, and shipment coordination</strong>—not pure spot spare-parts retail. Feasibility and risks on legacy models or specialized part numbers are communicated upfront.
         </div>
         <div class="service-grid">
           <div class="service-card">
@@ -1040,15 +1073,21 @@
           <p data-i18n="prod_sec_sub">We do not hold speculative inventory—we connect you directly with audited manufacturers and manage custom packaging/OEM.</p>
         </div>
         <div class="service-grid">
-          <div class="service-card">
+          <div class="service-card interactive-card" role="button" tabindex="0" onclick="openPaperOemModal()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openPaperOemModal();}">
+            <span class="badge-tag" data-i18n="prod1_badge">PRIVATE LABEL OEM</span>
             <h4 data-i18n="prod1_title">Office Paper & Commercial Printing</h4>
             <ul data-i18n="prod1_list">
               <li>70gsm / 80gsm A4 Copy Paper (OEM Branded Cartons)</li>
               <li>Offset paper, NCR carbonless paper, thermal rolls & labels</li>
               <li>Mixed 20GP container consolidation for island & regional distributors</li>
             </ul>
+            <div class="card-cta-hint">
+              <span data-i18n="prod1_cta">Explore Private Label Copy Paper OEM</span>
+              <span>&raquo;</span>
+            </div>
           </div>
           <div class="service-card">
+            <span class="badge-tag teal" data-i18n="prod2_badge">ENGINEERING & HARDWARE</span>
             <h4 data-i18n="prod2_title">Electrical, Hardware & Smart Access</h4>
             <ul data-i18n="prod2_list">
               <li>Switches, sockets, PVC conduits & construction electrical supplies</li>
@@ -1057,6 +1096,7 @@
             </ul>
           </div>
           <div class="service-card">
+            <span class="badge-tag" data-i18n="prod3_badge">EXPORT LOCALIZATION</span>
             <h4 data-i18n="prod3_title">Custom Packaging & Export Localization</h4>
             <ul data-i18n="prod3_list">
               <li>Redesigning Chinese factory products for target market aesthetics</li>
@@ -1065,122 +1105,55 @@
             </ul>
           </div>
         </div>
-        <!-- Private Label Copy Paper OEM Feature Section -->
-        <div style="margin-top: 32px; border: 1px solid var(--border-color); border-top: 4px solid var(--gold-accent); background: #ffffff; border-radius: 3px; overflow: hidden;">
-          <div style="background: linear-gradient(100deg, var(--navy-deep) 0%, var(--navy-mid) 100%); color: #ffffff; padding: 26px 28px;">
-            <span class="badge-tag" style="margin-bottom: 10px;" data-i18n="oem_paper_badge">PRIVATE LABEL OEM · CHINA SUPPLY</span>
-            <h3 style="font-size: 22px; font-weight: 700; margin-bottom: 8px; color: #ffffff;" data-i18n="oem_paper_title">
-              YOUR PAPER. YOUR BRAND. Create Your Own Private Label Copy Paper
-            </h3>
-            <p style="font-size: 14.5px; color: #dbeafe; max-width: 820px; margin-bottom: 6px;" data-i18n="oem_paper_p1">
-              Why sell someone else's paper brand when you can have your own? We help businesses, schools, distributors and organizations develop their own branded copy paper directly from China.
-            </p>
-            <p style="font-size: 14px; color: #fde047; font-weight: 600;" data-i18n="oem_paper_p2">
-              You don't need to own a paper factory or manage Chinese suppliers. We handle the China-side process for you.
-            </p>
-          </div>
-          <div style="padding: 26px 28px;">
-            <div class="service-grid" style="margin-bottom: 24px;">
-              <div class="service-card">
-                <span class="badge-tag" data-i18n="oem_s1_badge">01 · SCOPE</span>
-                <h4 data-i18n="oem_s1_title">What We Offer</h4>
-                <ul data-i18n="oem_s1_list">
-                  <li>A4 70gsm and 80gsm copy paper</li>
-                  <li>Custom brand name and logo</li>
-                  <li>Customized ream wrapping and carton packaging</li>
-                  <li>China supplier sourcing and production coordination</li>
-                  <li>Quality inspection and shipment arrangement</li>
-                  <li>Flexible order planning, subject to production and packaging requirements</li>
-                </ul>
-              </div>
-              <div class="service-card">
-                <span class="badge-tag" data-i18n="oem_s2_badge">02 · BRANDING</span>
-                <h4 data-i18n="oem_s2_title">Your Brand, Your Choice</h4>
-                <ul data-i18n="oem_s2_list">
-                  <li>Use your existing company or product brand</li>
-                  <li>Create a new paper brand with our assistance</li>
-                  <li>Use your school, organization or business name</li>
-                </ul>
-              </div>
-              <div class="service-card" style="background: var(--gold-soft); border-top-color: var(--gold-accent);">
-                <span class="badge-tag" data-i18n="oem_s3_badge">03 · EVALUATION</span>
-                <h4 data-i18n="oem_s3_title">Start With Your Current Purchasing Cost</h4>
-                <p style="font-size: 13.5px; color: var(--text-main); margin-bottom: 8px; font-weight: 600;" data-i18n="oem_s3_lead">Tell us:</p>
-                <ul data-i18n="oem_s3_list">
-                  <li>What paper specifications do you currently buy?</li>
-                  <li>How much do you currently pay per carton?</li>
-                  <li>How many cartons do you purchase?</li>
-                  <li>Would you like your own brand on the packaging?</li>
-                </ul>
-                <p style="font-size: 13px; color: var(--text-muted); margin-top: 8px;" data-i18n="oem_s3_note">
-                  We will review your requirements, calculate the China supply and shipping costs, and prepare a customized proposal.
-                </p>
-              </div>
-            </div>
-            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-top: 18px; border-top: 1px solid var(--border-color);">
-              <div>
-                <div style="font-size: 15px; font-weight: 700; color: var(--navy-deep);" data-i18n="oem_cta_slogan">
-                  You focus on your customers. We take care of the China side.
-                </div>
-                <div style="font-size: 13px; color: var(--gold-hover); font-weight: 700; margin-top: 2px;" data-i18n="oem_cta_brand">
-                  DINLOVE – Your China-Based Private Label Supply Partner
-                </div>
-              </div>
-              <button type="button" class="btn-case" style="padding: 10px 18px; font-size: 13.5px;" data-i18n="oem_cta_btn" onclick="switchTab('contact', document.querySelector('[data-i18n=\'nav_contact\']'))">
-                Request Copy Paper Proposal &raquo;
-              </button>
-            </div>
-          </div>
-        </div>
       </div>
       <!-- TAB 4: PROJECT MATRIX -->
       <div id="tab-matrix" class="tab-panel">
         <div class="section-header">
-          <h3 data-i18n="mtx_sec_title">跨品類採購與實務專案總覽（Category & Project Matrix）</h3>
-          <p data-i18n="mtx_sec_sub">透過下方標籤篩選各類採購與實務執行重點；點擊右側按鈕可直接讀取 GitHub <code>cases/</code> 文檔中的案例與實拍圖片。</p>
+          <h3 data-i18n="mtx_sec_title">Category & Project Matrix</h3>
+          <p data-i18n="mtx_sec_sub">Filter categories below and click buttons on the right to view Markdown case notes and photos from GitHub <code>cases/</code>.</p>
         </div>
         <div class="filter-bar" role="group" aria-label="品類篩選">
-          <button type="button" class="filter-chip active" data-filter="all" data-i18n="flt_all" onclick="filterCases('all', this)">全部品類</button>
-          <button type="button" class="filter-chip" data-filter="paper" data-i18n="flt_paper" onclick="filterCases('paper', this)">紙品與辦公耗材</button>
-          <button type="button" class="filter-chip" data-filter="equip" data-i18n="flt_equip" onclick="filterCases('equip', this)">設備、零組件與工程</button>
-          <button type="button" class="filter-chip" data-filter="materials" data-i18n="flt_materials" onclick="filterCases('materials', this)">原料與其他品類</button>
+          <button type="button" class="filter-chip active" data-filter="all" data-i18n="flt_all" onclick="filterCases('all', this)">All Categories</button>
+          <button type="button" class="filter-chip" data-filter="paper" data-i18n="flt_paper" onclick="filterCases('paper', this)">Paper & Office Supplies</button>
+          <button type="button" class="filter-chip" data-filter="equip" data-i18n="flt_equip" onclick="filterCases('equip', this)">Equipment, Parts & Engineering</button>
+          <button type="button" class="filter-chip" data-filter="materials" data-i18n="flt_materials" onclick="filterCases('materials', this)">Raw Materials & Others</button>
         </div>
         <div class="table-wrap">
           <table id="cases-table">
             <thead>
               <tr>
-                <th style="width:20%;" data-i18n="tbl_th_cat">品類分類</th>
-                <th style="width:25%;" data-i18n="tbl_th_items">代表品項／方向</th>
-                <th style="width:39%;" data-i18n="tbl_th_focus">執行重點與注意事項</th>
-                <th style="width:16%;" data-i18n="tbl_th_doc">案例文檔</th>
+                <th style="width:20%;" data-i18n="tbl_th_cat">Category</th>
+                <th style="width:25%;" data-i18n="tbl_th_items">Key Items / Focus</th>
+                <th style="width:39%;" data-i18n="tbl_th_focus">Execution Priorities & Notes</th>
+                <th style="width:16%;" data-i18n="tbl_th_doc">Case Doc</th>
               </tr>
             </thead>
             <tbody>
               <tr data-category="paper">
-                <td><span class="badge-tag" data-i18n="flt_paper">紙品與辦公耗材</span></td>
-                <td data-i18n="row1_items">影印紙、特種用紙、商業印刷用紙與標籤料</td>
-                <td data-i18n="row1_focus">關注克重、捲筒／平張規格、包裝防潮與整櫃裝載率，核對廠家交期與出口單證。</td>
+                <td><span class="badge-tag" data-i18n="flt_paper">Paper & Office Supplies</span></td>
+                <td data-i18n="row1_items">Copy paper, specialty paper, commercial printing paper & label stock</td>
+                <td data-i18n="row1_focus">Focus on GSM weight, roll/sheet specs, moisture protection, container loading efficiency, mill lead time, and export docs.</td>
                 <td>
-                  <button type="button" class="btn-case" data-i18n="btn_case" onclick="openCaseDoc('cases/paper.md', getCaseTitle('paper'))">查看案例</button>
+                  <button type="button" class="btn-case" data-i18n="btn_case" onclick="openCaseDoc('cases/paper.md', getCaseTitle('paper'))">View Case</button>
                 </td>
               </tr>
               <tr data-category="equip">
-                <td><span class="badge-tag teal" data-i18n="flt_equip">設備、零組件與工程</span></td>
-                <td data-i18n="row2_items">辦公設備、控制板、伺服器硬體、機電與建築材料</td>
-                <td data-i18n="row2_focus">重視型號相容性、測試狀態與供應鏈真實性；針對老舊型號或高單價設備需先確認可行性與驗機流程。</td>
+                <td><span class="badge-tag teal" data-i18n="flt_equip">Equipment, Parts & Engineering</span></td>
+                <td data-i18n="row2_items">Office equipment, control boards, server hardware, electrical & building materials</td>
+                <td data-i18n="row2_focus">Emphasize model compatibility, test status, and supply authenticity; confirm feasibility and testing steps early for legacy or high-value units.</td>
                 <td>
                   <div style="display:flex; flex-direction:column; gap:6px;">
-                    <button type="button" class="btn-case" data-i18n="btn_case_equip" onclick="openCaseDoc('cases/copiers.md', getCaseTitle('copiers'))">整機／設備案例</button>
-                    <button type="button" class="btn-case" data-i18n="btn_case_elec" onclick="openCaseDoc('cases/electrical.md', getCaseTitle('electrical'))">機電／建材案例</button>
+                    <button type="button" class="btn-case" data-i18n="btn_case_equip" onclick="openCaseDoc('cases/copiers.md', getCaseTitle('copiers'))">Equipment Case</button>
+                    <button type="button" class="btn-case" data-i18n="btn_case_elec" onclick="openCaseDoc('cases/electrical.md', getCaseTitle('electrical'))">Electrical Case</button>
                   </div>
                 </td>
               </tr>
               <tr data-category="materials">
-                <td><span class="badge-tag" data-i18n="flt_materials">原料與其他品類</span></td>
-                <td data-i18n="row3_items">化妝品原料、服裝庫存、商用電子產品</td>
-                <td data-i18n="row3_focus">先做市場與廠家核查、樣品／規格確認與報價透明對齊，再安排後續打樣或大貨採購。</td>
+                <td><span class="badge-tag" data-i18n="flt_materials">Raw Materials & Others</span></td>
+                <td data-i18n="row3_items">Cosmetic raw materials, apparel stocklots, commercial electronics</td>
+                <td data-i18n="row3_focus">Verify market and factory credentials, confirm specs/samples and transparent pricing first, then proceed to sampling or bulk orders.</td>
                 <td>
-                  <button type="button" class="btn-case" data-i18n="btn_case" onclick="openCaseDoc('cases/cosmetics.md', getCaseTitle('cosmetics'))">查看案例</button>
+                  <button type="button" class="btn-case" data-i18n="btn_case" onclick="openCaseDoc('cases/cosmetics.md', getCaseTitle('cosmetics'))">View Case</button>
                 </td>
               </tr>
             </tbody>
@@ -1257,9 +1230,9 @@
       </div>
     </div>
   </main>
-  <!-- Case & Image Viewer Modal -->
+  <!-- Case, OEM Pitch & Image Viewer Modal -->
   <div id="infoModal" class="modal-backdrop" onclick="handleBackdropClick(event)">
-    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div id="modalPanel" class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <div class="modal-header">
         <div id="modalTitle" class="modal-title" data-i18n="modal_default_title">Case Details</div>
         <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
@@ -1461,12 +1434,17 @@
         srv3_list: '<li><strong>Ideal for:</strong> Foreign engineering firms & SMEs with ongoing China manufacturing</li><li><strong>Deliverables:</strong> Weekly supplier tracking, local accounting/tax liaison, sample testing, logistics consolidation</li><li><strong>Advantage:</strong> Direct factory pricing passed 100% transparently to you</li>',
         prod_sec_title: 'Verified Supply Chain Categories & Localized OEM',
         prod_sec_sub: 'We do not hold speculative inventory—we connect you directly with audited manufacturers and manage custom packaging/OEM.',
+        prod1_badge: 'PRIVATE LABEL OEM',
         prod1_title: 'Office Paper & Commercial Printing',
         prod1_list: '<li>70gsm / 80gsm A4 Copy Paper (OEM Branded Cartons)</li><li>Offset paper, NCR carbonless paper, thermal rolls & labels</li><li>Mixed 20GP container consolidation for island & regional distributors</li>',
+        prod1_cta: 'Explore Private Label Copy Paper OEM',
+        prod2_badge: 'ENGINEERING & HARDWARE',
         prod2_title: 'Electrical, Hardware & Smart Access',
         prod2_list: '<li>Switches, sockets, PVC conduits & construction electrical supplies</li><li>Smart locks, automated gate motors & electronic assemblies</li><li>CE / FCC / EMC pre-compliance factory coordination</li>',
+        prod3_badge: 'EXPORT LOCALIZATION',
         prod3_title: 'Custom Packaging & Export Localization',
         prod3_list: '<li>Redesigning Chinese factory products for target market aesthetics</li><li>Multi-language manuals, compliance labeling & retail-ready boxes</li><li>Apparel stocklots & consumer goods quality sorting</li>',
+        oem_modal_header: 'Private Label Copy Paper OEM · China Supply',
         oem_paper_badge: 'PRIVATE LABEL OEM · CHINA SUPPLY',
         oem_paper_title: 'YOUR PAPER. YOUR BRAND. Create Your Own Private Label Copy Paper',
         oem_paper_p1: "Why sell someone else's paper brand when you can have your own? We help businesses, schools, distributors and organizations develop their own branded copy paper directly from China.",
@@ -1604,12 +1582,17 @@
         srv3_list: '<li><strong>適用情境：</strong>在中國有持續製造與採購需求的海外工程公司與中小企業</li><li><strong>交付成果：</strong>每週供應商進度追蹤、本地財稅窗口協調、樣品測試、拼櫃物流</li><li><strong>核心優勢：</strong>工廠報價透明對齊，協助掌控整體採購成本</li>',
         prod_sec_title: '已驗證供應鏈品類與在地化 OEM',
         prod_sec_sub: '我們不囤積投機庫存——直接對接經過核查的製造商，並協助客製包裝與 OEM 執行。',
+        prod1_badge: '自有品牌 OEM',
         prod1_title: '辦公用紙與商業印刷',
         prod1_list: '<li>70gsm / 80gsm A4 影印紙（OEM 自有品牌外箱）</li><li>雙膠紙、無碳複寫紙、感熱紙捲與標籤紙</li><li>海島與區域經銷商 20GP 混合拼櫃出貨</li>',
+        prod1_cta: '點擊查看「自有品牌影印紙」專屬方案',
+        prod2_badge: '機電與硬體',
         prod2_title: '機電、五金與智慧門禁',
         prod2_list: '<li>開關、插座、PVC 線管與建築機電材料</li><li>智慧鎖、自動門馬達與電子組件</li><li>CE / FCC / EMC 預合規工廠協調</li>',
+        prod3_badge: '出口在地化',
         prod3_title: '客製包裝與出口在地化',
         prod3_list: '<li>依目標市場審美調整中國工廠產品外觀與包裝</li><li>多語系說明書、合規標示與零售包裝</li><li>服裝庫存與消費品分級品檢</li>',
+        oem_modal_header: '自有品牌影印紙 OEM · 中國供應鏈方案',
         oem_paper_badge: '自有品牌 OEM · 中國供應鏈',
         oem_paper_title: '你的紙張，你的品牌。打造專屬自有品牌影印紙',
         oem_paper_p1: '與其代銷別人的品牌，不如建立屬於你自己的紙品品牌。我們協助企業、學校、經銷商及各類機構直接從中國開發自有品牌影印紙。',
@@ -1747,12 +1730,17 @@
         srv3_list: '<li><strong>适用情境：</strong>在中国有持续制造与采购需求的海外工程公司与中小企业</li><li><strong>交付成果：</strong>每周供应商进度跟踪、本地财税窗口协调、样品测试、拼柜物流</li><li><strong>核心优势：</strong>工厂报价透明对齐，协助掌控整体采购成本</li>',
         prod_sec_title: '已验证供应链品类与本地化 OEM',
         prod_sec_sub: '我们不囤积投机库存——直接对接经过核查的制造商，并协助定制包装与 OEM 执行。',
+        prod1_badge: '自有品牌 OEM',
         prod1_title: '办公用纸与商业印刷',
         prod1_list: '<li>70gsm / 80gsm A4 复印纸（OEM 自有品牌外箱）</li><li>双胶纸、无碳复写纸、热敏纸卷与标签纸</li><li>海岛与区域经销商 20GP 混合拼柜出货</li>',
+        prod1_cta: '点击查看「自有品牌复印纸」专属方案',
+        prod2_badge: '机电与硬件',
         prod2_title: '机电、五金与智慧门禁',
         prod2_list: '<li>开关、插座、PVC 线管与建筑机电材料</li><li>智能锁、自动门马达与电子组件</li><li>CE / FCC / EMC 预合规工厂协调</li>',
+        prod3_badge: '出口本地化',
         prod3_title: '定制包装与出口本地化',
         prod3_list: '<li>依目标市场审美调整中国工厂产品外观与包装</li><li>多语系说明书、合规标示与零售包装</li><li>服装库存与消费品分级品检</li>',
+        oem_modal_header: '自有品牌复印纸 OEM · 中国供应链方案',
         oem_paper_badge: '自有品牌 OEM · 中国供应链',
         oem_paper_title: '你的纸张，你的品牌。打造专属自有品牌复印纸',
         oem_paper_p1: '与其代销别人的品牌，不如建立属于你自己的纸品品牌。我们协助企业、学校、经销商及各类机构直接从中国开发自有品牌复印纸。',
@@ -1890,12 +1878,17 @@
         srv3_list: '<li><strong>Ideal para:</strong> Ingenierías y pymes con fabricación continua en China</li><li><strong>Entregables:</strong> Seguimiento semanal, enlace contable/fiscal, muestras y consolidación</li><li><strong>Ventaja:</strong> Precios de fábrica transparentes sin márgenes ocultos</li>',
         prod_sec_title: 'Categorías Verificadas y OEM Localizado',
         prod_sec_sub: 'Sin inventario especulativo: conectamos directamente con fabricantes auditados y gestionamos empaque/OEM.',
+        prod1_badge: 'OEM MARCA PROPIA',
         prod1_title: 'Papel de Oficina e Impresión Comercial',
         prod1_list: '<li>Papel bond/copia A4 70gsm y 80gsm (cajas OEM)</li><li>Papel offset, autocopiativo NCR, rollos térmicos y etiquetas</li><li>Consolidación mixta en 20GP para distribuidores regionales</li>',
+        prod1_cta: 'Ver Propuesta de Papel Copia Marca Propia',
+        prod2_badge: 'INGENIERÍA Y HERRAJES',
         prod2_title: 'Material Eléctrico, Herrajes y Acceso Inteligente',
         prod2_list: '<li>Interruptores, tomacorrientes, ductos PVC y suministros eléctricos</li><li>Cerraduras inteligentes, motores de portón y ensambles electrónicos</li><li>Coordinación de pre-cumplimiento CE / FCC / EMC</li>',
+        prod3_badge: 'LOCALIZACIÓN DE EXPORTACIÓN',
         prod3_title: 'Empaque a Medida y Localización de Exportación',
         prod3_list: '<li>Adaptación estética de productos de fábrica al mercado destino</li><li>Manuales multiidioma, etiquetado normativo y empaque retail</li><li>Clasificación de calidad en lotes textiles y consumo</li>',
+        oem_modal_header: 'OEM Marca Propia de Papel Copia · Suministro China',
         oem_paper_badge: 'OEM MARCA PROPIA · SUMINISTRO CHINA',
         oem_paper_title: 'SU PAPEL. SU MARCA. Cree Su Propia Marca de Papel Copia',
         oem_paper_p1: '¿Por qué vender marcas de terceros cuando puede tener la suya? Ayudamos a empresas, escuelas, distribuidores y organizaciones a desarrollar su propia marca de papel copia desde China.',
@@ -2053,6 +2046,13 @@
     function triggerSearch() {
       const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
       if (!q) return;
+      const dict = i18nDict[currentLang] || i18nDict.en;
+      const paperKeywords = ['private label', 'ream', '70gsm', '80gsm', 'copy paper', '自有品牌', '影印紙', '复印纸', 'papel copia'];
+      if (paperKeywords.some(k => q.includes(k))) {
+        switchTab('products');
+        openPaperOemModal();
+        return;
+      }
       const tabs = ['home', 'services', 'products', 'matrix', 'faq', 'contact'];
       for (const t of tabs) {
         const panel = document.getElementById('tab-' + t);
@@ -2162,11 +2162,88 @@
       return `<div class="md-content">${html}</div>`;
     }
 
+    function openPaperOemModal() {
+      const modal = document.getElementById('infoModal');
+      const modalPanel = document.getElementById('modalPanel');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalBody = document.getElementById('modalBody');
+      if (!modal || !modalPanel || !modalTitle || !modalBody) return;
+
+      const d = i18nDict[currentLang] || i18nDict.en;
+      modalPanel.classList.add('wide-modal');
+      modalBody.classList.add('no-pad');
+      modalTitle.textContent = d.oem_modal_header;
+
+      modalBody.innerHTML = `
+        <div style="background: linear-gradient(100deg, var(--navy-deep) 0%, var(--navy-mid) 100%); color: #ffffff; padding: 26px 28px;">
+          <span class="badge-tag" style="margin-bottom: 10px;">${d.oem_paper_badge}</span>
+          <h3 style="font-size: 22px; font-weight: 700; margin-bottom: 8px; color: #ffffff;">
+            ${d.oem_paper_title}
+          </h3>
+          <p style="font-size: 14.5px; color: #dbeafe; max-width: 820px; margin-bottom: 8px;">
+            ${d.oem_paper_p1}
+          </p>
+          <p style="font-size: 14px; color: #fde047; font-weight: 600;">
+            ${d.oem_paper_p2}
+          </p>
+        </div>
+        <div style="padding: 24px 28px;">
+          <div class="service-grid" style="margin-bottom: 22px;">
+            <div class="service-card">
+              <span class="badge-tag">${d.oem_s1_badge}</span>
+              <h4>${d.oem_s1_title}</h4>
+              <ul>${d.oem_s1_list}</ul>
+            </div>
+            <div class="service-card">
+              <span class="badge-tag">${d.oem_s2_badge}</span>
+              <h4>${d.oem_s2_title}</h4>
+              <ul>${d.oem_s2_list}</ul>
+            </div>
+            <div class="service-card" style="background: var(--gold-soft); border-top-color: var(--gold-accent);">
+              <span class="badge-tag">${d.oem_s3_badge}</span>
+              <h4>${d.oem_s3_title}</h4>
+              <p style="font-size: 13.5px; color: var(--text-main); margin-bottom: 8px; font-weight: 600;">${d.oem_s3_lead}</p>
+              <ul>${d.oem_s3_list}</ul>
+              <p style="font-size: 13px; color: var(--text-muted); margin-top: 8px;">${d.oem_s3_note}</p>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-top: 16px; border-top: 1px solid var(--border-color);">
+            <div>
+              <div style="font-size: 15px; font-weight: 700; color: var(--navy-deep);">
+                ${d.oem_cta_slogan}
+              </div>
+              <div style="font-size: 13px; color: var(--gold-hover); font-weight: 700; margin-top: 2px;">
+                ${d.oem_cta_brand}
+              </div>
+            </div>
+            <button type="button" class="btn-case" style="padding: 10px 18px; font-size: 13.5px;" onclick="requestPaperProposal()">
+              ${d.oem_cta_btn}
+            </button>
+          </div>
+        </div>
+      `;
+      modal.classList.add('open');
+    }
+
+    function requestPaperProposal() {
+      closeModal();
+      switchTab('contact', document.querySelector('[data-i18n="nav_contact"]'));
+      const srvSelect = document.getElementById('inqService');
+      if (srvSelect) srvSelect.value = 'oem';
+      const msgBox = document.getElementById('inqMsg');
+      if (msgBox && !msgBox.value.trim()) {
+        msgBox.focus();
+      }
+    }
+
     async function openCaseDoc(docPath, title) {
       const modal = document.getElementById('infoModal');
+      const modalPanel = document.getElementById('modalPanel');
       const modalTitle = document.getElementById('modalTitle');
       const modalBody = document.getElementById('modalBody');
       if (!modal || !modalTitle || !modalBody) return;
+      if (modalPanel) modalPanel.classList.remove('wide-modal');
+      modalBody.classList.remove('no-pad');
       modalTitle.textContent = title || docPath;
       modalBody.innerHTML = `<p>Loading <code>${escapeHtml(docPath)}</code>...</p>`;
       modal.classList.add('open');
@@ -2187,9 +2264,12 @@
 
     function openImageModal(imgPath, title) {
       const modal = document.getElementById('infoModal');
+      const modalPanel = document.getElementById('modalPanel');
       const modalTitle = document.getElementById('modalTitle');
       const modalBody = document.getElementById('modalBody');
       if (!modal || !modalTitle || !modalBody) return;
+      if (modalPanel) modalPanel.classList.remove('wide-modal');
+      modalBody.classList.remove('no-pad');
       modalTitle.textContent = title || '';
       modalBody.innerHTML = `
         <img
@@ -2203,9 +2283,11 @@
 
     function closeModal() {
       const modal = document.getElementById('infoModal');
-      if (modal) {
-        modal.classList.remove('open');
-      }
+      const modalPanel = document.getElementById('modalPanel');
+      const modalBody = document.getElementById('modalBody');
+      if (modal) modal.classList.remove('open');
+      if (modalPanel) modalPanel.classList.remove('wide-modal');
+      if (modalBody) modalBody.classList.remove('no-pad');
     }
 
     function handleBackdropClick(e) {

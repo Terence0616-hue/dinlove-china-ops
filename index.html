@@ -883,15 +883,11 @@
       padding: 3px 9px;
       border-radius: 3px;
     }
-    .pay-setup-note {
-      background: #fef3c7;
-      border: 1px solid #f59e0b;
-      color: #92400e;
-      padding: 10px 12px;
-      border-radius: 3px;
-      font-size: 12.5px;
-      margin-top: 10px;
-      line-height: 1.5;
+    .pay-under-construction {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy-deep);
+      padding: 8px 0;
     }
     /* Dual QR Grid for WeChat Pay & Alipay on the Same Panel */
     .qr-dual-grid {
@@ -1689,9 +1685,6 @@
     let currentLang = 'en';
     let selectedPayMethod = 'paypal';
 
-    // Backend payment settings:
-    // 1. paypalRecipientEmail: shows directly in the PayPal panel & connects PayPal US$1.00 checkout.
-    // 2. stripeCheckoutUrl: paste your Stripe Payment Link (https://buy.stripe.com/...) for card checkout.
     const PAYMENT_GATEWAY_CONFIG = {
       paypalRecipientEmail: 'wzt0328@gmail.com',
       paypalCheckoutUrl: '',
@@ -1982,10 +1975,7 @@
     const PAYMENT_CHANNEL_TEXT = {
       zh_tw: {
         paypalPrefix: 'PayPal 收款郵箱：',
-        cardTitle: '信用卡 / 簽帳金融卡安全結帳（Stripe）',
-        cardDesc: '支援 Visa、Mastercard、American Express 國際信用卡即時支付 US$1.00。請先在 Stripe 後台建立 US$1.00 Payment Link 並填入 stripeCheckoutUrl。',
-        cardBtn: '前往信用卡安全支付（US$1.00）→',
-        cardMissingSetup: '信用卡後台尚未設定：目前尚未填入 Stripe Payment Link（stripeCheckoutUrl）。請登入 Stripe 後台建立 US$1.00 付款連結並貼入程式碼的 PAYMENT_GATEWAY_CONFIG.stripeCheckoutUrl 後即可直接跳轉刷卡結帳。',
+        cardUnderConstruction: '建設中.......請先用其他方式支付',
         paypalTitle: 'PayPal 國際安全結帳通道',
         paypalDesc: '點擊下方按鈕將直接以你的 PayPal 收款郵箱帶入 US$1.00（USD）結帳參數跳轉至 PayPal 完成付款。',
         paypalBtn: '前往 PayPal 安全支付（US$1.00）→',
@@ -2005,10 +1995,7 @@
       },
       zh_cn: {
         paypalPrefix: 'PayPal 收款邮箱：',
-        cardTitle: '信用卡 / 借记卡安全结账（Stripe）',
-        cardDesc: '支持 Visa、Mastercard、American Express 国际信用卡即时支付 US$1.00。请先在 Stripe 后台建立 US$1.00 Payment Link 并填入 stripeCheckoutUrl。',
-        cardBtn: '前往信用卡安全支付（US$1.00）→',
-        cardMissingSetup: '信用卡后台尚未设置：目前尚未填入 Stripe Payment Link（stripeCheckoutUrl）。请登录 Stripe 后台创建 US$1.00 付款链接并填入代码的 PAYMENT_GATEWAY_CONFIG.stripeCheckoutUrl 后即可直接跳转刷卡结账。',
+        cardUnderConstruction: '建設中.......請先用其他方式支付',
         paypalTitle: 'PayPal 国际安全结账通道',
         paypalDesc: '点击下方按钮将直接以你的 PayPal 收款邮箱带入 US$1.00（USD）结账参数跳转至 PayPal 完成付款。',
         paypalBtn: '前往 PayPal 安全支付（US$1.00）→',
@@ -2028,10 +2015,7 @@
       },
       en: {
         paypalPrefix: 'PayPal Receiving Email: ',
-        cardTitle: 'Credit / Debit Card Checkout (Stripe)',
-        cardDesc: 'Pay US$1.00 with Visa, Mastercard, or American Express via your configured Stripe Payment Link.',
-        cardBtn: 'Proceed to Card Checkout (US$1.00) →',
-        cardMissingSetup: 'Card checkout link not yet configured: add your Stripe Payment Link URL to PAYMENT_GATEWAY_CONFIG.stripeCheckoutUrl in the backend config.',
+        cardUnderConstruction: '建設中.......請先用其他方式支付',
         paypalTitle: 'PayPal Secure Gateway',
         paypalDesc: 'Click below to launch PayPal checkout for US$1.00 (USD) using your configured PayPal receiving email.',
         paypalBtn: 'Proceed to PayPal Checkout (US$1.00) →',
@@ -2051,10 +2035,7 @@
       },
       es: {
         paypalPrefix: 'Correo receptor PayPal: ',
-        cardTitle: 'Pago con Tarjeta de Crédito / Débito (Stripe)',
-        cardDesc: 'Pague US$1.00 con Visa, Mastercard o American Express mediante su enlace de pago de Stripe.',
-        cardBtn: 'Ir al Pago con Tarjeta (US$1.00) →',
-        cardMissingSetup: 'Enlace de tarjeta pendiente de configurar: agregue su URL de Stripe Payment Link en PAYMENT_GATEWAY_CONFIG.stripeCheckoutUrl.',
+        cardUnderConstruction: '建設中.......請先用其他方式支付',
         paypalTitle: 'Pasarela Segura PayPal',
         paypalDesc: 'Haga clic abajo para abrir el pago de US$1.00 (USD) en PayPal vinculado a su correo receptor.',
         paypalBtn: 'Ir al Pago con PayPal (US$1.00) →',
@@ -2302,7 +2283,6 @@
       if (!panel) return;
       const t = PAYMENT_CHANNEL_TEXT[currentLang] || PAYMENT_CHANNEL_TEXT.en;
       const paypalEmail = (PAYMENT_GATEWAY_CONFIG.paypalRecipientEmail || '').trim();
-      const hasStripeLink = Boolean((PAYMENT_GATEWAY_CONFIG.stripeCheckoutUrl || '').trim());
 
       if (selectedPayMethod === 'paypal') {
         panel.innerHTML = `
@@ -2347,16 +2327,7 @@
           </div>
         `;
       } else if (selectedPayMethod === 'card') {
-        panel.innerHTML = `
-          <div class="pay-channel-header">
-            <span class="pay-channel-title">${t.cardTitle}</span>
-          </div>
-          <p style="color:#475569;line-height:1.55;">${t.cardDesc}</p>
-          ${!hasStripeLink ? `<div class="pay-setup-note">${t.cardMissingSetup}</div>` : ''}
-          <div class="pay-action-strip">
-            <button type="button" class="btn-gold-cta" onclick="launchGatewayCheckout('card')">${t.cardBtn}</button>
-          </div>
-        `;
+        panel.innerHTML = `<div class="pay-under-construction">${t.cardUnderConstruction}</div>`;
       } else {
         panel.innerHTML = `
           <div class="pay-channel-header">
@@ -2394,25 +2365,12 @@
     }
 
     function launchGatewayCheckout(channel) {
-      const t = PAYMENT_CHANNEL_TEXT[currentLang] || PAYMENT_CHANNEL_TEXT.en;
       if (channel === 'paypal') {
         const url = buildPayPalCheckoutUrl();
         if (url) {
           window.open(url, '_blank', 'noopener,noreferrer');
         } else {
           confirmPaymentSelection();
-        }
-        return;
-      }
-
-      const stripeUrl = (PAYMENT_GATEWAY_CONFIG.stripeCheckoutUrl || '').trim();
-      if (stripeUrl) {
-        window.open(stripeUrl, '_blank', 'noopener,noreferrer');
-      } else {
-        const box = document.getElementById('payConfirmBox');
-        if (box) {
-          box.innerHTML = `<div class="pay-setup-note" style="margin-top:0;">${t.cardMissingSetup}</div>`;
-          box.classList.add('visible');
         }
       }
     }

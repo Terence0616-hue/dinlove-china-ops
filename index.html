@@ -17,31 +17,26 @@
       --bg-light: #f4f6f9;
       --border-color: #dce2ea;
     }
-
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
-
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft JhengHei", "PingFang SC", Arial, sans-serif;
       color: var(--text-main);
       background-color: #ffffff;
       line-height: 1.65;
     }
-
     a {
       text-decoration: none;
       color: inherit;
     }
-
     .container {
       max-width: 1180px;
       margin: 0 auto;
       padding: 0 20px;
     }
-
     /* Top Language Bar */
     .top-bar {
       background: var(--navy-deep);
@@ -50,7 +45,6 @@
       font-size: 12.5px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
-
     .top-bar .container {
       display: flex;
       justify-content: space-between;
@@ -58,18 +52,15 @@
       flex-wrap: wrap;
       gap: 10px;
     }
-
     .top-notice {
       color: #e2e8f0;
       letter-spacing: 0.3px;
     }
-
     .lang-switch {
       display: flex;
       align-items: center;
       gap: 10px;
     }
-
     .lang-btn {
       background: none;
       border: none;
@@ -79,22 +70,18 @@
       padding: 2px 5px;
       transition: color 0.2s;
     }
-
     .lang-btn:hover, .lang-btn.active {
       color: #facc15;
       font-weight: 700;
     }
-
     .lang-sep {
       color: #475569;
     }
-
     /* Brand Header */
     .brand-header {
       padding: 20px 0;
       background: #ffffff;
     }
-
     .brand-header .container {
       display: flex;
       align-items: center;
@@ -102,13 +89,11 @@
       flex-wrap: wrap;
       gap: 20px;
     }
-
     .brand-left {
       display: flex;
       align-items: center;
       gap: 20px;
     }
-
     .logo-box {
       display: flex;
       align-items: center;
@@ -116,27 +101,10 @@
       padding-right: 20px;
       border-right: 1px solid var(--border-color);
     }
-
-    .logo-mark {
-      width: 46px;
-      height: 46px;
-      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-mid) 100%);
-      border: 2px solid var(--gold-accent);
-      border-radius: 6px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #facc15;
-      font-weight: 800;
-      font-size: 19px;
-      letter-spacing: 1px;
-    }
-
     .logo-text {
       display: flex;
       flex-direction: column;
     }
-
     .logo-title {
       font-size: 20px;
       font-weight: 800;
@@ -144,7 +112,6 @@
       line-height: 1.15;
       letter-spacing: 0.5px;
     }
-
     .logo-sub {
       font-size: 11px;
       font-weight: 700;
@@ -152,19 +119,16 @@
       letter-spacing: 0.9px;
       text-transform: uppercase;
     }
-
     .brand-tagline {
       font-size: 14px;
       color: var(--text-muted);
       max-width: 520px;
       line-height: 1.45;
     }
-
     /* Angled Executive Navigation & Search Bar */
     .nav-wrapper {
       background: #ffffff;
     }
-
     .nav-bar-row {
       display: flex;
       align-items: center;
@@ -172,7 +136,6 @@
       gap: 16px;
       flex-wrap: wrap;
     }
-
     .angled-nav {
       position: relative;
       background: var(--slate-dark);
@@ -184,13 +147,11 @@
       flex-grow: 1;
       max-width: 900px;
     }
-
     .nav-list {
       list-style: none;
       display: flex;
       flex-wrap: wrap;
     }
-
     .nav-item button {
       background: none;
       border: none;
@@ -205,18 +166,15 @@
       transition: background 0.2s, color 0.2s;
       white-space: nowrap;
     }
-
     .nav-item button::before {
       content: "▸";
       color: var(--gold-accent);
       font-size: 12px;
     }
-
     .nav-item button:hover, .nav-item button.active {
       background: rgba(197, 155, 39, 0.16);
       color: #facc15;
     }
-
     .search-box {
       display: flex;
       align-items: center;
@@ -226,7 +184,6 @@
       width: 240px;
       background: #f8fafc;
     }
-
     .search-box input {
       border: none;
       outline: none;
@@ -235,7 +192,6 @@
       background: transparent;
       color: var(--text-main);
     }
-
     .search-box button {
       background: none;
       border: none;
@@ -243,7 +199,6 @@
       color: var(--navy-mid);
       font-size: 15px;
     }
-
     /* Executive Hero Banner */
     .hero-strip {
       background: linear-gradient(100deg, rgba(15, 37, 55, 0.95) 0%, rgba(26, 54, 93, 0.90) 60%, rgba(30, 41, 59, 0.88) 100%),
@@ -252,7 +207,6 @@
       padding: 46px 0;
       border-top: 1px solid #cbd5e1;
     }
-
     .hero-badge {
       display: inline-block;
       background: rgba(197, 155, 39, 0.2);
@@ -266,20 +220,17 @@
       letter-spacing: 0.6px;
       text-transform: uppercase;
     }
-
     .hero-strip h1 {
       font-size: 28px;
       font-weight: 700;
       margin-bottom: 10px;
       letter-spacing: 0.2px;
     }
-
     .hero-strip p {
       font-size: 15px;
       color: #dbeafe;
       max-width: 820px;
     }
-
     /* Breadcrumb Bar */
     .breadcrumb-bar {
       background: var(--bg-light);
@@ -288,31 +239,25 @@
       font-size: 13px;
       color: var(--text-muted);
     }
-
     .breadcrumb-bar span#breadcrumbCurrent {
       color: var(--navy-deep);
       font-weight: 700;
     }
-
     /* Main Content Sections */
     .main-section {
       padding: 44px 0 65px;
     }
-
     .tab-panel {
       display: none;
       animation: fadeIn 0.25s ease-in-out;
     }
-
     .tab-panel.active {
       display: block;
     }
-
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
     }
-
     /* Split Pitch + 3 Contact Cards */
     .split-grid {
       display: grid;
@@ -321,7 +266,6 @@
       align-items: start;
       margin-bottom: 48px;
     }
-
     .pitch-box h2 {
       font-size: 25px;
       font-weight: 700;
@@ -329,23 +273,19 @@
       line-height: 1.35;
       margin-bottom: 14px;
     }
-
     .pitch-box h2 .highlight {
       color: var(--gold-hover);
     }
-
     .pitch-box p {
       font-size: 14.5px;
       color: var(--text-muted);
       margin-bottom: 12px;
     }
-
     .cards-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 18px;
     }
-
     .info-card {
       border: 1px solid var(--border-color);
       border-top: 3px solid var(--navy-mid);
@@ -354,51 +294,43 @@
       border-radius: 3px;
       transition: box-shadow 0.2s, border-color 0.2s, transform 0.2s;
     }
-
     .info-card:hover {
       border-top-color: var(--gold-accent);
       box-shadow: 0 8px 20px rgba(15, 37, 55, 0.08);
       transform: translateY(-2px);
     }
-
     .info-card h3 {
       font-size: 15.5px;
       font-weight: 700;
       color: var(--navy-deep);
       margin-bottom: 10px;
     }
-
     .info-card .value {
       font-size: 14.5px;
       color: var(--navy-mid);
       word-break: break-all;
       font-weight: 700;
     }
-
     .info-card .sub-note {
       font-size: 12.5px;
       color: #64748b;
       margin-top: 6px;
     }
-
     /* Section Header */
     .section-header {
       margin-bottom: 24px;
       border-left: 4px solid var(--gold-accent);
       padding-left: 14px;
     }
-
     .section-header h3 {
       font-size: 21px;
       color: var(--navy-deep);
       font-weight: 700;
     }
-
     .section-header p {
       font-size: 14px;
       color: var(--text-muted);
     }
-
     /* Service Cards */
     .service-grid {
       display: grid;
@@ -406,7 +338,6 @@
       gap: 22px;
       margin-bottom: 40px;
     }
-
     .service-card {
       border: 1px solid var(--border-color);
       padding: 24px;
@@ -414,23 +345,19 @@
       border-top: 3px solid var(--navy-deep);
       border-radius: 2px;
     }
-
     .service-card h4 {
       font-size: 17px;
       color: var(--navy-deep);
       margin-bottom: 10px;
     }
-
     .service-card ul {
       padding-left: 18px;
       font-size: 14px;
       color: #475569;
     }
-
     .service-card ul li {
       margin-bottom: 7px;
     }
-
     /* Field Proof / Business Confidence Photos */
     .proof-grid {
       display: grid;
@@ -438,7 +365,6 @@
       gap: 22px;
       margin-bottom: 20px;
     }
-
     .proof-card {
       border: 1px solid var(--border-color);
       border-top: 3px solid var(--gold-accent);
@@ -449,12 +375,10 @@
       flex-direction: column;
       transition: box-shadow 0.2s, transform 0.2s;
     }
-
     .proof-card:hover {
       box-shadow: 0 8px 20px rgba(15, 37, 55, 0.08);
       transform: translateY(-2px);
     }
-
     .proof-img-wrap {
       position: relative;
       width: 100%;
@@ -463,14 +387,12 @@
       overflow: hidden;
       cursor: pointer;
     }
-
     .proof-img-wrap img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
     }
-
     .proof-placeholder {
       display: none;
       width: 100%;
@@ -485,15 +407,12 @@
       color: var(--text-muted);
       background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
     }
-
     .proof-img-wrap.is-missing img {
       display: none;
     }
-
     .proof-img-wrap.is-missing .proof-placeholder {
       display: flex;
     }
-
     .proof-body {
       padding: 16px 18px 18px;
       display: flex;
@@ -501,26 +420,22 @@
       gap: 8px;
       flex-grow: 1;
     }
-
     .proof-body h4 {
       font-size: 15.5px;
       color: var(--navy-deep);
       font-weight: 700;
     }
-
     .proof-body p {
       font-size: 13.5px;
       color: var(--text-muted);
       flex-grow: 1;
     }
-
     .proof-actions {
       display: flex;
       gap: 12px;
       flex-wrap: wrap;
       margin-top: 4px;
     }
-
     .link-btn {
       background: none;
       border: none;
@@ -532,11 +447,9 @@
       text-decoration: underline;
       text-underline-offset: 3px;
     }
-
     .link-btn:hover {
       color: var(--gold-hover);
     }
-
     .badge-tag {
       display: inline-block;
       background: var(--gold-soft);
@@ -549,13 +462,11 @@
       margin-bottom: 10px;
       letter-spacing: 0.4px;
     }
-
     .badge-tag.teal {
       background: #f0fdfa;
       border-color: rgba(15, 118, 110, 0.35);
       color: #0f766e;
     }
-
     .callout-box {
       border-left: 4px solid var(--gold-accent);
       background: var(--gold-soft);
@@ -567,7 +478,6 @@
       font-size: 14px;
       color: var(--text-main);
     }
-
     /* Filter Chips & Table for Category Cases */
     .filter-bar {
       display: flex;
@@ -575,7 +485,6 @@
       gap: 10px;
       margin-bottom: 18px;
     }
-
     .filter-chip {
       border: 1px solid var(--border-color);
       background: #ffffff;
@@ -587,13 +496,11 @@
       cursor: pointer;
       transition: all 0.2s;
     }
-
     .filter-chip.active {
       background: var(--navy-deep);
       color: #fde047;
       border-color: var(--navy-deep);
     }
-
     .table-wrap {
       overflow-x: auto;
       background: #ffffff;
@@ -601,31 +508,26 @@
       border-top: 3px solid var(--navy-mid);
       margin-bottom: 32px;
     }
-
     table {
       width: 100%;
       border-collapse: collapse;
       font-size: 14px;
     }
-
     th, td {
       text-align: left;
       padding: 14px 16px;
       border-bottom: 1px solid var(--border-color);
       vertical-align: top;
     }
-
     th {
       background: var(--bg-light);
       font-weight: 700;
       font-size: 13px;
       color: var(--navy-deep);
     }
-
     tr:last-child td {
       border-bottom: none;
     }
-
     .btn-case {
       background: var(--navy-deep);
       color: #fde047;
@@ -638,12 +540,10 @@
       white-space: nowrap;
       transition: background 0.2s, color 0.2s;
     }
-
     .btn-case:hover {
       background: var(--gold-accent);
       color: var(--navy-deep);
     }
-
     /* Modal for Markdown Cases & Image Preview */
     .modal-backdrop {
       display: none;
@@ -655,11 +555,9 @@
       justify-content: center;
       padding: 20px;
     }
-
     .modal-backdrop.open {
       display: flex;
     }
-
     .modal-panel {
       background: #ffffff;
       border: 1px solid var(--border-color);
@@ -673,7 +571,6 @@
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
       overflow: hidden;
     }
-
     .modal-header {
       display: flex;
       align-items: center;
@@ -683,13 +580,11 @@
       background: var(--bg-light);
       border-bottom: 1px solid var(--border-color);
     }
-
     .modal-title {
       font-size: 16px;
       font-weight: 700;
       color: var(--navy-deep);
     }
-
     .modal-close {
       border: 1px solid var(--border-color);
       color: var(--navy-deep);
@@ -701,19 +596,16 @@
       line-height: 1;
       cursor: pointer;
     }
-
     .modal-close:hover {
       background: var(--navy-deep);
       color: #fde047;
     }
-
     .modal-body {
       padding: 22px 24px;
       overflow-y: auto;
       font-size: 14.5px;
       color: var(--text-main);
     }
-
     .md-content h1 {
       font-size: 22px;
       color: var(--navy-deep);
@@ -721,34 +613,28 @@
       padding-bottom: 8px;
       border-bottom: 1px solid var(--border-color);
     }
-
     .md-content h2 {
       font-size: 17px;
       color: var(--navy-mid);
       margin: 18px 0 8px;
     }
-
     .md-content h3 {
       font-size: 15.5px;
       color: var(--navy-deep);
       margin: 14px 0 6px;
     }
-
     .md-content p {
       margin-bottom: 10px;
       color: #334155;
     }
-
     .md-content ul {
       padding-left: 20px;
       margin-bottom: 12px;
       color: #334155;
     }
-
     .md-content li {
       margin-bottom: 6px;
     }
-
     .md-content img {
       display: block;
       max-width: 100%;
@@ -757,7 +643,6 @@
       border-radius: 3px;
       border: 1px solid var(--border-color);
     }
-
     .md-caption {
       text-align: center;
       font-size: 12.5px;
@@ -765,7 +650,6 @@
       margin-top: -8px;
       margin-bottom: 14px;
     }
-
     /* Inquiry Form */
     .inquiry-box {
       background: var(--bg-light);
@@ -773,35 +657,29 @@
       border-top: 3px solid var(--gold-accent);
       padding: 28px;
     }
-
     .inquiry-box h3 {
       color: var(--navy-deep);
       font-size: 18px;
     }
-
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 16px;
       margin-top: 16px;
     }
-
     .form-group {
       display: flex;
       flex-direction: column;
       gap: 6px;
     }
-
     .form-group.full {
       grid-column: 1 / -1;
     }
-
     .form-group label {
       font-size: 13.5px;
       font-weight: 600;
       color: var(--navy-deep);
     }
-
     .form-group input, .form-group select, .form-group textarea {
       padding: 10px 12px;
       border: 1px solid #cbd5e1;
@@ -809,12 +687,10 @@
       font-size: 14px;
       border-radius: 2px;
     }
-
     .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
       outline: none;
       border-color: var(--navy-mid);
     }
-
     .btn-submit {
       background: var(--navy-deep);
       color: #fde047;
@@ -826,12 +702,10 @@
       margin-top: 12px;
       transition: background 0.2s, color 0.2s;
     }
-
     .btn-submit:hover {
       background: var(--gold-accent);
       color: var(--navy-deep);
     }
-
     /* Right-Side Floating Quick Contact Bar */
     .floating-bar {
       position: fixed;
@@ -843,7 +717,6 @@
       box-shadow: -2px 2px 12px rgba(15, 37, 55, 0.18);
       border-left: 2px solid var(--gold-accent);
     }
-
     .float-btn {
       width: 44px;
       height: 44px;
@@ -856,11 +729,9 @@
       position: relative;
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
-
     .float-btn:hover {
       filter: brightness(1.12);
     }
-
     .float-btn .tooltip {
       display: none;
       position: absolute;
@@ -873,17 +744,14 @@
       white-space: nowrap;
       border-radius: 3px;
     }
-
     .float-btn:hover .tooltip {
       display: block;
     }
-
     .fb-email { background: var(--navy-deep); }
     .fb-wechat { background: #1e4620; }
     .fb-whatsapp { background: #128c7e; }
     .fb-phone { background: var(--navy-mid); }
     .fb-top { background: var(--slate-dark); }
-
     /* Footer */
     footer {
       background: var(--navy-deep);
@@ -892,7 +760,6 @@
       font-size: 13.5px;
       border-top: 4px solid var(--gold-accent);
     }
-
     .footer-grid {
       display: flex;
       justify-content: space-between;
@@ -901,14 +768,12 @@
       padding-bottom: 20px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     }
-
     .footer-bottom {
       padding-top: 16px;
       text-align: center;
       font-size: 12.5px;
       color: #94a3b8;
     }
-
     @media (max-width: 900px) {
       .split-grid, .cards-3, .service-grid, .proof-grid, .form-grid {
         grid-template-columns: 1fr;
@@ -921,7 +786,6 @@
   </style>
 </head>
 <body>
-
   <!-- Top Utility Bar -->
   <div class="top-bar">
     <div class="container">
@@ -939,8 +803,7 @@
       </div>
     </div>
   </div>
-
-<!-- Brand Header -->
+  <!-- Brand Header -->
   <header class="brand-header">
     <div class="container">
       <div class="brand-left">
@@ -952,7 +815,7 @@
           />
           <div class="logo-text">
             <span class="logo-title">DINLOVE CHINA</span>
-            <span class="logo-sub">Operations & Risk Control</span>
+            <span class="logo-sub" data-i18n="logo_sub">Operations & Risk Control</span>
           </div>
         </div>
         <div class="brand-tagline" data-i18n="tagline">
@@ -961,7 +824,6 @@
       </div>
     </div>
   </header>
-
   <!-- Angled Executive Navigation & Search Bar -->
   <div class="nav-wrapper">
     <div class="container">
@@ -977,13 +839,12 @@
           </ul>
         </nav>
         <div class="search-box">
-          <input type="text" id="searchInput" placeholder="Search audit, QC, OEM, matrix..." onkeyup="handleSearch(event)" />
+          <input type="text" id="searchInput" data-i18n-placeholder="search_placeholder" placeholder="Search audit, QC, OEM, matrix..." onkeyup="handleSearch(event)" />
           <button onclick="triggerSearch()">🔍</button>
         </div>
       </div>
     </div>
   </div>
-
   <!-- Executive Sub-Hero Banner -->
   <section class="hero-strip">
     <div class="container">
@@ -994,18 +855,15 @@
       </p>
     </div>
   </section>
-
   <!-- Breadcrumb Bar -->
   <div class="breadcrumb-bar">
     <div class="container">
-      <span data-i18n="bread_prefix">Current Location:</span> Home &raquo; <span id="breadcrumbCurrent">Home & Contact</span>
+      <span data-i18n="bread_prefix">Current Location:</span> Home &raquo; <span id="breadcrumbCurrent" data-i18n="bc_home">Home & Contact</span>
     </div>
   </div>
-
   <!-- Main Content -->
   <main class="main-section">
     <div class="container">
-
       <!-- TAB 1: HOME -->
       <div id="tab-home" class="tab-panel active">
         <div class="split-grid">
@@ -1020,36 +878,33 @@
               We are not a commission-only middleman. Based in Zhongshan, Guangdong (Greater Bay Area), we deliver disciplined factory verification, pre-shipment QC, and monthly external operations management.
             </p>
           </div>
-
           <div class="cards-3">
             <div class="info-card">
-              <h3>WeChat / Direct ID</h3>
+              <h3 data-i18n="card_wechat_title">WeChat / Direct ID</h3>
               <div class="value">21004498</div>
-              <div class="sub-note">Zhongshan, Guangdong, China</div>
+              <div class="sub-note" data-i18n="card_wechat_sub">Zhongshan, Guangdong, China</div>
             </div>
             <div class="info-card">
-              <h3>Phone / WhatsApp</h3>
+              <h3 data-i18n="card_phone_title">Phone / WhatsApp</h3>
               <div class="value">+86 186 7616 5700</div>
-              <div class="sub-note">English / Cantonese / Mandarin</div>
+              <div class="sub-note" data-i18n="card_phone_sub">English / Cantonese / Mandarin</div>
             </div>
             <div class="info-card">
-              <h3>Direct Email</h3>
+              <h3 data-i18n="card_email_title">Direct Email</h3>
               <div class="value">wzt0328@gmail.com</div>
-              <div class="sub-note">24-Hour Executive Response</div>
+              <div class="sub-note" data-i18n="card_email_sub">24-Hour Executive Response</div>
             </div>
           </div>
         </div>
-
         <div class="section-header">
           <h3 data-i18n="sec_services_title">Three Pillars of Our China External Team</h3>
           <p data-i18n="sec_services_sub">Transparent, fixed-scope execution designed to protect your capital and supply chain.</p>
         </div>
-
         <div class="service-grid">
           <div class="service-card">
-            <span class="badge-tag">PILLAR 01 · RISK FILTER</span>
-            <h4>On-Site Factory & Supplier Audit</h4>
-            <ul>
+            <span class="badge-tag" data-i18n="p1_badge">PILLAR 01 · RISK FILTER</span>
+            <h4 data-i18n="p1_title">On-Site Factory & Supplier Audit</h4>
+            <ul data-i18n="p1_list">
               <li>Verify real manufacturing license vs. shell trading company</li>
               <li>Unedited live video walkthrough of production lines & warehouse</li>
               <li>Capacity, compliance, and historical export verification</li>
@@ -1057,9 +912,9 @@
             </ul>
           </div>
           <div class="service-card">
-            <span class="badge-tag">PILLAR 02 · QUALITY CONTROL</span>
-            <h4>Pre-Shipment QC & Container Loading</h4>
-            <ul>
+            <span class="badge-tag" data-i18n="p2_badge">PILLAR 02 · QUALITY CONTROL</span>
+            <h4 data-i18n="p2_title">Pre-Shipment QC & Container Loading</h4>
+            <ul data-i18n="p2_list">
               <li>Strict AQL sampling & functional hardware/material testing</li>
               <li>Packaging, barcode, and destination compliance verification</li>
               <li>Full supervision of 20GP / 40HQ container loading & sealing</li>
@@ -1067,9 +922,9 @@
             </ul>
           </div>
           <div class="service-card">
-            <span class="badge-tag">PILLAR 03 · RETAINER TEAM</span>
-            <h4>Monthly China Operations Partner</h4>
-            <ul>
+            <span class="badge-tag" data-i18n="p3_badge">PILLAR 03 · RETAINER TEAM</span>
+            <h4 data-i18n="p3_title">Monthly China Operations Partner</h4>
+            <ul data-i18n="p3_list">
               <li>Dedicated external team managing multiple Chinese suppliers</li>
               <li>Price benchmarking, sample consolidation & direct negotiation</li>
               <li>Urgent dispute resolution & local compliance/customs liaison</li>
@@ -1077,105 +932,100 @@
             </ul>
           </div>
         </div>
-
         <!-- Business Confidence Photos Section -->
         <div class="section-header">
-          <h3>Field Proof & On-Site Execution（現場實證與履約實拍）</h3>
-          <p>實地核廠、品檢測試與裝櫃發運現場照片（存放於 GitHub <code>images/</code> 資料夾，更新圖片無需更動主頁骨架）。</p>
+          <h3 data-i18n="proof_sec_title">Field Proof & On-Site Execution（現場實證與履約實拍）</h3>
+          <p data-i18n="proof_sec_sub">實地核廠、品檢測試與裝櫃發運現場照片（存放於 GitHub <code>images/</code> 資料夾，更新圖片無需更動主頁骨架）。</p>
         </div>
-
         <div class="proof-grid">
           <div class="proof-card">
-            <div class="proof-img-wrap" onclick="openImageModal('images/proof-01.jpg', '工廠實地核驗與產線查核')">
+            <div class="proof-img-wrap" onclick="openImageModal('images/proof-01.jpg', getProofTitle('proof1'))">
               <img src="images/proof-01.jpg" alt="工廠實地核驗與產線查核" onerror="markMissingImage(this)" />
               <div class="proof-placeholder">
                 <strong>images/proof-01.jpg</strong>
-                <span>上傳實拍照片後將自動顯示</span>
+                <span data-i18n="img_placeholder_hint">上傳實拍照片後將自動顯示</span>
               </div>
             </div>
             <div class="proof-body">
-              <span class="badge-tag">ON-SITE AUDIT</span>
-              <h4>工廠實地核驗與產線查核</h4>
-              <p>核對營業執照與實際生產設備，降低空殼貿易商與轉包風險。</p>
+              <span class="badge-tag" data-i18n="proof1_badge">ON-SITE AUDIT</span>
+              <h4 data-i18n="proof1_title">工廠實地核驗與產線查核</h4>
+              <p data-i18n="proof1_desc">核對營業執照與實際生產設備，降低空殼貿易商與轉包風險。</p>
               <div class="proof-actions">
-                <button type="button" class="link-btn" onclick="openImageModal('images/proof-01.jpg', '工廠實地核驗與產線查核')">放大查看</button>
-                <button type="button" class="link-btn" onclick="openCaseDoc('cases/paper.md', '紙品與辦公耗材案例')">查看相關案例</button>
+                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-01.jpg', getProofTitle('proof1'))">放大查看</button>
+                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/paper.md', getCaseTitle('paper'))">查看相關案例</button>
               </div>
             </div>
           </div>
-
           <div class="proof-card">
-            <div class="proof-img-wrap" onclick="openImageModal('images/proof-02.jpg', '出貨前品檢與設備狀態測試')">
+            <div class="proof-img-wrap" onclick="openImageModal('images/proof-02.jpg', getProofTitle('proof2'))">
               <img src="images/proof-02.jpg" alt="出貨前品檢與設備狀態測試" onerror="markMissingImage(this)" />
               <div class="proof-placeholder">
                 <strong>images/proof-02.jpg</strong>
-                <span>上傳實拍照片後將自動顯示</span>
+                <span data-i18n="img_placeholder_hint">上傳實拍照片後將自動顯示</span>
               </div>
             </div>
             <div class="proof-body">
-              <span class="badge-tag teal">QC & TESTING</span>
-              <h4>出貨前品檢與設備狀態測試</h4>
-              <p>核對規格、克重、型號相容性與功能測試，尾款放行前把關品質。</p>
+              <span class="badge-tag teal" data-i18n="proof2_badge">QC & TESTING</span>
+              <h4 data-i18n="proof2_title">出貨前品檢與設備狀態測試</h4>
+              <p data-i18n="proof2_desc">核對規格、克重、型號相容性與功能測試，尾款放行前把關品質。</p>
               <div class="proof-actions">
-                <button type="button" class="link-btn" onclick="openImageModal('images/proof-02.jpg', '出貨前品檢與設備狀態測試')">放大查看</button>
-                <button type="button" class="link-btn" onclick="openCaseDoc('cases/copiers.md', '設備、零組件與工程案例')">查看相關案例</button>
+                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-02.jpg', getProofTitle('proof2'))">放大查看</button>
+                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/copiers.md', getCaseTitle('copiers'))">查看相關案例</button>
               </div>
             </div>
           </div>
-
           <div class="proof-card">
-            <div class="proof-img-wrap" onclick="openImageModal('images/proof-03.jpg', '裝櫃監控與跨境出貨協調')">
+            <div class="proof-img-wrap" onclick="openImageModal('images/proof-03.jpg', getProofTitle('proof3'))">
               <img src="images/proof-03.jpg" alt="裝櫃監控與跨境出貨協調" onerror="markMissingImage(this)" />
               <div class="proof-placeholder">
                 <strong>images/proof-03.jpg</strong>
-                <span>上傳實拍照片後將自動顯示</span>
+                <span data-i18n="img_placeholder_hint">上傳實拍照片後將自動顯示</span>
               </div>
             </div>
             <div class="proof-body">
-              <span class="badge-tag">SHIPMENT & LOGISTICS</span>
-              <h4>裝櫃監控與跨境出貨協調</h4>
-              <p>追蹤包裝防潮、櫃內排載與單證核對，確保整櫃與多品類順利發運。</p>
+              <span class="badge-tag" data-i18n="proof3_badge">SHIPMENT & LOGISTICS</span>
+              <h4 data-i18n="proof3_title">裝櫃監控與跨境出貨協調</h4>
+              <p data-i18n="proof3_desc">追蹤包裝防潮、櫃內排載與單證核對，確保整櫃與多品類順利發運。</p>
               <div class="proof-actions">
-                <button type="button" class="link-btn" onclick="openImageModal('images/proof-03.jpg', '裝櫃監控與跨境出貨協調')">放大查看</button>
-                <button type="button" class="link-btn" onclick="openCaseDoc('cases/electrical.md', '建材與電氣設備案例')">查看相關案例</button>
+                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-03.jpg', getProofTitle('proof3'))">放大查看</button>
+                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/electrical.md', getCaseTitle('electrical'))">查看相關案例</button>
               </div>
             </div>
           </div>
         </div>
       </div>
-
       <!-- TAB 2: CORE SERVICES -->
       <div id="tab-services" class="tab-panel">
         <div class="section-header">
-          <h3>Standardized Service Packages & Scope</h3>
-          <p>Clear deliverables with zero hidden markups on factory pricing.</p>
+          <h3 data-i18n="srv_sec_title">Standardized Service Packages & Scope</h3>
+          <p data-i18n="srv_sec_sub">Clear deliverables with zero hidden markups on factory pricing.</p>
         </div>
-        <div class="callout-box">
+        <div class="callout-box" data-i18n="srv_callout">
           <strong>合作邊界說明（Collaboration Scope）：</strong>我們提供的是<strong>供應鏈尋源、工廠核查、議價對接、品管驗貨與出貨協調服務</strong>，不以單純「零配件現貨零售商」自居；特殊規格、老舊機型或特定料號會事先說明可行性與風險，維持透明合作機制。
         </div>
         <div class="service-grid">
           <div class="service-card">
-            <span class="badge-tag">SINGLE AUDIT</span>
-            <h4>Supplier Background & Site Verification</h4>
-            <ul>
+            <span class="badge-tag" data-i18n="srv1_badge">SINGLE AUDIT</span>
+            <h4 data-i18n="srv1_title">Supplier Background & Site Verification</h4>
+            <ul data-i18n="srv1_list">
               <li><strong>Ideal for:</strong> Before wiring deposits to a new Chinese supplier</li>
               <li><strong>Deliverables:</strong> Corporate registration check, on-site factory video/photos, production capacity audit</li>
               <li><strong>Coverage:</strong> Pearl River Delta (Zhongshan, Shenzhen, Guangzhou, Dongguan, Foshan) & nationwide</li>
             </ul>
           </div>
           <div class="service-card">
-            <span class="badge-tag">ORDER SUPERVISION</span>
-            <h4>Production Follow-Up & QC Inspection</h4>
-            <ul>
+            <span class="badge-tag" data-i18n="srv2_badge">ORDER SUPERVISION</span>
+            <h4 data-i18n="srv2_title">Production Follow-Up & QC Inspection</h4>
+            <ul data-i18n="srv2_list">
               <li><strong>Ideal for:</strong> OEM orders, custom parts, electrical/mechanical goods & paper/packaging</li>
               <li><strong>Deliverables:</strong> Mid-production check, pre-shipment defect inspection, container loading supervision</li>
               <li><strong>Result:</strong> Eliminates wrong specs, short-shipments, and transit damage</li>
             </ul>
           </div>
           <div class="service-card">
-            <span class="badge-tag">MONTHLY RETAINER</span>
-            <h4>External China Procurement & Compliance Office</h4>
-            <ul>
+            <span class="badge-tag" data-i18n="srv3_badge">MONTHLY RETAINER</span>
+            <h4 data-i18n="srv3_title">External China Procurement & Compliance Office</h4>
+            <ul data-i18n="srv3_list">
               <li><strong>Ideal for:</strong> Foreign engineering firms & SMEs with ongoing China manufacturing</li>
               <li><strong>Deliverables:</strong> Weekly supplier tracking, local accounting/tax liaison, sample testing, logistics consolidation</li>
               <li><strong>Advantage:</strong> Direct factory pricing passed 100% transparently to you</li>
@@ -1183,61 +1033,58 @@
           </div>
         </div>
       </div>
-
-     <!-- TAB 3: OEM & SOURCING -->
+      <!-- TAB 3: OEM & SOURCING -->
       <div id="tab-products" class="tab-panel">
         <div class="section-header">
-          <h3>Verified Supply Chain Categories & Localized OEM</h3>
-          <p>We do not hold speculative inventory—we connect you directly with audited manufacturers and manage custom packaging/OEM.</p>
+          <h3 data-i18n="prod_sec_title">Verified Supply Chain Categories & Localized OEM</h3>
+          <p data-i18n="prod_sec_sub">We do not hold speculative inventory—we connect you directly with audited manufacturers and manage custom packaging/OEM.</p>
         </div>
         <div class="service-grid">
           <div class="service-card">
-            <h4>Office Paper & Commercial Printing</h4>
-            <ul>
+            <h4 data-i18n="prod1_title">Office Paper & Commercial Printing</h4>
+            <ul data-i18n="prod1_list">
               <li>70gsm / 80gsm A4 Copy Paper (OEM Branded Cartons)</li>
               <li>Offset paper, NCR carbonless paper, thermal rolls & labels</li>
               <li>Mixed 20GP container consolidation for island & regional distributors</li>
             </ul>
           </div>
           <div class="service-card">
-            <h4>Electrical, Hardware & Smart Access</h4>
-            <ul>
+            <h4 data-i18n="prod2_title">Electrical, Hardware & Smart Access</h4>
+            <ul data-i18n="prod2_list">
               <li>Switches, sockets, PVC conduits & construction electrical supplies</li>
               <li>Smart locks, automated gate motors & electronic assemblies</li>
               <li>CE / FCC / EMC pre-compliance factory coordination</li>
             </ul>
           </div>
           <div class="service-card">
-            <h4>Custom Packaging & Export Localization</h4>
-            <ul>
+            <h4 data-i18n="prod3_title">Custom Packaging & Export Localization</h4>
+            <ul data-i18n="prod3_list">
               <li>Redesigning Chinese factory products for target market aesthetics</li>
               <li>Multi-language manuals, compliance labeling & retail-ready boxes</li>
               <li>Apparel stocklots & consumer goods quality sorting</li>
             </ul>
           </div>
         </div>
-
         <!-- Private Label Copy Paper OEM Feature Section -->
         <div style="margin-top: 32px; border: 1px solid var(--border-color); border-top: 4px solid var(--gold-accent); background: #ffffff; border-radius: 3px; overflow: hidden;">
           <div style="background: linear-gradient(100deg, var(--navy-deep) 0%, var(--navy-mid) 100%); color: #ffffff; padding: 26px 28px;">
-            <span class="badge-tag" style="margin-bottom: 10px;">PRIVATE LABEL OEM · CHINA SUPPLY</span>
-            <h3 style="font-size: 22px; font-weight: 700; margin-bottom: 8px; color: #ffffff;">
+            <span class="badge-tag" style="margin-bottom: 10px;" data-i18n="oem_paper_badge">PRIVATE LABEL OEM · CHINA SUPPLY</span>
+            <h3 style="font-size: 22px; font-weight: 700; margin-bottom: 8px; color: #ffffff;" data-i18n="oem_paper_title">
               YOUR PAPER. YOUR BRAND. Create Your Own Private Label Copy Paper
             </h3>
-            <p style="font-size: 14.5px; color: #dbeafe; max-width: 820px; margin-bottom: 6px;">
+            <p style="font-size: 14.5px; color: #dbeafe; max-width: 820px; margin-bottom: 6px;" data-i18n="oem_paper_p1">
               Why sell someone else's paper brand when you can have your own? We help businesses, schools, distributors and organizations develop their own branded copy paper directly from China.
             </p>
-            <p style="font-size: 14px; color: #fde047; font-weight: 600;">
+            <p style="font-size: 14px; color: #fde047; font-weight: 600;" data-i18n="oem_paper_p2">
               You don't need to own a paper factory or manage Chinese suppliers. We handle the China-side process for you.
             </p>
           </div>
-
           <div style="padding: 26px 28px;">
             <div class="service-grid" style="margin-bottom: 24px;">
               <div class="service-card">
-                <span class="badge-tag">01 · SCOPE</span>
-                <h4>What We Offer</h4>
-                <ul>
+                <span class="badge-tag" data-i18n="oem_s1_badge">01 · SCOPE</span>
+                <h4 data-i18n="oem_s1_title">What We Offer</h4>
+                <ul data-i18n="oem_s1_list">
                   <li>A4 70gsm and 80gsm copy paper</li>
                   <li>Custom brand name and logo</li>
                   <li>Customized ream wrapping and carton packaging</li>
@@ -1246,192 +1093,180 @@
                   <li>Flexible order planning, subject to production and packaging requirements</li>
                 </ul>
               </div>
-
               <div class="service-card">
-                <span class="badge-tag">02 · BRANDING</span>
-                <h4>Your Brand, Your Choice</h4>
-                <ul>
+                <span class="badge-tag" data-i18n="oem_s2_badge">02 · BRANDING</span>
+                <h4 data-i18n="oem_s2_title">Your Brand, Your Choice</h4>
+                <ul data-i18n="oem_s2_list">
                   <li>Use your existing company or product brand</li>
                   <li>Create a new paper brand with our assistance</li>
                   <li>Use your school, organization or business name</li>
                 </ul>
               </div>
-
               <div class="service-card" style="background: var(--gold-soft); border-top-color: var(--gold-accent);">
-                <span class="badge-tag">03 · EVALUATION</span>
-                <h4>Start With Your Current Purchasing Cost</h4>
-                <p style="font-size: 13.5px; color: var(--text-main); margin-bottom: 8px; font-weight: 600;">Tell us:</p>
-                <ul>
+                <span class="badge-tag" data-i18n="oem_s3_badge">03 · EVALUATION</span>
+                <h4 data-i18n="oem_s3_title">Start With Your Current Purchasing Cost</h4>
+                <p style="font-size: 13.5px; color: var(--text-main); margin-bottom: 8px; font-weight: 600;" data-i18n="oem_s3_lead">Tell us:</p>
+                <ul data-i18n="oem_s3_list">
                   <li>What paper specifications do you currently buy?</li>
                   <li>How much do you currently pay per carton?</li>
                   <li>How many cartons do you purchase?</li>
                   <li>Would you like your own brand on the packaging?</li>
                 </ul>
-                <p style="font-size: 13px; color: var(--text-muted); margin-top: 8px;">
+                <p style="font-size: 13px; color: var(--text-muted); margin-top: 8px;" data-i18n="oem_s3_note">
                   We will review your requirements, calculate the China supply and shipping costs, and prepare a customized proposal.
                 </p>
               </div>
             </div>
-
             <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-top: 18px; border-top: 1px solid var(--border-color);">
               <div>
-                <div style="font-size: 15px; font-weight: 700; color: var(--navy-deep);">
+                <div style="font-size: 15px; font-weight: 700; color: var(--navy-deep);" data-i18n="oem_cta_slogan">
                   You focus on your customers. We take care of the China side.
                 </div>
-                <div style="font-size: 13px; color: var(--gold-hover); font-weight: 700; margin-top: 2px;">
+                <div style="font-size: 13px; color: var(--gold-hover); font-weight: 700; margin-top: 2px;" data-i18n="oem_cta_brand">
                   DINLOVE – Your China-Based Private Label Supply Partner
                 </div>
               </div>
-              <button type="button" class="btn-case" style="padding: 10px 18px; font-size: 13.5px;" onclick="switchTab('contact', document.querySelector('[data-i18n=\'nav_contact\']'))">
+              <button type="button" class="btn-case" style="padding: 10px 18px; font-size: 13.5px;" data-i18n="oem_cta_btn" onclick="switchTab('contact', document.querySelector('[data-i18n=\'nav_contact\']'))">
                 Request Copy Paper Proposal &raquo;
               </button>
             </div>
           </div>
         </div>
       </div>
-
       <!-- TAB 4: PROJECT MATRIX -->
       <div id="tab-matrix" class="tab-panel">
         <div class="section-header">
-          <h3>跨品類採購與實務專案總覽（Category & Project Matrix）</h3>
-          <p>透過下方標籤篩選各類採購與實務執行重點；點擊右側按鈕可直接讀取 GitHub <code>cases/</code> 文檔中的案例與實拍圖片。</p>
+          <h3 data-i18n="mtx_sec_title">跨品類採購與實務專案總覽（Category & Project Matrix）</h3>
+          <p data-i18n="mtx_sec_sub">透過下方標籤篩選各類採購與實務執行重點；點擊右側按鈕可直接讀取 GitHub <code>cases/</code> 文檔中的案例與實拍圖片。</p>
         </div>
-
         <div class="filter-bar" role="group" aria-label="品類篩選">
-          <button type="button" class="filter-chip active" data-filter="all" onclick="filterCases('all', this)">全部品類</button>
-          <button type="button" class="filter-chip" data-filter="paper" onclick="filterCases('paper', this)">紙品與辦公耗材</button>
-          <button type="button" class="filter-chip" data-filter="equip" onclick="filterCases('equip', this)">設備、零組件與工程</button>
-          <button type="button" class="filter-chip" data-filter="materials" onclick="filterCases('materials', this)">原料與其他品類</button>
+          <button type="button" class="filter-chip active" data-filter="all" data-i18n="flt_all" onclick="filterCases('all', this)">全部品類</button>
+          <button type="button" class="filter-chip" data-filter="paper" data-i18n="flt_paper" onclick="filterCases('paper', this)">紙品與辦公耗材</button>
+          <button type="button" class="filter-chip" data-filter="equip" data-i18n="flt_equip" onclick="filterCases('equip', this)">設備、零組件與工程</button>
+          <button type="button" class="filter-chip" data-filter="materials" data-i18n="flt_materials" onclick="filterCases('materials', this)">原料與其他品類</button>
         </div>
-
         <div class="table-wrap">
           <table id="cases-table">
             <thead>
               <tr>
-                <th style="width:20%;">品類分類</th>
-                <th style="width:25%;">代表品項／方向</th>
-                <th style="width:39%;">執行重點與注意事項</th>
-                <th style="width:16%;">案例文檔</th>
+                <th style="width:20%;" data-i18n="tbl_th_cat">品類分類</th>
+                <th style="width:25%;" data-i18n="tbl_th_items">代表品項／方向</th>
+                <th style="width:39%;" data-i18n="tbl_th_focus">執行重點與注意事項</th>
+                <th style="width:16%;" data-i18n="tbl_th_doc">案例文檔</th>
               </tr>
             </thead>
             <tbody>
               <tr data-category="paper">
-                <td><span class="badge-tag">紙品與辦公耗材</span></td>
-                <td>影印紙、特種用紙、商業印刷用紙與標籤料</td>
-                <td>關注克重、捲筒／平張規格、包裝防潮與整櫃裝載率，核對廠家交期與出口單證。</td>
+                <td><span class="badge-tag" data-i18n="flt_paper">紙品與辦公耗材</span></td>
+                <td data-i18n="row1_items">影印紙、特種用紙、商業印刷用紙與標籤料</td>
+                <td data-i18n="row1_focus">關注克重、捲筒／平張規格、包裝防潮與整櫃裝載率，核對廠家交期與出口單證。</td>
                 <td>
-                  <button type="button" class="btn-case" onclick="openCaseDoc('cases/paper.md', '紙品與辦公耗材案例')">查看案例</button>
+                  <button type="button" class="btn-case" data-i18n="btn_case" onclick="openCaseDoc('cases/paper.md', getCaseTitle('paper'))">查看案例</button>
                 </td>
               </tr>
               <tr data-category="equip">
-                <td><span class="badge-tag teal">設備、零組件與工程</span></td>
-                <td>辦公設備、控制板、伺服器硬體、機電與建築材料</td>
-                <td>重視型號相容性、測試狀態與供應鏈真實性；針對老舊型號或高單價設備需先確認可行性與驗機流程。</td>
+                <td><span class="badge-tag teal" data-i18n="flt_equip">設備、零組件與工程</span></td>
+                <td data-i18n="row2_items">辦公設備、控制板、伺服器硬體、機電與建築材料</td>
+                <td data-i18n="row2_focus">重視型號相容性、測試狀態與供應鏈真實性；針對老舊型號或高單價設備需先確認可行性與驗機流程。</td>
                 <td>
                   <div style="display:flex; flex-direction:column; gap:6px;">
-                    <button type="button" class="btn-case" onclick="openCaseDoc('cases/copiers.md', '設備與整機檢測案例')">整機／設備案例</button>
-                    <button type="button" class="btn-case" onclick="openCaseDoc('cases/electrical.md', '機電與建築材料案例')">機電／建材案例</button>
+                    <button type="button" class="btn-case" data-i18n="btn_case_equip" onclick="openCaseDoc('cases/copiers.md', getCaseTitle('copiers'))">整機／設備案例</button>
+                    <button type="button" class="btn-case" data-i18n="btn_case_elec" onclick="openCaseDoc('cases/electrical.md', getCaseTitle('electrical'))">機電／建材案例</button>
                   </div>
                 </td>
               </tr>
               <tr data-category="materials">
-                <td><span class="badge-tag">原料與其他品類</span></td>
-                <td>化妝品原料、服裝庫存、商用電子產品</td>
-                <td>先做市場與廠家核查、樣品／規格確認與報價透明對齊，再安排後續打樣或大貨採購。</td>
+                <td><span class="badge-tag" data-i18n="flt_materials">原料與其他品類</span></td>
+                <td data-i18n="row3_items">化妝品原料、服裝庫存、商用電子產品</td>
+                <td data-i18n="row3_focus">先做市場與廠家核查、樣品／規格確認與報價透明對齊，再安排後續打樣或大貨採購。</td>
                 <td>
-                  <button type="button" class="btn-case" onclick="openCaseDoc('cases/cosmetics.md', '原料與其他品類案例')">查看案例</button>
+                  <button type="button" class="btn-case" data-i18n="btn_case" onclick="openCaseDoc('cases/cosmetics.md', getCaseTitle('cosmetics'))">查看案例</button>
                 </td>
               </tr>
             </tbody>
           </table>
         </div>
       </div>
-
       <!-- TAB 5: FAQ -->
       <div id="tab-faq" class="tab-panel">
         <div class="section-header">
-          <h3>Frequently Asked Questions</h3>
-          <p>How we protect overseas buyers and engineering partners</p>
+          <h3 data-i18n="faq_sec_title">Frequently Asked Questions</h3>
+          <p data-i18n="faq_sec_sub">How we protect overseas buyers and engineering partners</p>
         </div>
         <div class="service-grid" style="grid-template-columns: 1fr;">
           <div class="service-card">
-            <h4>Q1: Are you a trading company that marks up factory prices?</h4>
-            <p style="font-size:14px; color:#475569;">No. We operate as your independent external operations and risk-control team. You pay factories directly (or under transparent cost-plus agreements), and we charge a clear service or retainer fee for verification, QC, and management.</p>
+            <h4 data-i18n="faq1_q">Q1: Are you a trading company that marks up factory prices?</h4>
+            <p style="font-size:14px; color:#475569;" data-i18n="faq1_a">No. We operate as your independent external operations and risk-control team. You pay factories directly (or under transparent cost-plus agreements), and we charge a clear service or retainer fee for verification, QC, and management.</p>
           </div>
           <div class="service-card">
-            <h4>Q2: Can you inspect a factory I already found on Alibaba or 1688?</h4>
-            <p style="font-size:14px; color:#475569;">Yes. Before you wire a 30% deposit, we visit the physical address, verify their business license, check actual production equipment, and send you an unedited video and written audit report.</p>
+            <h4 data-i18n="faq2_q">Q2: Can you inspect a factory I already found on Alibaba or 1688?</h4>
+            <p style="font-size:14px; color:#475569;" data-i18n="faq2_a">Yes. Before you wire a 30% deposit, we visit the physical address, verify their business license, check actual production equipment, and send you an unedited video and written audit report.</p>
           </div>
           <div class="service-card">
-            <h4>Q3: Which languages do you work in?</h4>
-            <p style="font-size:14px; color:#475569;">We communicate fluently in English, Cantonese, and Mandarin, eliminating misunderstandings between overseas executives and local Chinese factory engineers.</p>
+            <h4 data-i18n="faq3_q">Q3: Which languages do you work in?</h4>
+            <p style="font-size:14px; color:#475569;" data-i18n="faq3_a">We communicate fluently in English, Cantonese, and Mandarin, eliminating misunderstandings between overseas executives and local Chinese factory engineers.</p>
           </div>
         </div>
       </div>
-
       <!-- TAB 6: CONTACT US -->
       <div id="tab-contact" class="tab-panel">
         <div class="split-grid">
           <div class="pitch-box">
-            <h2>Send Us Your <span class="highlight">China Requirement</span></h2>
-            <p>
+            <h2 data-i18n="cnt_heading">Send Us Your <span class="highlight">China Requirement</span></h2>
+            <p data-i18n="cnt_p1">
               Tell us what product you are sourcing, which supplier you need audited, or what supply chain bottleneck you are facing in China. We respond within 24 hours.
             </p>
-            <p><strong>Direct WhatsApp / Tel:</strong> +86 186 7616 5700</p>
-            <p><strong>Email:</strong> wzt0328@gmail.com</p>
-            <p><strong>Base:</strong> Zhongshan, Guangdong, China (Greater Bay Area)</p>
+            <p data-i18n="cnt_tel"><strong>Direct WhatsApp / Tel:</strong> +86 186 7616 5700</p>
+            <p data-i18n="cnt_email"><strong>Email:</strong> wzt0328@gmail.com</p>
+            <p data-i18n="cnt_base"><strong>Base:</strong> Zhongshan, Guangdong, China (Greater Bay Area)</p>
           </div>
-
           <div class="inquiry-box">
-            <h3>Confidential Project Inquiry</h3>
+            <h3 data-i18n="cnt_form_title">Confidential Project Inquiry</h3>
             <form onsubmit="submitInquiry(event)">
               <div class="form-grid">
                 <div class="form-group">
-                  <label>Your Name / Company *</label>
-                  <input type="text" id="inqName" required placeholder="e.g. John Smith / ABC Engineering" />
+                  <label data-i18n="lbl_name">Your Name / Company *</label>
+                  <input type="text" id="inqName" required data-i18n-placeholder="ph_name" placeholder="e.g. John Smith / ABC Engineering" />
                 </div>
                 <div class="form-group">
-                  <label>WhatsApp or Email *</label>
-                  <input type="text" id="inqContact" required placeholder="e.g. +1 555-0199 / name@company.com" />
+                  <label data-i18n="lbl_contact">WhatsApp or Email *</label>
+                  <input type="text" id="inqContact" required data-i18n-placeholder="ph_contact" placeholder="e.g. +1 555-0199 / name@company.com" />
                 </div>
                 <div class="form-group">
-                  <label>Service Needed</label>
+                  <label data-i18n="lbl_service">Service Needed</label>
                   <select id="inqService">
-                    <option>On-Site Factory / Supplier Audit</option>
-                    <option>Pre-Shipment Quality Control (QC)</option>
-                    <option>Monthly China External Operations Team</option>
-                    <option>OEM Packaging & Product Sourcing</option>
+                    <option value="audit" data-i18n="opt_audit">On-Site Factory / Supplier Audit</option>
+                    <option value="qc" data-i18n="opt_qc">Pre-Shipment Quality Control (QC)</option>
+                    <option value="retainer" data-i18n="opt_retainer">Monthly China External Operations Team</option>
+                    <option value="oem" data-i18n="opt_oem">OEM Packaging & Product Sourcing</option>
                   </select>
                 </div>
                 <div class="form-group">
-                  <label>Target Country / Region</label>
-                  <input type="text" id="inqCountry" placeholder="e.g. USA, Canada, Australia, Vanuatu, Malaysia" />
+                  <label data-i18n="lbl_country">Target Country / Region</label>
+                  <input type="text" id="inqCountry" data-i18n-placeholder="ph_country" placeholder="e.g. USA, Canada, Australia, Vanuatu, Malaysia" />
                 </div>
                 <div class="form-group full">
-                  <label>Project Details / Supplier Location</label>
-                  <textarea id="inqMsg" rows="4" placeholder="Briefly describe your product, supplier city, or timeline..."></textarea>
+                  <label data-i18n="lbl_msg">Project Details / Supplier Location</label>
+                  <textarea id="inqMsg" rows="4" data-i18n-placeholder="ph_msg" placeholder="Briefly describe your product, supplier city, or timeline..."></textarea>
                 </div>
               </div>
-              <button type="submit" class="btn-submit">Send Inquiry via Email</button>
+              <button type="submit" class="btn-submit" data-i18n="btn_submit">Send Inquiry via Email</button>
             </form>
           </div>
         </div>
       </div>
-
     </div>
   </main>
-
   <!-- Case & Image Viewer Modal -->
   <div id="infoModal" class="modal-backdrop" onclick="handleBackdropClick(event)">
     <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <div class="modal-header">
-        <div id="modalTitle" class="modal-title">Case Details</div>
+        <div id="modalTitle" class="modal-title" data-i18n="modal_default_title">Case Details</div>
         <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
       </div>
       <div id="modalBody" class="modal-body"></div>
     </div>
   </div>
-
   <!-- Right-Side Floating Quick Contact Bar -->
   <div class="floating-bar">
     <a href="mailto:wzt0328@gmail.com" class="float-btn fb-email" title="Email">
@@ -1452,43 +1287,120 @@
     </div>
     <div class="float-btn fb-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" title="Top">
       ▲
-      <span class="tooltip">Back to Top</span>
+      <span class="tooltip" data-i18n="float_top">Back to Top</span>
     </div>
   </div>
-
   <!-- Footer -->
   <footer>
     <div class="container">
       <div class="footer-grid">
         <div>
-          <strong>DINLOVE CHINA OPERATIONS & RISK CONTROL</strong><br />
-          Zhongshan, Guangdong, China (Greater Bay Area)
+          <strong data-i18n="ft_company">DINLOVE CHINA OPERATIONS & RISK CONTROL</strong><br />
+          <span data-i18n="ft_loc">Zhongshan, Guangdong, China (Greater Bay Area)</span>
         </div>
         <div>
-          <strong>WeChat:</strong> 21004498 &nbsp;|&nbsp;
-          <strong>WhatsApp / Tel:</strong> +86 186 7616 5700 &nbsp;|&nbsp;
-          <strong>Email:</strong> wzt0328@gmail.com
+          <strong data-i18n="ft_wechat_lbl">WeChat:</strong> 21004498 &nbsp;|&nbsp;
+          <strong data-i18n="ft_wa_lbl">WhatsApp / Tel:</strong> +86 186 7616 5700 &nbsp;|&nbsp;
+          <strong data-i18n="ft_email_lbl">Email:</strong> wzt0328@gmail.com
         </div>
       </div>
-      <div class="footer-bottom">
+      <div class="footer-bottom" data-i18n="ft_copy">
         &copy; 2026 Dinlove China Operations & Risk Control. All rights reserved.
       </div>
     </div>
   </footer>
-
   <script>
-    const tabLabels = {
-      home: 'Home & Contact',
-      services: 'Risk Control & QC',
-      products: 'OEM & Sourcing',
-      matrix: 'Project Matrix',
-      faq: 'FAQ',
-      contact: 'Contact Us'
+    let currentLang = 'en';
+
+    const tabLabelsByLang = {
+      en: {
+        home: 'Home & Contact',
+        services: 'Risk Control & QC',
+        products: 'OEM & Sourcing',
+        matrix: 'Project Matrix',
+        faq: 'FAQ',
+        contact: 'Contact Us'
+      },
+      zh_tw: {
+        home: '首頁與聯絡',
+        services: '風控與品檢',
+        products: 'OEM 與尋源',
+        matrix: '專案矩陣',
+        faq: '常見問題',
+        contact: '聯絡我們'
+      },
+      zh_cn: {
+        home: '首页与联系',
+        services: '风控与品检',
+        products: 'OEM 与寻源',
+        matrix: '项目矩阵',
+        faq: '常见问题',
+        contact: '联系我们'
+      },
+      es: {
+        home: 'Inicio y Contacto',
+        services: 'Riesgos y QC',
+        products: 'OEM y Sourcing',
+        matrix: 'Matriz de Proyectos',
+        faq: 'FAQ',
+        contact: 'Contacto'
+      }
+    };
+
+    const proofTitles = {
+      en: {
+        proof1: 'On-Site Factory Audit & Production Check',
+        proof2: 'Pre-Shipment QC & Equipment Testing',
+        proof3: 'Container Loading & Export Coordination'
+      },
+      zh_tw: {
+        proof1: '工廠實地核驗與產線查核',
+        proof2: '出貨前品檢與設備狀態測試',
+        proof3: '裝櫃監控與跨境出貨協調'
+      },
+      zh_cn: {
+        proof1: '工厂实地核验与产线查核',
+        proof2: '出货前品检与设备状态测试',
+        proof3: '装柜监控与跨境出货协调'
+      },
+      es: {
+        proof1: 'Auditoría en Fábrica y Revisión de Línea',
+        proof2: 'Control de Calidad Preembarque y Pruebas',
+        proof3: 'Supervisión de Carga y Coordinación de Exportación'
+      }
+    };
+
+    const caseTitles = {
+      en: {
+        paper: 'Paper & Office Consumables Case Study',
+        copiers: 'Equipment & Hardware Testing Case Study',
+        electrical: 'Electrical & Building Materials Case Study',
+        cosmetics: 'Raw Materials & Other Categories Case Study'
+      },
+      zh_tw: {
+        paper: '紙品與辦公耗材案例',
+        copiers: '設備與整機檢測案例',
+        electrical: '機電與建築材料案例',
+        cosmetics: '原料與其他品類案例'
+      },
+      zh_cn: {
+        paper: '纸品与办公耗材案例',
+        copiers: '设备与整机检测案例',
+        electrical: '机电与建筑材料案例',
+        cosmetics: '原料与其他品类案例'
+      },
+      es: {
+        paper: 'Caso de Papel y Suministros de Oficina',
+        copiers: 'Caso de Equipos y Pruebas Técnicas',
+        electrical: 'Caso de Materiales Eléctricos y Construcción',
+        cosmetics: 'Caso de Materias Primas y Otras Categorías'
+      }
     };
 
     const i18nDict = {
       en: {
         top_notice: 'CHINA INTELLIGENCE + CHINA EXECUTION ｜ Independent Supplier Verification & Supply Chain Risk Control',
+        logo_sub: 'Operations & Risk Control',
         tagline: 'Your trusted external operations & verification team in China — preventing supplier fraud, enforcing quality standards, and securing cross-border deliveries.',
         nav_home: 'Home',
         nav_services: 'Risk Control & QC',
@@ -1496,6 +1408,7 @@
         nav_matrix: 'Project Matrix',
         nav_faq: 'FAQ',
         nav_contact: 'Contact Us',
+        search_placeholder: 'Search audit, QC, OEM, matrix...',
         hero_badge: 'GREATER BAY AREA · ZHONGSHAN, CHINA',
         hero_title: 'Your Boots-on-the-Ground Operations & Risk Control Team in China',
         hero_sub: 'Based in Zhongshan, Guangdong (Greater Bay Area), we verify genuine manufacturers, inspect shipments before balance release, and support reliable cross-border procurement and delivery.',
@@ -1503,11 +1416,134 @@
         pitch_heading: 'Partner With Your <span class="highlight">China Execution Team</span> Today',
         pitch_p1: 'Whether you are an overseas SME owner, engineering firm, importer, or project buyer, sourcing from China without reliable local oversight exposes you to shell trading companies, material substitution, and costly delays.',
         pitch_p2: 'We are not a commission-only middleman. Based in Zhongshan, Guangdong (Greater Bay Area), we deliver disciplined factory verification, pre-shipment QC, and monthly external operations management.',
+        card_wechat_title: 'WeChat / Direct ID',
+        card_wechat_sub: 'Zhongshan, Guangdong, China',
+        card_phone_title: 'Phone / WhatsApp',
+        card_phone_sub: 'English / Cantonese / Mandarin',
+        card_email_title: 'Direct Email',
+        card_email_sub: '24-Hour Executive Response',
         sec_services_title: 'Three Pillars of Our China External Team',
-        sec_services_sub: 'Transparent, fixed-scope execution designed to protect your capital and supply chain.'
+        sec_services_sub: 'Transparent, fixed-scope execution designed to protect your capital and supply chain.',
+        p1_badge: 'PILLAR 01 · RISK FILTER',
+        p1_title: 'On-Site Factory & Supplier Audit',
+        p1_list: '<li>Verify real manufacturing license vs. shell trading company</li><li>Unedited live video walkthrough of production lines & warehouse</li><li>Capacity, compliance, and historical export verification</li><li>Written risk assessment report within 48 hours of site visit</li>',
+        p2_badge: 'PILLAR 02 · QUALITY CONTROL',
+        p2_title: 'Pre-Shipment QC & Container Loading',
+        p2_list: '<li>Strict AQL sampling & functional hardware/material testing</li><li>Packaging, barcode, and destination compliance verification</li><li>Full supervision of 20GP / 40HQ container loading & sealing</li><li>Stop defective goods before you release final balance payment</li>',
+        p3_badge: 'PILLAR 03 · RETAINER TEAM',
+        p3_title: 'Monthly China Operations Partner',
+        p3_list: '<li>Dedicated external team managing multiple Chinese suppliers</li><li>Price benchmarking, sample consolidation & direct negotiation</li><li>Urgent dispute resolution & local compliance/customs liaison</li><li>Fraction of the cost of hiring an expat manager in China</li>',
+        proof_sec_title: 'Field Proof & On-Site Execution',
+        proof_sec_sub: 'On-site factory checks, QC testing, and container loading photos stored in GitHub <code>images/</code>.',
+        img_placeholder_hint: 'Will display automatically after uploading photo',
+        proof1_badge: 'ON-SITE AUDIT',
+        proof1_title: 'On-Site Factory Audit & Production Check',
+        proof1_desc: 'Verify business licenses and actual machinery to reduce shell-trader and subcontracting risks.',
+        proof2_badge: 'QC & TESTING',
+        proof2_title: 'Pre-Shipment QC & Equipment Testing',
+        proof2_desc: 'Check specifications, paper weight, model compatibility, and function before balance release.',
+        proof3_badge: 'SHIPMENT & LOGISTICS',
+        proof3_title: 'Container Loading & Export Coordination',
+        proof3_desc: 'Track moisture protection, container stowage, and shipping documents for smooth dispatch.',
+        btn_zoom: 'Zoom View',
+        btn_view_case: 'View Case',
+        srv_sec_title: 'Standardized Service Packages & Scope',
+        srv_sec_sub: 'Clear deliverables with zero hidden markups on factory pricing.',
+        srv_callout: '<strong>Collaboration Scope:</strong> We provide <strong>supply chain sourcing, factory audits, price negotiation, quality inspection, and shipment coordination</strong>—not pure spot spare-parts retail. Feasibility and risks on legacy models or specialized part numbers are communicated upfront.',
+        srv1_badge: 'SINGLE AUDIT',
+        srv1_title: 'Supplier Background & Site Verification',
+        srv1_list: '<li><strong>Ideal for:</strong> Before wiring deposits to a new Chinese supplier</li><li><strong>Deliverables:</strong> Corporate registration check, on-site factory video/photos, production capacity audit</li><li><strong>Coverage:</strong> Pearl River Delta (Zhongshan, Shenzhen, Guangzhou, Dongguan, Foshan) & nationwide</li>',
+        srv2_badge: 'ORDER SUPERVISION',
+        srv2_title: 'Production Follow-Up & QC Inspection',
+        srv2_list: '<li><strong>Ideal for:</strong> OEM orders, custom parts, electrical/mechanical goods & paper/packaging</li><li><strong>Deliverables:</strong> Mid-production check, pre-shipment defect inspection, container loading supervision</li><li><strong>Result:</strong> Eliminates wrong specs, short-shipments, and transit damage</li>',
+        srv3_badge: 'MONTHLY RETAINER',
+        srv3_title: 'External China Procurement & Compliance Office',
+        srv3_list: '<li><strong>Ideal for:</strong> Foreign engineering firms & SMEs with ongoing China manufacturing</li><li><strong>Deliverables:</strong> Weekly supplier tracking, local accounting/tax liaison, sample testing, logistics consolidation</li><li><strong>Advantage:</strong> Direct factory pricing passed 100% transparently to you</li>',
+        prod_sec_title: 'Verified Supply Chain Categories & Localized OEM',
+        prod_sec_sub: 'We do not hold speculative inventory—we connect you directly with audited manufacturers and manage custom packaging/OEM.',
+        prod1_title: 'Office Paper & Commercial Printing',
+        prod1_list: '<li>70gsm / 80gsm A4 Copy Paper (OEM Branded Cartons)</li><li>Offset paper, NCR carbonless paper, thermal rolls & labels</li><li>Mixed 20GP container consolidation for island & regional distributors</li>',
+        prod2_title: 'Electrical, Hardware & Smart Access',
+        prod2_list: '<li>Switches, sockets, PVC conduits & construction electrical supplies</li><li>Smart locks, automated gate motors & electronic assemblies</li><li>CE / FCC / EMC pre-compliance factory coordination</li>',
+        prod3_title: 'Custom Packaging & Export Localization',
+        prod3_list: '<li>Redesigning Chinese factory products for target market aesthetics</li><li>Multi-language manuals, compliance labeling & retail-ready boxes</li><li>Apparel stocklots & consumer goods quality sorting</li>',
+        oem_paper_badge: 'PRIVATE LABEL OEM · CHINA SUPPLY',
+        oem_paper_title: 'YOUR PAPER. YOUR BRAND. Create Your Own Private Label Copy Paper',
+        oem_paper_p1: "Why sell someone else's paper brand when you can have your own? We help businesses, schools, distributors and organizations develop their own branded copy paper directly from China.",
+        oem_paper_p2: "You don't need to own a paper factory or manage Chinese suppliers. We handle the China-side process for you.",
+        oem_s1_badge: '01 · SCOPE',
+        oem_s1_title: 'What We Offer',
+        oem_s1_list: '<li>A4 70gsm and 80gsm copy paper</li><li>Custom brand name and logo</li><li>Customized ream wrapping and carton packaging</li><li>China supplier sourcing and production coordination</li><li>Quality inspection and shipment arrangement</li><li>Flexible order planning, subject to production and packaging requirements</li>',
+        oem_s2_badge: '02 · BRANDING',
+        oem_s2_title: 'Your Brand, Your Choice',
+        oem_s2_list: '<li>Use your existing company or product brand</li><li>Create a new paper brand with our assistance</li><li>Use your school, organization or business name</li>',
+        oem_s3_badge: '03 · EVALUATION',
+        oem_s3_title: 'Start With Your Current Purchasing Cost',
+        oem_s3_lead: 'Tell us:',
+        oem_s3_list: '<li>What paper specifications do you currently buy?</li><li>How much do you currently pay per carton?</li><li>How many cartons do you purchase?</li><li>Would you like your own brand on the packaging?</li>',
+        oem_s3_note: 'We will review your requirements, calculate the China supply and shipping costs, and prepare a customized proposal.',
+        oem_cta_slogan: 'You focus on your customers. We take care of the China side.',
+        oem_cta_brand: 'DINLOVE – Your China-Based Private Label Supply Partner',
+        oem_cta_btn: 'Request Copy Paper Proposal »',
+        mtx_sec_title: 'Category & Project Matrix',
+        mtx_sec_sub: 'Filter categories below and click buttons on the right to view Markdown case notes and photos from GitHub <code>cases/</code>.',
+        flt_all: 'All Categories',
+        flt_paper: 'Paper & Office Supplies',
+        flt_equip: 'Equipment, Parts & Engineering',
+        flt_materials: 'Raw Materials & Others',
+        tbl_th_cat: 'Category',
+        tbl_th_items: 'Key Items / Focus',
+        tbl_th_focus: 'Execution Priorities & Notes',
+        tbl_th_doc: 'Case Doc',
+        row1_items: 'Copy paper, specialty paper, commercial printing paper & label stock',
+        row1_focus: 'Focus on GSM weight, roll/sheet specs, moisture protection, container loading efficiency, mill lead time, and export docs.',
+        row2_items: 'Office equipment, control boards, server hardware, electrical & building materials',
+        row2_focus: 'Emphasize model compatibility, test status, and supply authenticity; confirm feasibility and testing steps early for legacy or high-value units.',
+        row3_items: 'Cosmetic raw materials, apparel stocklots, commercial electronics',
+        row3_focus: 'Verify market and factory credentials, confirm specs/samples and transparent pricing first, then proceed to sampling or bulk orders.',
+        btn_case: 'View Case',
+        btn_case_equip: 'Equipment Case',
+        btn_case_elec: 'Electrical Case',
+        faq_sec_title: 'Frequently Asked Questions',
+        faq_sec_sub: 'How we protect overseas buyers and engineering partners',
+        faq1_q: 'Q1: Are you a trading company that marks up factory prices?',
+        faq1_a: 'No. We operate as your independent external operations and risk-control team. You pay factories directly (or under transparent cost-plus agreements), and we charge a clear service or retainer fee for verification, QC, and management.',
+        faq2_q: 'Q2: Can you inspect a factory I already found on Alibaba or 1688?',
+        faq2_a: 'Yes. Before you wire a 30% deposit, we visit the physical address, verify their business license, check actual production equipment, and send you an unedited video and written audit report.',
+        faq3_q: 'Q3: Which languages do you work in?',
+        faq3_a: 'We communicate fluently in English, Cantonese, and Mandarin, eliminating misunderstandings between overseas executives and local Chinese factory engineers.',
+        cnt_heading: 'Send Us Your <span class="highlight">China Requirement</span>',
+        cnt_p1: 'Tell us what product you are sourcing, which supplier you need audited, or what supply chain bottleneck you are facing in China. We respond within 24 hours.',
+        cnt_tel: '<strong>Direct WhatsApp / Tel:</strong> +86 186 7616 5700',
+        cnt_email: '<strong>Email:</strong> wzt0328@gmail.com',
+        cnt_base: '<strong>Base:</strong> Zhongshan, Guangdong, China (Greater Bay Area)',
+        cnt_form_title: 'Confidential Project Inquiry',
+        lbl_name: 'Your Name / Company *',
+        ph_name: 'e.g. John Smith / ABC Engineering',
+        lbl_contact: 'WhatsApp or Email *',
+        ph_contact: 'e.g. +1 555-0199 / name@company.com',
+        lbl_service: 'Service Needed',
+        opt_audit: 'On-Site Factory / Supplier Audit',
+        opt_qc: 'Pre-Shipment Quality Control (QC)',
+        opt_retainer: 'Monthly China External Operations Team',
+        opt_oem: 'OEM Packaging & Product Sourcing',
+        lbl_country: 'Target Country / Region',
+        ph_country: 'e.g. USA, Canada, Australia, Vanuatu, Malaysia',
+        lbl_msg: 'Project Details / Supplier Location',
+        ph_msg: 'Briefly describe your product, supplier city, or timeline...',
+        btn_submit: 'Send Inquiry via Email',
+        modal_default_title: 'Case Details',
+        float_top: 'Back to Top',
+        ft_company: 'DINLOVE CHINA OPERATIONS & RISK CONTROL',
+        ft_loc: 'Zhongshan, Guangdong, China (Greater Bay Area)',
+        ft_wechat_lbl: 'WeChat:',
+        ft_wa_lbl: 'WhatsApp / Tel:',
+        ft_email_lbl: 'Email:',
+        ft_copy: '&copy; 2026 Dinlove China Operations & Risk Control. All rights reserved.'
       },
       zh_tw: {
         top_notice: 'CHINA INTELLIGENCE + CHINA EXECUTION ｜ 獨立供應商核查與跨境供應鏈風控',
+        logo_sub: 'Operations & Risk Control',
         tagline: '你在中國的可信賴外部營運與風控團隊——防範虛假供應商、落實品質把關、保障跨境交付。',
         nav_home: '首頁',
         nav_services: '風控與品檢',
@@ -1515,6 +1551,7 @@
         nav_matrix: '專案矩陣',
         nav_faq: '常見問題',
         nav_contact: '聯絡我們',
+        search_placeholder: '搜尋驗廠、品檢、OEM、矩陣...',
         hero_badge: '粵港澳大灣區 · 中國廣東中山',
         hero_title: '你在中國的實地營運與供應鏈風控團隊',
         hero_sub: '立足廣東中山（粵港澳大灣區），協助核查真實工廠、尾款放行前驗貨，並提供穩健的跨境採購與交付支援。',
@@ -1522,11 +1559,134 @@
         pitch_heading: '立即攜手你的 <span class="highlight">中國執行團隊</span>',
         pitch_p1: '無論你是海外中小企業主、工程公司、進口商或專案買家，缺乏在地把關的中國採購容易面臨皮包公司、偷工減料與交期延誤。',
         pitch_p2: '我們不是只抽佣的單純中間商。立足廣東中山，我們提供紮實的驗廠、出貨前品檢與月度外部營運管理。',
+        card_wechat_title: '微信 / 聯絡 ID',
+        card_wechat_sub: '中國廣東中山',
+        card_phone_title: '電話 / WhatsApp',
+        card_phone_sub: '英語 / 粵語 / 普通話',
+        card_email_title: '電子郵件',
+        card_email_sub: '24 小時內回覆',
         sec_services_title: '中國外部團隊三大核心支柱',
-        sec_services_sub: '透明、範圍清晰的執行機制，協助守護你的資金與供應鏈。'
+        sec_services_sub: '透明、範圍清晰的執行機制，協助守護你的資金與供應鏈。',
+        p1_badge: '支柱 01 · 風控篩選',
+        p1_title: '工廠實地核查與供應商盡調',
+        p1_list: '<li>核對真實工廠營業執照與空殼貿易商差異</li><li>無剪輯產線與倉庫實況直播／影像核查</li><li>產能、合規與歷史出口紀錄查核</li><li>實地走訪後 48 小時內提供書面風險評估報告</li>',
+        p2_badge: '支柱 02 · 品質把關',
+        p2_title: '出貨前品檢與裝櫃監控',
+        p2_list: '<li>嚴格 AQL 抽樣與硬體／材料功能測試</li><li>包裝、條碼與目的國合規標示核對</li><li>全程監控 20GP / 40HQ 裝櫃排載與封櫃</li><li>尾款放行前攔截瑕疵品，降低收貨風險</li>',
+        p3_badge: '支柱 03 · 駐場夥伴',
+        p3_title: '月度中國外部營運團隊',
+        p3_list: '<li>專屬外部團隊統籌多家中國工廠與供應商</li><li>比價基準、樣品整合與直接商務談判</li><li>突發爭議協調與在地合規／報關窗口對接</li><li>成本遠低於在中國自聘外派管理人員</li>',
+        proof_sec_title: '現場實證與履約實拍',
+        proof_sec_sub: '實地核廠、品檢測試與裝櫃發運現場照片（存放於 GitHub <code>images/</code> 資料夾，更新圖片無需更動主頁骨架）。',
+        img_placeholder_hint: '上傳實拍照片後將自動顯示',
+        proof1_badge: '實地驗廠',
+        proof1_title: '工廠實地核驗與產線查核',
+        proof1_desc: '核對營業執照與實際生產設備，降低空殼貿易商與轉包風險。',
+        proof2_badge: '品檢與測試',
+        proof2_title: '出貨前品檢與設備狀態測試',
+        proof2_desc: '核對規格、克重、型號相容性與功能測試，尾款放行前把關品質。',
+        proof3_badge: '裝櫃與物流',
+        proof3_title: '裝櫃監控與跨境出貨協調',
+        proof3_desc: '追蹤包裝防潮、櫃內排載與單證核對，確保整櫃與多品類順利發運。',
+        btn_zoom: '放大查看',
+        btn_view_case: '查看相關案例',
+        srv_sec_title: '標準化服務方案與範圍',
+        srv_sec_sub: '交付項目清楚透明，工廠報價無暗藏加價。',
+        srv_callout: '<strong>合作邊界說明（Collaboration Scope）：</strong>我們提供的是<strong>供應鏈尋源、工廠核查、議價對接、品管驗貨與出貨協調服務</strong>，不以單純「零配件現貨零售商」自居；特殊規格、老舊機型或特定料號會事先說明可行性與風險，維持透明合作機制。',
+        srv1_badge: '單次核查',
+        srv1_title: '供應商背景與實地查核',
+        srv1_list: '<li><strong>適用情境：</strong>向新的中國供應商支付訂金前</li><li><strong>交付成果：</strong>工商登記查核、工廠實拍影像／影片、產能評估</li><li><strong>服務範圍：</strong>珠三角（中山、深圳、廣州、東莞、佛山）及全國</li>',
+        srv2_badge: '訂單督導',
+        srv2_title: '生產跟進與品管驗貨',
+        srv2_list: '<li><strong>適用情境：</strong>OEM 訂單、客製零件、機電產品與紙品／包裝</li><li><strong>交付成果：</strong>產中抽查、出貨前驗貨、裝櫃全程監控</li><li><strong>合作效益：</strong>減少規格做錯、短裝少發與運輸損壞</li>',
+        srv3_badge: '月費顧問',
+        srv3_title: '中國外部採購與合規辦公室',
+        srv3_list: '<li><strong>適用情境：</strong>在中國有持續製造與採購需求的海外工程公司與中小企業</li><li><strong>交付成果：</strong>每週供應商進度追蹤、本地財稅窗口協調、樣品測試、拼櫃物流</li><li><strong>核心優勢：</strong>工廠報價透明對齊，協助掌控整體採購成本</li>',
+        prod_sec_title: '已驗證供應鏈品類與在地化 OEM',
+        prod_sec_sub: '我們不囤積投機庫存——直接對接經過核查的製造商，並協助客製包裝與 OEM 執行。',
+        prod1_title: '辦公用紙與商業印刷',
+        prod1_list: '<li>70gsm / 80gsm A4 影印紙（OEM 自有品牌外箱）</li><li>雙膠紙、無碳複寫紙、感熱紙捲與標籤紙</li><li>海島與區域經銷商 20GP 混合拼櫃出貨</li>',
+        prod2_title: '機電、五金與智慧門禁',
+        prod2_list: '<li>開關、插座、PVC 線管與建築機電材料</li><li>智慧鎖、自動門馬達與電子組件</li><li>CE / FCC / EMC 預合規工廠協調</li>',
+        prod3_title: '客製包裝與出口在地化',
+        prod3_list: '<li>依目標市場審美調整中國工廠產品外觀與包裝</li><li>多語系說明書、合規標示與零售包裝</li><li>服裝庫存與消費品分級品檢</li>',
+        oem_paper_badge: '自有品牌 OEM · 中國供應鏈',
+        oem_paper_title: '你的紙張，你的品牌。打造專屬自有品牌影印紙',
+        oem_paper_p1: '與其代銷別人的品牌，不如建立屬於你自己的紙品品牌。我們協助企業、學校、經銷商及各類機構直接從中國開發自有品牌影印紙。',
+        oem_paper_p2: '你無需自建紙廠，也無需親自應對中國供應商，中國端的全流程由我們為你統籌。',
+        oem_s1_badge: '01 · 服務範圍',
+        oem_s1_title: '我們提供什麼',
+        oem_s1_list: '<li>A4 70gsm 與 80gsm 影印紙</li><li>客製品牌名稱與 Logo</li><li>客製化令紙（Ream）包裝與外箱印刷</li><li>中國工廠尋源與生產排期協調</li><li>品質檢驗與出貨物流安排</li><li>依生產線與包裝需求，彈性規劃訂購方案</li>',
+        oem_s2_badge: '02 · 品牌選擇',
+        oem_s2_title: '你的品牌，由你決定',
+        oem_s2_list: '<li>沿用你現有的企業或產品品牌</li><li>在我們的協助下創立全新紙品品牌</li><li>印製你的學校、機構或商業組織名稱</li>',
+        oem_s3_badge: '03 · 成本評估',
+        oem_s3_title: '從你現有的採購成本開始',
+        oem_s3_lead: '請告訴我們：',
+        oem_s3_list: '<li>你目前採購哪種影印紙規格？</li><li>目前每箱採購價格是多少？</li><li>每次採購多少箱？</li><li>是否需要在包裝上印製自有品牌？</li>',
+        oem_s3_note: '我們將審核你的需求，核算中國供應鏈與海運成本，並提供客製化報價方案。',
+        oem_cta_slogan: '你專注於開拓客戶，中國端交給我們把關。',
+        oem_cta_brand: 'DINLOVE —— 你在中國的自有品牌供應鏈合作夥伴',
+        oem_cta_btn: '申請影印紙報價方案 »',
+        mtx_sec_title: '跨品類採購與實務專案總覽（Category & Project Matrix）',
+        mtx_sec_sub: '透過下方標籤篩選各類採購與實務執行重點；點擊右側按鈕可直接讀取 GitHub <code>cases/</code> 文檔中的案例與實拍圖片。',
+        flt_all: '全部品類',
+        flt_paper: '紙品與辦公耗材',
+        flt_equip: '設備、零組件與工程',
+        flt_materials: '原料與其他品類',
+        tbl_th_cat: '品類分類',
+        tbl_th_items: '代表品項／方向',
+        tbl_th_focus: '執行重點與注意事項',
+        tbl_th_doc: '案例文檔',
+        row1_items: '影印紙、特種用紙、商業印刷用紙與標籤料',
+        row1_focus: '關注克重、捲筒／平張規格、包裝防潮與整櫃裝載率，核對廠家交期與出口單證。',
+        row2_items: '辦公設備、控制板、伺服器硬體、機電與建築材料',
+        row2_focus: '重視型號相容性、測試狀態與供應鏈真實性；針對老舊型號或高單價設備需先確認可行性與驗機流程。',
+        row3_items: '化妝品原料、服裝庫存、商用電子產品',
+        row3_focus: '先做市場與廠家核查、樣品／規格確認與報價透明對齊，再安排後續打樣或大貨採購。',
+        btn_case: '查看案例',
+        btn_case_equip: '整機／設備案例',
+        btn_case_elec: '機電／建材案例',
+        faq_sec_title: '常見問題',
+        faq_sec_sub: '我們如何協助海外買家與工程夥伴降低風險',
+        faq1_q: 'Q1：你們是靠拉高工廠報價賺差價的貿易商嗎？',
+        faq1_a: '不是。我們定位為你的獨立外部營運與風控團隊；你可以直接與工廠對接或採透明成本加成合作，我們收取清楚的驗廠、品檢或顧問服務費。',
+        faq2_q: 'Q2：我可以請你們去查我在阿里巴巴或 1688 找到的工廠嗎？',
+        faq2_a: '可以。在支付 30% 訂金前，我們可前往實體地址核查營業執照與實際產線設備，並提供未剪輯影片與書面核查報告。',
+        faq3_q: 'Q3：你們使用哪些語言溝通？',
+        faq3_a: '我們流利使用英語、粵語與普通話，協助海外決策層與中國工廠工程／業務團隊順暢溝通，減少誤解。',
+        cnt_heading: '告訴我們你的 <span class="highlight">中國採購需求</span>',
+        cnt_p1: '歡迎說明你想尋找的產品、需要核查的供應商，或在中國遇到的供應鏈瓶頸，我們將於 24 小時內回覆。',
+        cnt_tel: '<strong>WhatsApp / 電話：</strong> +86 186 7616 5700',
+        cnt_email: '<strong>電子郵件：</strong> wzt0328@gmail.com',
+        cnt_base: '<strong>營運基地：</strong> 中國廣東中山（粵港澳大灣區）',
+        cnt_form_title: '保密專案詢價表單',
+        lbl_name: '你的姓名／公司名稱 *',
+        ph_name: '例如：王大明 / 某某工程有限公司',
+        lbl_contact: 'WhatsApp 或電子郵件 *',
+        ph_contact: '例如：+86 186... / name@company.com',
+        lbl_service: '所需服務項目',
+        opt_audit: '工廠實地核查／供應商盡調',
+        opt_qc: '出貨前品質檢驗（QC）',
+        opt_retainer: '月度中國外部營運團隊',
+        opt_oem: 'OEM 包裝與產品尋源',
+        lbl_country: '目標國家／地區',
+        ph_country: '例如：澳洲、萬那杜、馬來西亞、美國、加拿大',
+        lbl_msg: '專案需求說明／供應商所在城市',
+        ph_msg: '請簡述產品規格、供應商城市或預計時程...',
+        btn_submit: '透過電子郵件送出詢價',
+        modal_default_title: '案例詳情',
+        float_top: '回到頂部',
+        ft_company: 'DINLOVE CHINA OPERATIONS & RISK CONTROL',
+        ft_loc: '中國廣東中山（粵港澳大灣區）',
+        ft_wechat_lbl: '微信：',
+        ft_wa_lbl: 'WhatsApp / 電話：',
+        ft_email_lbl: '電郵：',
+        ft_copy: '&copy; 2026 Dinlove China Operations & Risk Control. 版權所有。'
       },
       zh_cn: {
         top_notice: 'CHINA INTELLIGENCE + CHINA EXECUTION ｜ 独立供应商核查与跨境供应链风控',
+        logo_sub: 'Operations & Risk Control',
         tagline: '你在中国的可靠外部运营与风控团队——防范虚假供应商、落实品质把关、保障跨境交付。',
         nav_home: '首页',
         nav_services: '风控与品检',
@@ -1534,6 +1694,7 @@
         nav_matrix: '项目矩阵',
         nav_faq: '常见问题',
         nav_contact: '联系我们',
+        search_placeholder: '搜索验厂、品检、OEM、矩阵...',
         hero_badge: '粤港澳大湾区 · 中国广东中山',
         hero_title: '你在中国的实地运营与供应链风控团队',
         hero_sub: '立足广东中山（粤港澳大湾区），协助核查真实工厂、尾款放行前验货，并提供稳健的跨境采购与交付支持。',
@@ -1541,11 +1702,134 @@
         pitch_heading: '立即携手你的 <span class="highlight">中国执行团队</span>',
         pitch_p1: '无论你是海外中小企业主、工程公司、进口商或项目买家，缺乏在地把关的中国采购容易面临皮包公司、偷工减料与交期延误。',
         pitch_p2: '我们不是只抽佣的单纯中间商。立足广东中山，我们提供扎实的验厂、出货前品检与月度外部运营管理。',
+        card_wechat_title: '微信 / 联系 ID',
+        card_wechat_sub: '中国广东中山',
+        card_phone_title: '电话 / WhatsApp',
+        card_phone_sub: '英语 / 粤语 / 普通话',
+        card_email_title: '电子邮件',
+        card_email_sub: '24 小时内回复',
         sec_services_title: '中国外部团队三大核心支柱',
-        sec_services_sub: '透明、范围清晰的执行机制，协助守护你的资金与供应链。'
+        sec_services_sub: '透明、范围清晰的执行机制，协助守护你的资金与供应链。',
+        p1_badge: '支柱 01 · 风控筛选',
+        p1_title: '工厂实地核查与供应商尽调',
+        p1_list: '<li>核对真实工厂营业执照与空壳贸易商差异</li><li>无剪辑产线与仓库实况直播／影像核查</li><li>产能、合规与历史出口记录查核</li><li>实地走访后 48 小时内提供书面风险评估报告</li>',
+        p2_badge: '支柱 02 · 品质把关',
+        p2_title: '出货前品检与装柜监控',
+        p2_list: '<li>严格 AQL 抽样与硬件／材料功能测试</li><li>包装、条码与目的国合规标示核对</li><li>全程监控 20GP / 40HQ 装柜排载与封柜</li><li>尾款放行前拦截瑕疵品，降低收货风险</li>',
+        p3_badge: '支柱 03 · 驻场伙伴',
+        p3_title: '月度中国外部运营团队',
+        p3_list: '<li>专属外部团队统筹多家中国工厂与供应商</li><li>比价基准、样品整合与直接商务谈判</li><li>突发争议协调与在地合规／报关窗口对接</li><li>成本远低于在中国自聘外派管理人员</li>',
+        proof_sec_title: '现场实证与履约实拍',
+        proof_sec_sub: '实地核厂、品检测试与装柜发运现场照片（存放于 GitHub <code>images/</code> 文件夹，更新图片无需改动主页骨架）。',
+        img_placeholder_hint: '上传实拍照片后将自动显示',
+        proof1_badge: '实地验厂',
+        proof1_title: '工厂实地核验与产线查核',
+        proof1_desc: '核对营业执照与实际生产设备，降低空壳贸易商与转包风险。',
+        proof2_badge: '品检与测试',
+        proof2_title: '出货前品检与设备状态测试',
+        proof2_desc: '核对规格、克重、型号兼容性与功能测试，尾款放行前把关品质。',
+        proof3_badge: '装柜与物流',
+        proof3_title: '装柜监控与跨境出货协调',
+        proof3_desc: '跟踪包装防潮、柜内排载与单证核对，确保整柜与多品类顺利发运。',
+        btn_zoom: '放大查看',
+        btn_view_case: '查看相关案例',
+        srv_sec_title: '标准化服务方案与范围',
+        srv_sec_sub: '交付项目清楚透明，工厂报价无暗藏加价。',
+        srv_callout: '<strong>合作边界说明（Collaboration Scope）：</strong>我们提供的是<strong>供应链寻源、工厂核查、议价对接、品管验货与出货协调服务</strong>，不以单纯「零配件现货零售商」自居；特殊规格、老旧机型或特定料号会事先说明可行性与风险，维持透明合作机制。',
+        srv1_badge: '单次核查',
+        srv1_title: '供应商背景与实地查核',
+        srv1_list: '<li><strong>适用情境：</strong>向新的中国供应商支付定金前</li><li><strong>交付成果：</strong>工商登记查核、工厂实拍影像／影片、产能评估</li><li><strong>服务范围：</strong>珠三角（中山、深圳、广州、东莞、佛山）及全国</li>',
+        srv2_badge: '订单督导',
+        srv2_title: '生产跟进与品管验货',
+        srv2_list: '<li><strong>适用情境：</strong>OEM 订单、定制零件、机电产品与纸品／包装</li><li><strong>交付成果：</strong>产中抽查、出货前验货、装柜全程监控</li><li><strong>合作效益：</strong>减少规格做错、短装少发与运输损坏</li>',
+        srv3_badge: '月费顾问',
+        srv3_title: '中国外部采购与合规办公室',
+        srv3_list: '<li><strong>适用情境：</strong>在中国有持续制造与采购需求的海外工程公司与中小企业</li><li><strong>交付成果：</strong>每周供应商进度跟踪、本地财税窗口协调、样品测试、拼柜物流</li><li><strong>核心优势：</strong>工厂报价透明对齐，协助掌控整体采购成本</li>',
+        prod_sec_title: '已验证供应链品类与本地化 OEM',
+        prod_sec_sub: '我们不囤积投机库存——直接对接经过核查的制造商，并协助定制包装与 OEM 执行。',
+        prod1_title: '办公用纸与商业印刷',
+        prod1_list: '<li>70gsm / 80gsm A4 复印纸（OEM 自有品牌外箱）</li><li>双胶纸、无碳复写纸、热敏纸卷与标签纸</li><li>海岛与区域经销商 20GP 混合拼柜出货</li>',
+        prod2_title: '机电、五金与智慧门禁',
+        prod2_list: '<li>开关、插座、PVC 线管与建筑机电材料</li><li>智能锁、自动门马达与电子组件</li><li>CE / FCC / EMC 预合规工厂协调</li>',
+        prod3_title: '定制包装与出口本地化',
+        prod3_list: '<li>依目标市场审美调整中国工厂产品外观与包装</li><li>多语系说明书、合规标示与零售包装</li><li>服装库存与消费品分级品检</li>',
+        oem_paper_badge: '自有品牌 OEM · 中国供应链',
+        oem_paper_title: '你的纸张，你的品牌。打造专属自有品牌复印纸',
+        oem_paper_p1: '与其代销别人的品牌，不如建立属于你自己的纸品品牌。我们协助企业、学校、经销商及各类机构直接从中国开发自有品牌复印纸。',
+        oem_paper_p2: '你无需自建纸厂，也无需亲自应对中国供应商，中国端的全流程由我们为你统筹。',
+        oem_s1_badge: '01 · 服务范围',
+        oem_s1_title: '我们提供什么',
+        oem_s1_list: '<li>A4 70gsm 与 80gsm 复印纸</li><li>定制品牌名称与 Logo</li><li>定制化令纸（Ream）包装与外箱印刷</li><li>中国工厂寻源与生产排期协调</li><li>品质检验与出货物流安排</li><li>依生产线与包装需求，弹性规划订购方案</li>',
+        oem_s2_badge: '02 · 品牌选择',
+        oem_s2_title: '你的品牌，由你决定',
+        oem_s2_list: '<li>沿用你现有的企业或产品品牌</li><li>在我们的协助下创立全新纸品品牌</li><li>印制你的学校、机构或商业组织名称</li>',
+        oem_s3_badge: '03 · 成本评估',
+        oem_s3_title: '从你现有的采购成本开始',
+        oem_s3_lead: '请告诉我们：',
+        oem_s3_list: '<li>你目前采购哪种复印纸规格？</li><li>目前每箱采购价格是多少？</li><li>每次采购多少箱？</li><li>是否需要在包装上印制自有品牌？</li>',
+        oem_s3_note: '我们将审核你的需求，核算中国供应链与海运成本，并提供定制化报价方案。',
+        oem_cta_slogan: '你专注于开拓客户，中国端交给我们把关。',
+        oem_cta_brand: 'DINLOVE —— 你在中国的自有品牌供应链合作伙伴',
+        oem_cta_btn: '申请复印纸报价方案 »',
+        mtx_sec_title: '跨品类采购与实务项目总览（Category & Project Matrix）',
+        mtx_sec_sub: '通过下方标签筛选各类采购与实务执行重点；点击右侧按钮可直接读取 GitHub <code>cases/</code> 文档中的案例与实拍图片。',
+        flt_all: '全部品类',
+        flt_paper: '纸品与办公耗材',
+        flt_equip: '设备、零组件与工程',
+        flt_materials: '原料与其他品类',
+        tbl_th_cat: '品类分类',
+        tbl_th_items: '代表品项／方向',
+        tbl_th_focus: '执行重点与注意事项',
+        tbl_th_doc: '案例文档',
+        row1_items: '复印纸、特种用纸、商业印刷用纸与标签料',
+        row1_focus: '关注克重、卷筒／平张规格、包装防潮与整柜装载率，核对厂家交期与出口单证。',
+        row2_items: '办公设备、控制板、服务器硬件、机电与建筑材料',
+        row2_focus: '重视型号兼容性、测试状态与供应链真实性；针对老旧型号或高单价设备需先确认可行性与验机流程。',
+        row3_items: '化妆品原料、服装库存、商用电子产品',
+        row3_focus: '先做市场与厂家核查、样品／规格确认与报价透明对齐，再安排后续打样或大货采购。',
+        btn_case: '查看案例',
+        btn_case_equip: '整机／设备案例',
+        btn_case_elec: '机电／建材案例',
+        faq_sec_title: '常见问题',
+        faq_sec_sub: '我们如何协助海外买家与工程伙伴降低风险',
+        faq1_q: 'Q1：你们是靠拉高工厂报价赚差价的贸易商吗？',
+        faq1_a: '不是。我们定位为你的独立外部运营与风控团队；你可以直接与工厂对接或采透明成本加成合作，我们收取清楚的验厂、品检或顾问服务费。',
+        faq2_q: 'Q2：我可以请你们去查我在阿里巴巴或 1688 找到的工厂吗？',
+        faq2_a: '可以。在支付 30% 定金前，我们可前往实体地址核查营业执照与实际产线设备，并提供未剪辑影片与书面核查报告。',
+        faq3_q: 'Q3：你们使用哪些语言沟通？',
+        faq3_a: '我们流利使用英语、粤语与普通话，协助海外决策层与中国工厂工程／业务团队顺畅沟通，减少误解。',
+        cnt_heading: '告诉我们你的 <span class="highlight">中国采购需求</span>',
+        cnt_p1: '欢迎说明你想寻找的产品、需要核查的供应商，或在中国遇到的供应链瓶颈，我们将于 24 小时内回复。',
+        cnt_tel: '<strong>WhatsApp / 电话：</strong> +86 186 7616 5700',
+        cnt_email: '<strong>电子邮件：</strong> wzt0328@gmail.com',
+        cnt_base: '<strong>运营基地：</strong> 中国广东中山（粤港澳大湾区）',
+        cnt_form_title: '保密项目询价表单',
+        lbl_name: '你的姓名／公司名称 *',
+        ph_name: '例如：王大明 / 某某工程有限公司',
+        lbl_contact: 'WhatsApp 或电子邮件 *',
+        ph_contact: '例如：+86 186... / name@company.com',
+        lbl_service: '所需服务项目',
+        opt_audit: '工厂实地核查／供应商尽调',
+        opt_qc: '出货前品质检验（QC）',
+        opt_retainer: '月度中国外部运营团队',
+        opt_oem: 'OEM 包装与产品寻源',
+        lbl_country: '目标国家／地区',
+        ph_country: '例如：澳洲、瓦努阿图、马来西亚、美国、加拿大',
+        lbl_msg: '项目需求说明／供应商所在城市',
+        ph_msg: '请简述产品规格、供应商城市或预计时程...',
+        btn_submit: '通过电子邮件送出询价',
+        modal_default_title: '案例详情',
+        float_top: '回到顶部',
+        ft_company: 'DINLOVE CHINA OPERATIONS & RISK CONTROL',
+        ft_loc: '中国广东中山（粤港澳大湾区）',
+        ft_wechat_lbl: '微信：',
+        ft_wa_lbl: 'WhatsApp / 电话：',
+        ft_email_lbl: '电邮：',
+        ft_copy: '&copy; 2026 Dinlove China Operations & Risk Control. 版权所有。'
       },
       es: {
         top_notice: 'CHINA INTELLIGENCE + CHINA EXECUTION ｜ Verificación Independiente de Proveedores y Control de Riesgos',
+        logo_sub: 'Operations & Risk Control',
         tagline: 'Su equipo externo de operaciones y control de riesgos en China — previniendo fraudes, asegurando calidad y protegiendo entregas.',
         nav_home: 'Inicio',
         nav_services: 'Riesgos y QC',
@@ -1553,6 +1837,7 @@
         nav_matrix: 'Matriz de Proyectos',
         nav_faq: 'FAQ',
         nav_contact: 'Contacto',
+        search_placeholder: 'Buscar auditoría, QC, OEM, matriz...',
         hero_badge: 'GRAN ÁREA DE LA BAHÍA · ZHONGSHAN, CHINA',
         hero_title: 'Su Equipo Operativo y de Control de Riesgos en China',
         hero_sub: 'Con base en Zhongshan, Guangdong, verificamos fabricantes reales, inspeccionamos envíos antes del saldo final y respaldamos compras internacionales.',
@@ -1560,28 +1845,185 @@
         pitch_heading: 'Asóciese Hoy con Su <span class="highlight">Equipo en China</span>',
         pitch_p1: 'Comprar en China sin supervisión local expone a empresas fantasma, sustitución de materiales y retrasos costosos.',
         pitch_p2: 'No somos un simple intermediario a comisión; ofrecemos auditorías en fábrica, control de calidad preembarque y gestión operativa mensual.',
+        card_wechat_title: 'WeChat / ID Directo',
+        card_wechat_sub: 'Zhongshan, Guangdong, China',
+        card_phone_title: 'Teléfono / WhatsApp',
+        card_phone_sub: 'Inglés / Cantonés / Mandarín',
+        card_email_title: 'Correo Directo',
+        card_email_sub: 'Respuesta en 24 Horas',
         sec_services_title: 'Tres Pilares de Nuestro Equipo en China',
-        sec_services_sub: 'Ejecución transparente y de alcance definido para proteger su capital y cadena de suministro.'
+        sec_services_sub: 'Ejecución transparente y de alcance definido para proteger su capital y cadena de suministro.',
+        p1_badge: 'PILAR 01 · FILTRO DE RIESGOS',
+        p1_title: 'Auditoría de Fábrica y Proveedores en Sitio',
+        p1_list: '<li>Verificar licencia real de fabricación vs. empresa fantasma</li><li>Recorrido en video en vivo sin editar de líneas y almacén</li><li>Verificación de capacidad, cumplimiento y exportaciones</li><li>Informe escrito de evaluación de riesgos en 48 horas</li>',
+        p2_badge: 'PILAR 02 · CONTROL DE CALIDAD',
+        p2_title: 'QC Preembarque y Carga de Contenedor',
+        p2_list: '<li>Muestreo AQL estricto y pruebas funcionales</li><li>Verificación de empaque, códigos y cumplimiento de destino</li><li>Supervisión de carga y precintado de 20GP / 40HQ</li><li>Detenga defectos antes de liberar el saldo final</li>',
+        p3_badge: 'PILAR 03 · EQUIPO MENSUAL',
+        p3_title: 'Socio Operativo Mensual en China',
+        p3_list: '<li>Equipo externo dedicado gestionando múltiples proveedores</li><li>Comparativa de precios, muestras y negociación directa</li><li>Resolución de disputas y enlace local de cumplimiento</li><li>Una fracción del costo de un gerente expatriado</li>',
+        proof_sec_title: 'Evidencia en Campo y Ejecución en Sitio',
+        proof_sec_sub: 'Fotos reales de auditorías, pruebas QC y carga en <code>images/</code> de GitHub.',
+        img_placeholder_hint: 'Se mostrará tras subir la foto',
+        proof1_badge: 'AUDITORÍA EN SITIO',
+        proof1_title: 'Auditoría en Fábrica y Revisión de Línea',
+        proof1_desc: 'Verifique licencias y maquinaria real para reducir riesgos de intermediarios ficticios.',
+        proof2_badge: 'QC Y PRUEBAS',
+        proof2_title: 'Control de Calidad Preembarque y Pruebas',
+        proof2_desc: 'Revise especificaciones, gramaje, compatibilidad y funcionamiento antes del pago final.',
+        proof3_badge: 'ENVÍO Y LOGÍSTICA',
+        proof3_title: 'Supervisión de Carga y Coordinación de Exportación',
+        proof3_desc: 'Controle protección antihumedad, estiba y documentación para un despacho seguro.',
+        btn_zoom: 'Ampliar',
+        btn_view_case: 'Ver Caso',
+        srv_sec_title: 'Paquetes de Servicio Estandarizados y Alcance',
+        srv_sec_sub: 'Entregables claros sin sobreprecios ocultos sobre fábrica.',
+        srv_callout: '<strong>Alcance de Colaboración:</strong> Brindamos <strong>búsqueda de proveedores, auditorías, negociación, inspección QC y coordinación de envíos</strong>—no venta minorista especulativa de repuestos. Viabilidad y riesgos en modelos antiguos o códigos especiales se informan por adelantado.',
+        srv1_badge: 'AUDITORÍA ÚNICA',
+        srv1_title: 'Verificación de Antecedentes y Sitio',
+        srv1_list: '<li><strong>Ideal para:</strong> Antes de transferir depósitos a un nuevo proveedor</li><li><strong>Entregables:</strong> Verificación registral, video/fotos en planta y capacidad</li><li><strong>Cobertura:</strong> Delta del Río de las Perlas y todo China</li>',
+        srv2_badge: 'SUPERVISIÓN DE PEDIDO',
+        srv2_title: 'Seguimiento de Producción e Inspección QC',
+        srv2_list: '<li><strong>Ideal para:</strong> Pedidos OEM, piezas a medida, eléctricos y papel/empaque</li><li><strong>Entregables:</strong> Revisión en producción, inspección preembarque y carga</li><li><strong>Resultado:</strong> Evita errores de especificación, faltantes y daños</li>',
+        srv3_badge: 'IGUALA MENSUAL',
+        srv3_title: 'Oficina Externa de Compras y Cumplimiento',
+        srv3_list: '<li><strong>Ideal para:</strong> Ingenierías y pymes con fabricación continua en China</li><li><strong>Entregables:</strong> Seguimiento semanal, enlace contable/fiscal, muestras y consolidación</li><li><strong>Ventaja:</strong> Precios de fábrica transparentes sin márgenes ocultos</li>',
+        prod_sec_title: 'Categorías Verificadas y OEM Localizado',
+        prod_sec_sub: 'Sin inventario especulativo: conectamos directamente con fabricantes auditados y gestionamos empaque/OEM.',
+        prod1_title: 'Papel de Oficina e Impresión Comercial',
+        prod1_list: '<li>Papel bond/copia A4 70gsm y 80gsm (cajas OEM)</li><li>Papel offset, autocopiativo NCR, rollos térmicos y etiquetas</li><li>Consolidación mixta en 20GP para distribuidores regionales</li>',
+        prod2_title: 'Material Eléctrico, Herrajes y Acceso Inteligente',
+        prod2_list: '<li>Interruptores, tomacorrientes, ductos PVC y suministros eléctricos</li><li>Cerraduras inteligentes, motores de portón y ensambles electrónicos</li><li>Coordinación de pre-cumplimiento CE / FCC / EMC</li>',
+        prod3_title: 'Empaque a Medida y Localización de Exportación',
+        prod3_list: '<li>Adaptación estética de productos de fábrica al mercado destino</li><li>Manuales multiidioma, etiquetado normativo y empaque retail</li><li>Clasificación de calidad en lotes textiles y consumo</li>',
+        oem_paper_badge: 'OEM MARCA PROPIA · SUMINISTRO CHINA',
+        oem_paper_title: 'SU PAPEL. SU MARCA. Cree Su Propia Marca de Papel Copia',
+        oem_paper_p1: '¿Por qué vender marcas de terceros cuando puede tener la suya? Ayudamos a empresas, escuelas, distribuidores y organizaciones a desarrollar su propia marca de papel copia desde China.',
+        oem_paper_p2: 'No necesita poseer una fábrica de papel ni gestionar proveedores en China: nosotros nos encargamos del proceso en China por usted.',
+        oem_s1_badge: '01 · ALCANCE',
+        oem_s1_title: 'Qué Ofrecemos',
+        oem_s1_list: '<li>Papel copia A4 de 70gsm y 80gsm</li><li>Nombre de marca y logotipo personalizados</li><li>Envoltura de resma y cajas de cartón personalizadas</li><li>Búsqueda de fábrica y coordinación de producción en China</li><li>Inspección de calidad y gestión de embarque</li><li>Planificación flexible según requisitos de producción y empaque</li>',
+        oem_s2_badge: '02 · MARCA',
+        oem_s2_title: 'Su Marca, Su Elección',
+        oem_s2_list: '<li>Use su marca empresarial o de producto actual</li><li>Cree una nueva marca de papel con nuestro apoyo</li><li>Utilice el nombre de su escuela, institución u organización</li>',
+        oem_s3_badge: '03 · EVALUACIÓN',
+        oem_s3_title: 'Comience con Su Costo Actual de Compra',
+        oem_s3_lead: 'Indíquenos:',
+        oem_s3_list: '<li>¿Qué especificaciones de papel compra actualmente?</li><li>¿Cuánto paga actualmente por caja?</li><li>¿Cuántas cajas compra?</li><li>¿Desea su propia marca en el empaque?</li>',
+        oem_s3_note: 'Revisaremos sus requisitos, calcularemos los costos de suministro y flete desde China y prepararemos una propuesta a medida.',
+        oem_cta_slogan: 'Usted se enfoca en sus clientes. Nosotros gestionamos China.',
+        oem_cta_brand: 'DINLOVE – Su Socio de Marca Propia en China',
+        oem_cta_btn: 'Solicitar Propuesta de Papel Copia »',
+        mtx_sec_title: 'Matriz de Categorías y Proyectos',
+        mtx_sec_sub: 'Filtre por categoría y abra los documentos en <code>cases/</code> de GitHub con notas y fotos de campo.',
+        flt_all: 'Todas las Categorías',
+        flt_paper: 'Papel y Oficina',
+        flt_equip: 'Equipos, Piezas e Ingeniería',
+        flt_materials: 'Materias Primas y Otros',
+        tbl_th_cat: 'Categoría',
+        tbl_th_items: 'Artículos / Enfoque',
+        tbl_th_focus: 'Prioridades de Ejecución y Notas',
+        tbl_th_doc: 'Caso',
+        row1_items: 'Papel copia, papeles especiales, impresión comercial y etiquetas',
+        row1_focus: 'Atención a gramaje, bobina/resma, protección antihumedad, aprovechamiento de contenedor, plazos y documentos.',
+        row2_items: 'Equipos de oficina, placas controladoras, servidores, eléctricos y construcción',
+        row2_focus: 'Prioridad en compatibilidad, estado de prueba y autenticidad; validar viabilidad y pruebas en equipos antiguos o de alto valor.',
+        row3_items: 'Insumos cosméticos, saldos textiles, electrónica comercial',
+        row3_focus: 'Verificar mercado y fábrica, confirmar especificaciones/muestras y precios transparentes antes de producir.',
+        btn_case: 'Ver Caso',
+        btn_case_equip: 'Caso Equipos',
+        btn_case_elec: 'Caso Eléctrico',
+        faq_sec_title: 'Preguntas Frecuentes',
+        faq_sec_sub: 'Cómo protegemos a compradores y socios en China',
+        faq1_q: 'Q1: ¿Son una comercializadora que infla precios de fábrica?',
+        faq1_a: 'No. Actuamos como su equipo externo independiente de operaciones y control de riesgos, con tarifas transparentes de auditoría, QC o gestión.',
+        faq2_q: 'Q2: ¿Pueden auditar una fábrica encontrada en Alibaba o 1688?',
+        faq2_a: 'Sí. Antes de enviar un anticipo, visitamos la planta, verificamos registro y maquinaria, y enviamos video sin editar e informe.',
+        faq3_q: 'Q3: ¿En qué idiomas operan?',
+        faq3_a: 'Trabajamos con fluidez en inglés, cantonés y mandarín para evitar malentendidos técnicos y comerciales.',
+        cnt_heading: 'Envíenos Su <span class="highlight">Requerimiento en China</span>',
+        cnt_p1: 'Cuéntenos qué producto busca, qué proveedor auditar o qué cuello de botella enfrenta en China. Respondemos en 24 horas.',
+        cnt_tel: '<strong>WhatsApp / Tel:</strong> +86 186 7616 5700',
+        cnt_email: '<strong>Correo:</strong> wzt0328@gmail.com',
+        cnt_base: '<strong>Base:</strong> Zhongshan, Guangdong, China (Gran Área de la Bahía)',
+        cnt_form_title: 'Consulta Confidencial de Proyecto',
+        lbl_name: 'Su Nombre / Empresa *',
+        ph_name: 'Ej. Juan Pérez / Ingeniería ABC',
+        lbl_contact: 'WhatsApp o Correo Electrónico *',
+        ph_contact: 'Ej. +86 186... / nombre@empresa.com',
+        lbl_service: 'Servicio Requerido',
+        opt_audit: 'Auditoría de Fábrica / Proveedor en Sitio',
+        opt_qc: 'Control de Calidad Preembarque (QC)',
+        opt_retainer: 'Equipo Operativo Mensual en China',
+        opt_oem: 'Empaque OEM y Búsqueda de Productos',
+        lbl_country: 'País / Región de Destino',
+        ph_country: 'Ej. EE. UU., Canadá, Australia, Vanuatu, Malasia',
+        lbl_msg: 'Detalles del Proyecto / Ubicación del Proveedor',
+        ph_msg: 'Describa brevemente el producto, ciudad del proveedor o plazos...',
+        btn_submit: 'Enviar Consulta por Correo',
+        modal_default_title: 'Detalle del Caso',
+        float_top: 'Volver Arriba',
+        ft_company: 'DINLOVE CHINA OPERATIONS & RISK CONTROL',
+        ft_loc: 'Zhongshan, Guangdong, China (Gran Área de la Bahía)',
+        ft_wechat_lbl: 'WeChat:',
+        ft_wa_lbl: 'WhatsApp / Tel:',
+        ft_email_lbl: 'Correo:',
+        ft_copy: '&copy; 2026 Dinlove China Operations & Risk Control. Todos los derechos reservados.'
       }
     };
 
+    let activeTabName = 'home';
+
+    function getProofTitle(key) {
+      const pack = proofTitles[currentLang] || proofTitles.en;
+      return pack[key] || '';
+    }
+
+    function getCaseTitle(key) {
+      const pack = caseTitles[currentLang] || caseTitles.en;
+      return pack[key] || '';
+    }
+
+    function updateBreadcrumb() {
+      const bc = document.getElementById('breadcrumbCurrent');
+      if (!bc) return;
+      const labels = tabLabelsByLang[currentLang] || tabLabelsByLang.en;
+      bc.textContent = labels[activeTabName] || activeTabName;
+    }
+
     function setLang(lang, btnEl) {
+      currentLang = lang;
       document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-      if (btnEl) btnEl.classList.add('active');
+      if (btnEl) {
+        btnEl.classList.add('active');
+      } else {
+        const matched = Array.from(document.querySelectorAll('.lang-btn')).find(b => {
+          const attr = b.getAttribute('onclick') || '';
+          return attr.includes("'" + lang + "'");
+        });
+        if (matched) matched.classList.add('active');
+      }
       const dict = i18nDict[lang] || i18nDict.en;
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
-        if (dict[key]) {
+        if (dict[key] !== undefined) {
           el.innerHTML = dict[key];
         }
       });
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key] !== undefined) {
+          el.setAttribute('placeholder', dict[key]);
+        }
+      });
+      updateBreadcrumb();
     }
 
     function switchTab(tabName, btnEl) {
+      activeTabName = tabName;
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
       const target = document.getElementById('tab-' + tabName);
       if (target) target.classList.add('active');
-
       document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
       if (btnEl) {
         btnEl.classList.add('active');
@@ -1592,9 +2034,7 @@
         });
         if (matchingBtn) matchingBtn.classList.add('active');
       }
-
-      const bc = document.getElementById('breadcrumbCurrent');
-      if (bc) bc.textContent = tabLabels[tabName] || tabName;
+      updateBreadcrumb();
     }
 
     function filterCases(category, chipEl) {
@@ -1628,10 +2068,10 @@
       e.preventDefault();
       const name = document.getElementById('inqName').value.trim();
       const contact = document.getElementById('inqContact').value.trim();
-      const service = document.getElementById('inqService').value;
+      const serviceSelect = document.getElementById('inqService');
+      const service = serviceSelect.options[serviceSelect.selectedIndex].text;
       const country = document.getElementById('inqCountry').value.trim();
       const msg = document.getElementById('inqMsg').value.trim();
-
       const subject = encodeURIComponent('Dinlove China Inquiry - ' + name);
       const body = encodeURIComponent(
         `Name/Company: ${name}\nContact: ${contact}\nService: ${service}\nTarget Country: ${country}\n\nDetails:\n${msg}`
@@ -1664,27 +2104,23 @@
       const lines = mdText.replace(/\r\n/g, '\n').split('\n');
       let html = '';
       let inList = false;
-
       const closeList = () => {
         if (inList) {
           html += '</ul>';
           inList = false;
         }
       };
-
       const formatInline = (text) => {
         return escapeHtml(text)
           .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
           .replace(/`([^`]+)`/g, '<code>$1</code>');
       };
-
       for (const rawLine of lines) {
         const line = rawLine.trim();
         if (!line) {
           closeList();
           continue;
         }
-
         const imgMatch = line.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
         if (imgMatch) {
           closeList();
@@ -1696,7 +2132,6 @@
           }
           continue;
         }
-
         if (line.startsWith('### ')) {
           closeList();
           html += `<h3>${formatInline(line.slice(4))}</h3>`;
@@ -1712,7 +2147,6 @@
           html += `<h1>${formatInline(line.slice(2))}</h1>`;
           continue;
         }
-
         if (line.startsWith('* ') || line.startsWith('- ')) {
           if (!inList) {
             html += '<ul>';
@@ -1721,11 +2155,9 @@
           html += `<li>${formatInline(line.slice(2))}</li>`;
           continue;
         }
-
         closeList();
         html += `<p>${formatInline(line)}</p>`;
       }
-
       closeList();
       return `<div class="md-content">${html}</div>`;
     }
@@ -1735,11 +2167,9 @@
       const modalTitle = document.getElementById('modalTitle');
       const modalBody = document.getElementById('modalBody');
       if (!modal || !modalTitle || !modalBody) return;
-
       modalTitle.textContent = title || docPath;
-      modalBody.innerHTML = `<p>正在讀取 <code>${escapeHtml(docPath)}</code>...</p>`;
+      modalBody.innerHTML = `<p>Loading <code>${escapeHtml(docPath)}</code>...</p>`;
       modal.classList.add('open');
-
       try {
         const res = await fetch(`${docPath}?t=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) {
@@ -1749,8 +2179,8 @@
         modalBody.innerHTML = renderSimpleMarkdown(mdText);
       } catch (err) {
         modalBody.innerHTML = `
-          <p><strong>目前尚未找到或無法讀取 <code>${escapeHtml(docPath)}</code>。</strong></p>
-          <p style="margin-top:8px; color:#5b6777;">請確認 GitHub 儲存庫中已建立該文檔（例如 <code>${escapeHtml(docPath)}</code>），或稍後再試一次。</p>
+          <p><strong>Unable to load <code>${escapeHtml(docPath)}</code>.</strong></p>
+          <p style="margin-top:8px; color:#5b6777;">Please check that the file exists in the GitHub repository (<code>${escapeHtml(docPath)}</code>) and try again.</p>
         `;
       }
     }
@@ -1760,7 +2190,6 @@
       const modalTitle = document.getElementById('modalTitle');
       const modalBody = document.getElementById('modalBody');
       if (!modal || !modalTitle || !modalBody) return;
-
       modalTitle.textContent = title || '';
       modalBody.innerHTML = `
         <img

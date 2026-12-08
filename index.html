@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dinlove China Operations &amp; Risk Control | Trusted External China Team</title>
+  <title>DINLOVE CHINA | A4 Copy Paper Export, Commercial Paper OEM &amp; Quality Control</title>
+  <!-- Analytics Placeholder: Paste Cloudflare Web Analytics or Google Analytics (GA4) snippet here -->
   <style>
     :root {
       --navy-deep: #0f2537;
@@ -122,7 +123,7 @@
     .brand-tagline {
       font-size: 14px;
       color: var(--text-muted);
-      max-width: 520px;
+      max-width: 540px;
       line-height: 1.45;
     }
     /* Angled Executive Navigation & Search Bar */
@@ -202,7 +203,7 @@
     /* Executive Hero Banner */
     .hero-strip {
       background: linear-gradient(100deg, rgba(15, 37, 55, 0.95) 0%, rgba(26, 54, 93, 0.90) 60%, rgba(30, 41, 59, 0.88) 100%),
-                  url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1400&q=65') center/cover;
+                  url('https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=1400&q=65') center/cover;
       color: #ffffff;
       padding: 46px 0;
       border-top: 1px solid #cbd5e1;
@@ -229,7 +230,7 @@
     .hero-strip p {
       font-size: 15px;
       color: #dbeafe;
-      max-width: 820px;
+      max-width: 840px;
     }
     /* Breadcrumb Bar */
     .breadcrumb-bar {
@@ -420,6 +421,40 @@
     .quote-note-inline {
       font-size: 11px;
       color: #cbd5e1;
+    }
+    /* Paper Grades Pill Strip */
+    .paper-strip {
+      background: var(--bg-light);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--navy-mid);
+      padding: 14px 18px;
+      margin-bottom: 34px;
+      border-radius: 3px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .paper-strip-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy-deep);
+      margin-right: 4px;
+    }
+    .paper-pill {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      color: var(--navy-mid);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 3px;
+    }
+    .paper-pill.featured {
+      background: var(--gold-soft);
+      border-color: var(--gold-accent);
+      color: var(--navy-deep);
+      font-weight: 700;
     }
     /* Section Header */
     .section-header {
@@ -1096,7 +1131,7 @@
   <div class="top-bar">
     <div class="container">
       <div class="top-notice" data-i18n="top_notice">
-        CHINA INTELLIGENCE + CHINA EXECUTION ｜ Independent Supplier Verification &amp; Supply Chain Risk Control
+        CHINA A4 COPY PAPER &amp; COMMERCIAL PAPER EXPORT ｜ Private Label OEM &amp; Container Loading QC
       </div>
       <div class="lang-switch">
         <button class="lang-btn active" onclick="setLang('en', this)">English</button>
@@ -1109,7 +1144,6 @@
       </div>
     </div>
   </div>
-
   <!-- Brand Header -->
   <header class="brand-header">
     <div class="container">
@@ -1122,16 +1156,15 @@
           />
           <div class="logo-text">
             <span class="logo-title">DINLOVE CHINA</span>
-            <span class="logo-sub" data-i18n="logo_sub">Operations &amp; Risk Control</span>
+            <span class="logo-sub" data-i18n="logo_sub">Paper Export, OEM &amp; QC</span>
           </div>
         </div>
         <div class="brand-tagline" data-i18n="tagline">
-          Your trusted external operations &amp; verification team in China — preventing supplier fraud, enforcing quality standards, and securing cross-border deliveries.
+          Your dedicated China paper export &amp; OEM execution partner in Guangdong — supplying 70/75/80gsm A4 copy paper, printing &amp; sticker papers, packaging boards, and verified container loading QC.
         </div>
       </div>
     </div>
   </header>
-
   <!-- Angled Executive Navigation & Search Bar -->
   <div class="nav-wrapper">
     <div class="container">
@@ -1139,39 +1172,36 @@
         <nav class="angled-nav" aria-label="Primary Tabs">
           <ul class="nav-list">
             <li class="nav-item"><button class="nav-btn active" onclick="switchTab('home', this)" data-i18n="nav_home">Home</button></li>
-            <li class="nav-item"><button class="nav-btn" onclick="switchTab('services', this)" data-i18n="nav_services">Risk Control &amp; QC</button></li>
-            <li class="nav-item"><button class="nav-btn" onclick="switchTab('products', this)" data-i18n="nav_sourcing">OEM &amp; Sourcing</button></li>
-            <li class="nav-item"><button class="nav-btn" onclick="switchTab('matrix', this)" data-i18n="nav_matrix">Project Matrix</button></li>
+            <li class="nav-item"><button class="nav-btn" onclick="switchTab('products', this)" data-i18n="nav_sourcing">Paper &amp; OEM Matrix</button></li>
+            <li class="nav-item"><button class="nav-btn" onclick="switchTab('services', this)" data-i18n="nav_services">Mill Audit &amp; Loading QC</button></li>
+            <li class="nav-item"><button class="nav-btn" onclick="switchTab('matrix', this)" data-i18n="nav_matrix">Export Specs &amp; Cases</button></li>
             <li class="nav-item"><button class="nav-btn" onclick="switchTab('faq', this)" data-i18n="nav_faq">FAQ</button></li>
             <li class="nav-item"><button class="nav-btn" onclick="switchTab('contact', this)" data-i18n="nav_contact">Contact Us</button></li>
           </ul>
         </nav>
         <div class="search-box">
-          <input type="text" id="searchInput" data-i18n-placeholder="search_placeholder" placeholder="Search audit, QC, OEM, matrix..." onkeyup="handleSearch(event)" />
+          <input type="text" id="searchInput" data-i18n-placeholder="search_placeholder" placeholder="Search A4 paper, 80gsm, OEM, QC..." onkeyup="handleSearch(event)" />
           <button onclick="triggerSearch()">🔍</button>
         </div>
       </div>
     </div>
   </div>
-
   <!-- Executive Sub-Hero Banner -->
   <section class="hero-strip">
     <div class="container">
-      <span class="hero-badge" data-i18n="hero_badge">GREATER BAY AREA · ZHONGSHAN, CHINA</span>
-      <h1 data-i18n="hero_title">Your Boots-on-the-Ground Operations &amp; Risk Control Team in China</h1>
+      <span class="hero-badge" data-i18n="hero_badge">GREATER BAY AREA · ZHONGSHAN &amp; NANSHA PORT, CHINA</span>
+      <h1 data-i18n="hero_title">China A4 Copy Paper Export, Private Label OEM &amp; Quality Control</h1>
       <p data-i18n="hero_sub">
-        Based in Zhongshan, Guangdong (Greater Bay Area), we verify genuine manufacturers, inspect shipments before balance release, and support reliable cross-border procurement and delivery.
+        Based in Zhongshan, Guangdong — Direct mill supply for 70gsm / 75gsm / 80gsm A4 copy paper, offset, bond, sticker &amp; packaging boards with custom OEM branding and full 20GP / 40HQ container loading supervision.
       </p>
     </div>
   </section>
-
   <!-- Breadcrumb Bar -->
   <div class="breadcrumb-bar">
     <div class="container">
-      <span data-i18n="bread_prefix">Current Location:</span> Home &raquo; <span id="breadcrumbCurrent" data-i18n="bread_home">Home &amp; Contact</span>
+      <span data-i18n="bread_prefix">Current Location:</span> Home &raquo; <span id="breadcrumbCurrent" data-i18n="bread_home">A4 Paper Export &amp; Quick Quote</span>
     </div>
   </div>
-
   <!-- Main Content -->
   <main class="main-section">
     <div class="container">
@@ -1180,16 +1210,15 @@
         <div class="split-grid">
           <div class="pitch-box">
             <h2 data-i18n="pitch_heading">
-              Partner With Your <span class="highlight">China Execution Team</span> Today
+              Source Direct <span class="highlight">A4 Copy Paper &amp; Commercial Paper</span> From China
             </h2>
             <p data-i18n="pitch_p1">
-              Whether you are an overseas SME owner, engineering firm, importer, or project buyer, sourcing from China without reliable local oversight exposes you to shell trading companies, material substitution, and costly delays.
+              Importing copy paper or commercial printing sheets from China requires strict control over grammage accuracy, pulp brightness, moisture resistance, and tight container loading.
             </p>
             <p data-i18n="pitch_p2">
-              We are not a commission-only middleman. Based in Zhongshan, Guangdong (Greater Bay Area), we deliver disciplined factory verification, pre-shipment QC, and monthly external operations management.
+              Working directly with our vetted Guangdong converting mills, we supply both neutral export cartons and custom private-label (OEM) brands — backed by pre-shipment gsm testing and on-site port loading supervision.
             </p>
           </div>
-
           <!-- Right Column: 3 Contact Cards + Compact US$1 Quote Visual Card -->
           <div class="right-top-stack">
             <div class="cards-3">
@@ -1206,184 +1235,60 @@
               <div class="info-card">
                 <h3 data-i18n="card_email_title">Direct Email</h3>
                 <div class="value">wzt0328@gmail.com</div>
-                <div class="sub-note" data-i18n="card_email_sub">24-Hour Executive Response</div>
+                <div class="sub-note" data-i18n="card_email_sub">24-Hour FOB / CIF Quote Desk</div>
               </div>
             </div>
-
             <div class="right-quote-card" id="homeQuickQuoteSection">
               <div class="quote-visual-trigger" onclick="openQuickQuoteModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openQuickQuoteModal();}">
-                <img src="images/us1-quote-banner.jpg" alt="Get a China Quote for Just US$1" onerror="markMissingImage(this)" />
+                <img src="images/us1-quote-banner.jpg" alt="Get a China Paper Quote for Just US$1" onerror="markMissingImage(this)" />
                 <div class="quote-visual-fallback">
-                  <span class="badge-tag" style="align-self:center;margin-bottom:2px;">US$1 QUICK QUOTE</span>
-                  <strong style="font-size:14px;color:#fde047;">DINLOVE CHINA · PRICE CHECK</strong>
-                  <span style="font-size:11px;color:#cbd5e1;" data-i18n="qq_fallback_sub">Click to open US$1 quote form</span>
+                  <span class="badge-tag" style="align-self:center;margin-bottom:2px;">US$1 PAPER QUOTE</span>
+                  <strong style="font-size:14px;color:#fde047;">A4 COPY PAPER · FOB/CIF CHECK</strong>
+                  <span style="font-size:11px;color:#cbd5e1;" data-i18n="qq_fallback_sub">Click to open US$1 paper quote form</span>
                 </div>
                 <span class="quote-click-pill" data-i18n="qq_click_banner">Click Image to Open Form →</span>
               </div>
               <div class="right-quote-info">
-                <span class="badge-tag" data-i18n="qq_badge">LOW-BARRIER ENTRY · US$1 / PRODUCT</span>
-                <h4 data-i18n="qq_title">Get a China Price Quote for Just US$1</h4>
+                <span class="badge-tag" data-i18n="qq_badge">LOW-BARRIER ENTRY · US$1 / PAPER GRADE</span>
+                <h4 data-i18n="qq_title">Get an A4 &amp; Commercial Paper Quote for Just US$1</h4>
                 <p data-i18n="qq_desc">
-                  1 product, 1 spec, 1 qty &amp; 1 destination — indicative China supply price &amp; initial sourcing check (deductible toward formal sourcing).
+                  1 paper grade, 1 gsm/size, 1 container qty &amp; 1 destination port — indicative FOB/CIF pricing &amp; loading check (deductible toward formal order).
                 </p>
                 <div class="right-quote-foot">
-                  <button type="button" class="btn-gold-cta" onclick="openQuickQuoteModal()" data-i18n="qq_cta_btn">Get My China Quote (US$1)</button>
-                  <span class="quote-note-inline" data-i18n="qq_disclaimer_short">Indicative reference only.</span>
+                  <button type="button" class="btn-gold-cta" onclick="openQuickQuoteModal()" data-i18n="qq_cta_btn">Get Paper Quote (US$1)</button>
+                  <span class="quote-note-inline" data-i18n="qq_disclaimer_short">Creditable toward 20GP/40HQ order.</span>
                 </div>
               </div>
             </div>
           </div>
         </div>
-
+        <!-- 10 Core Paper Grades Strip (Aligned with Made-in-China Showroom) -->
+        <div class="paper-strip">
+          <span class="paper-strip-label" data-i18n="strip_label">Core Export Paper Matrix:</span>
+          <span class="paper-pill featured">A4 Copy Paper (70/75/80gsm)</span>
+          <span class="paper-pill">Offset Paper</span>
+          <span class="paper-pill">Bond Paper</span>
+          <span class="paper-pill">Bank Paper</span>
+          <span class="paper-pill">Linen Paper</span>
+          <span class="paper-pill">Gloss Paper</span>
+          <span class="paper-pill">Gloss Sticker Paper</span>
+          <span class="paper-pill">NCR (Carbonless) Paper</span>
+          <span class="paper-pill">Board Paper</span>
+          <span class="paper-pill">Manila Board Paper</span>
+        </div>
         <div class="section-header">
-          <h3 data-i18n="sec_services_title">Three Pillars of Our China External Team</h3>
-          <p data-i18n="sec_services_sub">Transparent, fixed-scope execution designed to protect your capital and supply chain.</p>
-        </div>
-        <div class="service-grid">
-          <div class="service-card">
-            <span class="badge-tag" data-i18n="p1_badge">PILLAR 01 · RISK FILTER</span>
-            <h4 data-i18n="p1_title">On-Site Factory &amp; Supplier Audit</h4>
-            <ul data-i18n="p1_list">
-              <li>Verify real manufacturing license vs. shell trading company</li>
-              <li>Unedited live video walkthrough of production lines &amp; warehouse</li>
-              <li>Capacity, compliance, and historical export verification</li>
-              <li>Written risk assessment report within 48 hours of site visit</li>
-            </ul>
-          </div>
-          <div class="service-card">
-            <span class="badge-tag" data-i18n="p2_badge">PILLAR 02 · QUALITY CONTROL</span>
-            <h4 data-i18n="p2_title">Pre-Shipment QC &amp; Container Loading</h4>
-            <ul data-i18n="p2_list">
-              <li>Strict AQL sampling &amp; functional hardware/material testing</li>
-              <li>Packaging, barcode, and destination compliance verification</li>
-              <li>Full supervision of 20GP / 40HQ container loading &amp; sealing</li>
-              <li>Stop defective goods before you release final balance payment</li>
-            </ul>
-          </div>
-          <div class="service-card">
-            <span class="badge-tag" data-i18n="p3_badge">PILLAR 03 · RETAINER TEAM</span>
-            <h4 data-i18n="p3_title">Monthly China Operations Partner</h4>
-            <ul data-i18n="p3_list">
-              <li>Dedicated external team managing multiple Chinese suppliers</li>
-              <li>Price benchmarking, sample consolidation &amp; direct negotiation</li>
-              <li>Urgent dispute resolution &amp; local compliance/customs liaison</li>
-              <li>Fraction of the cost of hiring an expat manager in China</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Business Confidence Photos Section -->
-        <div class="section-header">
-          <h3 data-i18n="proof_sec_title">Field Proof &amp; On-Site Execution</h3>
-          <p data-i18n="proof_sec_sub">On-site factory checks, QC testing, and container loading photos stored in GitHub <code>images/</code>.</p>
-        </div>
-        <div class="proof-grid">
-          <div class="proof-card">
-            <div class="proof-img-wrap" onclick="openImageModal('images/proof-01.jpg', getProofTitle('proof1'))">
-              <img src="images/proof-01.jpg" alt="工廠實地核驗與產線查核" onerror="markMissingImage(this)" />
-              <div class="proof-placeholder">
-                <strong>images/proof-01.jpg</strong>
-                <span data-i18n="img_placeholder_hint">Will display automatically after uploading photo</span>
-              </div>
-            </div>
-            <div class="proof-body">
-              <span class="badge-tag" data-i18n="proof1_badge">ON-SITE AUDIT</span>
-              <h4 data-i18n="proof1_title">On-Site Factory Audit &amp; Production Check</h4>
-              <p data-i18n="proof1_desc">Verify business licenses and actual machinery to reduce shell-trader and subcontracting risks.</p>
-              <div class="proof-actions">
-                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-01.jpg', getProofTitle('proof1'))">Zoom View</button>
-                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/paper.md', getCaseTitle('paper'))">View Case</button>
-              </div>
-            </div>
-          </div>
-          <div class="proof-card">
-            <div class="proof-img-wrap" onclick="openImageModal('images/proof-02.jpg', getProofTitle('proof2'))">
-              <img src="images/proof-02.jpg" alt="出貨前品檢與設備狀態測試" onerror="markMissingImage(this)" />
-              <div class="proof-placeholder">
-                <strong>images/proof-02.jpg</strong>
-                <span data-i18n="img_placeholder_hint">Will display automatically after uploading photo</span>
-              </div>
-            </div>
-            <div class="proof-body">
-              <span class="badge-tag teal" data-i18n="proof2_badge">QC &amp; TESTING</span>
-              <h4 data-i18n="proof2_title">Pre-Shipment QC &amp; Equipment Testing</h4>
-              <p data-i18n="proof2_desc">Check specifications, paper weight, model compatibility, and function before balance release.</p>
-              <div class="proof-actions">
-                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-02.jpg', getProofTitle('proof2'))">Zoom View</button>
-              </div>
-            </div>
-          </div>
-          <div class="proof-card">
-            <div class="proof-img-wrap" onclick="openImageModal('images/proof-03.jpg', getProofTitle('proof3'))">
-              <img src="images/proof-03.jpg" alt="裝櫃監督與跨境交付跟進" onerror="markMissingImage(this)" />
-              <div class="proof-placeholder">
-                <strong>images/proof-03.jpg</strong>
-                <span data-i18n="img_placeholder_hint">Will display automatically after uploading photo</span>
-              </div>
-            </div>
-            <div class="proof-body">
-              <span class="badge-tag" data-i18n="proof3_badge">LOADING &amp; DELIVERY</span>
-              <h4 data-i18n="proof3_title">Container Loading &amp; Cross-Border Follow-Through</h4>
-              <p data-i18n="proof3_desc">Supervise carton counts, pallet stacking, container sealing, and delivery milestones.</p>
-              <div class="proof-actions">
-                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-03.jpg', getProofTitle('proof3'))">Zoom View</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- TAB 2: RISK CONTROL & QC -->
-      <div id="tab-services" class="tab-panel">
-        <div class="section-header">
-          <h3 data-i18n="s_sec_title">Risk Control, Factory Audit &amp; Quality Inspection</h3>
-          <p data-i18n="s_sec_sub">Structured verification before deposit, during production, and prior to container dispatch.</p>
-        </div>
-        <div class="service-grid">
-          <div class="service-card">
-            <span class="badge-tag">STEP 01 · PRE-DEPOSIT</span>
-            <h4 data-i18n="s1_title">Supplier &amp; Factory Verification</h4>
-            <ul data-i18n="s1_list">
-              <li>Official enterprise registration &amp; scope cross-check</li>
-              <li>On-site facility inspection &amp; real equipment verification</li>
-              <li>Red-flag screening against shell intermediaries</li>
-            </ul>
-          </div>
-          <div class="service-card">
-            <span class="badge-tag">STEP 02 · PRE-SHIPMENT</span>
-            <h4 data-i18n="s2_title">AQL Quality Inspection &amp; Spec Check</h4>
-            <ul data-i18n="s2_list">
-              <li>Dimensional, material, gsm/weight &amp; functional checks</li>
-              <li>Labeling, carton strength &amp; export marking verification</li>
-              <li>Photo &amp; video evidence report prior to balance payment</li>
-            </ul>
-          </div>
-          <div class="service-card">
-            <span class="badge-tag">STEP 03 · DISPATCH</span>
-            <h4 data-i18n="s3_title">Container Loading &amp; Retainer Ops</h4>
-            <ul data-i18n="s3_list">
-              <li>Empty container check, loading tally &amp; seal verification</li>
-              <li>Multi-supplier coordination &amp; sample consolidation</li>
-              <li>Ongoing monthly operations support for overseas teams</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- TAB 3: OEM & SOURCING -->
-      <div id="tab-products" class="tab-panel">
-        <div class="section-header">
-          <h3 data-i18n="o_sec_title">OEM &amp; Sourcing Channels</h3>
-          <p data-i18n="o_sec_sub">Core sourcing channels from Greater Bay Area &amp; China supply chains. Click a category card for dedicated OEM details.</p>
+          <h3 data-i18n="sec_services_title">Three Pillars of Our China Paper &amp; OEM Execution</h3>
+          <p data-i18n="sec_services_sub">Mill-direct supply, private-label packaging customization, and strict pre-shipment container supervision.</p>
         </div>
         <div class="service-grid">
           <div class="service-card interactive-card" onclick="openPrivateLabelPaperModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openPrivateLabelPaperModal();}">
-            <span class="badge-tag" data-i18n="o1_badge">PRIVATE LABEL OEM</span>
-            <h4 data-i18n="o1_title">Office Paper &amp; Commercial Printing</h4>
-            <ul data-i18n="o1_list">
-              <li>Custom copy paper GSM, ream wrapping &amp; private brand cartons</li>
-              <li>Commercial printing &amp; export-ready packaging specs</li>
-              <li>Pre-shipment weight, moisture &amp; carton inspection</li>
+            <span class="badge-tag" data-i18n="p1_badge">PILLAR 01 · CORE PRODUCT MATRIX</span>
+            <h4 data-i18n="p1_title">A4 Copy Paper &amp; Commercial Papers</h4>
+            <ul data-i18n="p1_list">
+              <li>70gsm, 75gsm &amp; 80gsm A4 / Letter / Legal high-brightness copy paper</li>
+              <li>Woodfree offset, bond, bank, linen &amp; coated gloss printing sheets</li>
+              <li>Self-adhesive gloss sticker paper, NCR carbonless &amp; packaging boards</li>
+              <li>1,560–1,600 boxes (5 reams/box) optimized per 20GP container</li>
             </ul>
             <div class="card-cta-hint">
               <span data-i18n="o1_hint">Click for Private Label Copy Paper OEM Details</span>
@@ -1391,156 +1296,289 @@
             </div>
           </div>
           <div class="service-card">
-            <span class="badge-tag" data-i18n="o2_badge">INDUSTRIAL &amp; HARDWARE</span>
-            <h4 data-i18n="o2_title">Electromechanical, Hardware &amp; Smart Access</h4>
-            <ul data-i18n="o2_list">
-              <li>Precision hardware, components &amp; assembly sourcing</li>
-              <li>Smart access control &amp; functional pre-shipment testing</li>
-              <li>Drawing/spec alignment &amp; factory capability checks</li>
+            <span class="badge-tag" data-i18n="p2_badge">PILLAR 02 · PRIVATE LABEL OEM</span>
+            <h4 data-i18n="p2_title">Custom Ream Wrappers &amp; Branded Cartons</h4>
+            <ul data-i18n="p2_list">
+              <li>Moisture-proof PE-coated ream wrappers printed with your brand logo</li>
+              <li>Heavy-duty 5-ream or 10-ream master cartons with local barcodes</li>
+              <li>Multilingual packaging localization (English, French, Spanish, Arabic)</li>
+              <li>Low MOQ starting from 1×20GP container for OEM branding</li>
             </ul>
           </div>
           <div class="service-card">
-            <span class="badge-tag" data-i18n="o3_badge">PACKAGING &amp; LOCALIZATION</span>
-            <h4 data-i18n="o3_title">Custom Packaging &amp; Export Localization</h4>
+            <span class="badge-tag" data-i18n="p3_badge">PILLAR 03 · MILL QC &amp; LOADING</span>
+            <h4 data-i18n="p3_title">Grammage Testing &amp; Container Supervision</h4>
+            <ul data-i18n="p3_list">
+              <li>Pre-shipment verification of gsm weight, whiteness, moisture &amp; cut</li>
+              <li>On-site container loading supervision at Nansha / Shenzhen ports</li>
+              <li>Full carton tally, dry container check &amp; seal photo/video report</li>
+              <li>Optional multi-item consolidation for long-term import partners</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Business Confidence Photos Section (A4 Paper Container Loading Placed First) -->
+        <div class="section-header">
+          <h3 data-i18n="proof_sec_title">Field Proof &amp; Container Loading Records</h3>
+          <p data-i18n="proof_sec_sub">Real A4 copy paper container loading, mill quality checks, and export execution from Guangdong ports.</p>
+        </div>
+        <div class="proof-grid">
+          <div class="proof-card">
+            <div class="proof-img-wrap" onclick="openImageModal('images/proof-02.jpg', getProofTitle('proof2'))">
+              <img src="images/proof-02.jpg" alt="A4 Copy Paper Container Loading Supervision" onerror="markMissingImage(this)" />
+              <div class="proof-placeholder">
+                <strong>images/proof-02.jpg</strong>
+                <span data-i18n="img_placeholder_hint">Will display automatically after uploading photo</span>
+              </div>
+            </div>
+            <div class="proof-body">
+              <span class="badge-tag teal" data-i18n="proof2_badge">A4 PAPER EXPORT · LOADING</span>
+              <h4 data-i18n="proof2_title">20GP Container Loading &amp; Carton Tally</h4>
+              <p data-i18n="proof2_desc">Full floor-loaded 20GP container supervision (~1,596 cartons / 19.96 MT) with moisture protection and seal verification.</p>
+              <div class="proof-actions">
+                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-02.jpg', getProofTitle('proof2'))">Zoom View</button>
+                <button type="button" class="link-btn" data-i18n="btn_view_case" onclick="openCaseDoc('cases/paper.md', getCaseTitle('paper'))">View Export Case</button>
+              </div>
+            </div>
+          </div>
+          <div class="proof-card">
+            <div class="proof-img-wrap" onclick="openImageModal('images/proof-01.jpg', getProofTitle('proof1'))">
+              <img src="images/proof-01.jpg" alt="Paper Mill Audit & Cutting Line Verification" onerror="markMissingImage(this)" />
+              <div class="proof-placeholder">
+                <strong>images/proof-01.jpg</strong>
+                <span data-i18n="img_placeholder_hint">Will display automatically after uploading photo</span>
+              </div>
+            </div>
+            <div class="proof-body">
+              <span class="badge-tag" data-i18n="proof1_badge">MILL VERIFICATION</span>
+              <h4 data-i18n="proof1_title">Converting Mill &amp; Slitting Line Audit</h4>
+              <p data-i18n="proof1_desc">Direct verification of high-speed A4 rotary sheeters, ream wrapping lines, and warehouse stock.</p>
+              <div class="proof-actions">
+                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-01.jpg', getProofTitle('proof1'))">Zoom View</button>
+              </div>
+            </div>
+          </div>
+          <div class="proof-card">
+            <div class="proof-img-wrap" onclick="openImageModal('images/proof-03.jpg', getProofTitle('proof3'))">
+              <img src="images/proof-03.jpg" alt="Pre-Shipment Paper Spec & Packaging Check" onerror="markMissingImage(this)" />
+              <div class="proof-placeholder">
+                <strong>images/proof-03.jpg</strong>
+                <span data-i18n="img_placeholder_hint">Will display automatically after uploading photo</span>
+              </div>
+            </div>
+            <div class="proof-body">
+              <span class="badge-tag" data-i18n="proof3_badge">SPEC &amp; PACKAGING QC</span>
+              <h4 data-i18n="proof3_title">Grammage, Packaging &amp; Port Dispatch</h4>
+              <p data-i18n="proof3_desc">Verify 70/75/80gsm sheet accuracy, carton burst strength, and shipping marks before balance payment.</p>
+              <div class="proof-actions">
+                <button type="button" class="link-btn" data-i18n="btn_zoom" onclick="openImageModal('images/proof-03.jpg', getProofTitle('proof3'))">Zoom View</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- TAB 2: PAPER & OEM MATRIX -->
+      <div id="tab-products" class="tab-panel">
+        <div class="section-header">
+          <h3 data-i18n="o_sec_title">Commercial Paper &amp; Packaging Product Matrix</h3>
+          <p data-i18n="o_sec_sub">Direct Guangdong mill supply across 10 core paper categories. Click A4 Copy Paper for OEM customization details.</p>
+        </div>
+        <div class="service-grid">
+          <div class="service-card interactive-card" onclick="openPrivateLabelPaperModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openPrivateLabelPaperModal();}">
+            <span class="badge-tag" data-i18n="o1_badge">FLAGSHIP · PRIVATE LABEL OEM</span>
+            <h4 data-i18n="o1_title">A4 Copy Paper (70gsm / 75gsm / 80gsm)</h4>
+            <ul data-i18n="o1_list">
+              <li>100% virgin wood pulp &amp; high-whiteness grades (98%–104% ISO)</li>
+              <li>500 sheets/ream, 5 reams/box or 10 reams/box export cartons</li>
+              <li>Custom OEM wrapper &amp; carton printing from 1×20GP container</li>
+            </ul>
+            <div class="card-cta-hint">
+              <span data-i18n="o1_hint">Click for Private Label Copy Paper OEM Details</span>
+              <span>→</span>
+            </div>
+          </div>
+          <div class="service-card">
+            <span class="badge-tag" data-i18n="o2_badge">COMMERCIAL PRINTING</span>
+            <h4 data-i18n="o2_title">Offset, Bond, Bank &amp; Linen Papers</h4>
+            <ul data-i18n="o2_list">
+              <li>Woodfree Offset Paper &amp; Bond Paper in sheets or jumbo rolls</li>
+              <li>Lightweight Bank Paper &amp; textured Linen Paper for stationery</li>
+              <li>Coated Gloss Paper for brochures, catalogs &amp; commercial print</li>
+            </ul>
+          </div>
+          <div class="service-card">
+            <span class="badge-tag" data-i18n="o3_badge">LABELS, NCR &amp; BOARDS</span>
+            <h4 data-i18n="o3_title">Sticker Paper, Carbonless &amp; Packaging Boards</h4>
             <ul data-i18n="o3_list">
-              <li>Multilingual packaging, barcodes &amp; destination labeling</li>
-              <li>Export documentation &amp; logistics coordination</li>
-              <li>Cost-balanced packaging engineering for sea/air freight</li>
+              <li>Self-Adhesive Gloss Sticker Paper (sheet &amp; roll formats)</li>
+              <li>NCR (Carbonless) Paper (CB / CFB / CF) for multi-part forms</li>
+              <li>Folding Box Board Paper &amp; Manila Board Paper for packaging</li>
             </ul>
           </div>
         </div>
       </div>
-
-      <!-- TAB 4: PROJECT MATRIX -->
+      <!-- TAB 3: MILL AUDIT & LOADING QC -->
+      <div id="tab-services" class="tab-panel">
+        <div class="section-header">
+          <h3 data-i18n="s_sec_title">Mill Verification, Paper QC &amp; Container Loading</h3>
+          <p data-i18n="s_sec_sub">Disciplined local verification from raw paper spec confirmation to port container sealing.</p>
+        </div>
+        <div class="service-grid">
+          <div class="service-card">
+            <span class="badge-tag">STEP 01 · PRE-DEPOSIT</span>
+            <h4 data-i18n="s1_title">Converting Mill &amp; Capacity Audit</h4>
+            <ul data-i18n="s1_list">
+              <li>Verify real converting &amp; cutting machinery vs. pure traders</li>
+              <li>Check base paper inventory, moisture control &amp; export track record</li>
+              <li>Confirm OEM printing plate &amp; carton lead times prior to deposit</li>
+            </ul>
+          </div>
+          <div class="service-card">
+            <span class="badge-tag">STEP 02 · PRE-SHIPMENT</span>
+            <h4 data-i18n="s2_title">Grammage, Cut &amp; Carton Inspection</h4>
+            <ul data-i18n="s2_list">
+              <li>Digital gsm scale check, sheet size tolerance &amp; edge smoothness</li>
+              <li>Ream wrapper moisture seal, carton burst strength &amp; barcode scan</li>
+              <li>Timestamped photo &amp; video QC report before final balance release</li>
+            </ul>
+          </div>
+          <div class="service-card">
+            <span class="badge-tag">STEP 03 · PORT DISPATCH</span>
+            <h4 data-i18n="s3_title">20GP / 40HQ Container Loading QC</h4>
+            <ul data-i18n="s3_list">
+              <li>Inspect empty container dryness, floor integrity &amp; odor-free status</li>
+              <li>Supervise full carton tally (e.g., 1,560–1,600 boxes per 20GP)</li>
+              <li>Verify container number, high-security bolt seal &amp; export docs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- TAB 4: EXPORT SPECS & CASES -->
       <div id="tab-matrix" class="tab-panel">
         <div class="section-header">
-          <h3 data-i18n="m_sec_title">Execution &amp; Case Matrix</h3>
-          <p data-i18n="m_sec_sub">Filter service tiers and review case documentation.</p>
+          <h3 data-i18n="m_sec_title">Standard Container Loading &amp; Execution Matrix</h3>
+          <p data-i18n="m_sec_sub">Filter standard A4 paper container specs, OEM programs, and verification services.</p>
         </div>
         <div class="filter-bar">
           <button type="button" class="filter-chip active" onclick="filterMatrix('all', this)">All</button>
-          <button type="button" class="filter-chip" onclick="filterMatrix('audit', this)">Audit &amp; QC</button>
-          <button type="button" class="filter-chip" onclick="filterMatrix('oem', this)">OEM &amp; Sourcing</button>
-          <button type="button" class="filter-chip" onclick="filterMatrix('retainer', this)">Retainer Ops</button>
+          <button type="button" class="filter-chip" onclick="filterMatrix('oem', this)">A4 Paper &amp; OEM</button>
+          <button type="button" class="filter-chip" onclick="filterMatrix('audit', this)">QC &amp; Loading</button>
+          <button type="button" class="filter-chip" onclick="filterMatrix('retainer', this)">US$1 Quick Quote</button>
         </div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Track</th>
-                <th>Scope &amp; Deliverables</th>
+                <th>Program / Spec</th>
+                <th>Details &amp; Standard Container Load</th>
                 <th>Best For</th>
                 <th>Action</th>
               </tr>
             </thead>
             <tbody id="matrixTableBody">
-              <tr data-cat="audit">
-                <td><strong>Factory Audit &amp; Pre-Shipment QC</strong></td>
-                <td>On-site verification, AQL sampling, spec/function checks &amp; container loading supervision.</td>
-                <td>Importers releasing deposits or final balances</td>
-                <td><button type="button" class="btn-case" onclick="openCaseDoc('cases/paper.md', getCaseTitle('paper'))">View Case</button></td>
-              </tr>
               <tr data-cat="oem">
-                <td><strong>Private Label OEM Sourcing</strong></td>
-                <td>Custom branding, packaging localization, sample check &amp; supplier qualification.</td>
-                <td>Brands launching private-label product lines</td>
+                <td><strong>A4 Copy Paper (70 / 75 / 80gsm)</strong></td>
+                <td>500 sheets/ream, 5 reams/box · ~1,560–1,600 boxes per 20GP (unpalletized) · Neutral or OEM Brand.</td>
+                <td>Importers, stationery wholesalers &amp; tender suppliers</td>
                 <td><button type="button" class="btn-case" onclick="openPrivateLabelPaperModal()">Copy Paper OEM</button></td>
               </tr>
+              <tr data-cat="audit">
+                <td><strong>Pre-Shipment QC &amp; Port Loading</strong></td>
+                <td>Grammage/moisture verification, carton inspection &amp; full 20GP/40HQ loading supervision at Nansha/Shenzhen.</td>
+                <td>Buyers ensuring exact box count &amp; zero moisture damage</td>
+                <td><button type="button" class="btn-case" onclick="openCaseDoc('cases/paper.md', getCaseTitle('paper'))">View Export Case</button></td>
+              </tr>
               <tr data-cat="retainer">
-                <td><strong>US$1 Quick Price Check &amp; Retainer</strong></td>
-                <td>Indicative US$1 single-product price check + ongoing multi-supplier China execution.</td>
-                <td>Overseas buyers testing China pricing &amp; long-term ops</td>
-                <td><button type="button" class="btn-case" onclick="openQuickQuoteModal()">US$1 Quote</button></td>
+                <td><strong>US$1 Paper Quote &amp; Multi-Grade Sourcing</strong></td>
+                <td>Indicative US$1 FOB/CIF quote for A4, Offset, Bond, Sticker, NCR or Board Paper + optional China consolidation.</td>
+                <td>Buyers comparing current China mill pricing</td>
+                <td><button type="button" class="btn-case" onclick="openQuickQuoteModal()">US$1 Paper Quote</button></td>
               </tr>
             </tbody>
           </table>
         </div>
       </div>
-
       <!-- TAB 5: FAQ -->
       <div id="tab-faq" class="tab-panel">
         <div class="section-header">
           <h3 data-i18n="f_sec_title">Frequently Asked Questions</h3>
-          <p data-i18n="f_sec_sub">Clear answers on pricing tiers, US$1 price checks, and China execution.</p>
+          <p data-i18n="f_sec_sub">Clear answers on A4 copy paper MOQ, OEM branding, container loading, and US$1 quotes.</p>
         </div>
         <div class="service-grid">
           <div class="service-card">
-            <h4>What does the US$1 Quick Quote include?</h4>
-            <p style="font-size:14px;color:#475569;">One product, one specification, one quantity, and one destination per request: indicative China supply price range, basic spec review, and initial sourcing advice. It is not a guaranteed factory contract price or full factory audit, and the US$1 can be credited toward formal sourcing fees.</p>
+            <h4>What is the MOQ for A4 Copy Paper &amp; OEM branding?</h4>
+            <p style="font-size:14px;color:#475569;">Our standard export MOQ is <strong>1 × 20GP container</strong> (approx. 1,560–1,600 cartons / 7,800–8,000 reams of 500 sheets). Private-label (OEM) ream wrappers and custom outer cartons are supported starting from 1 × 20GP.</p>
           </div>
           <div class="service-card">
-            <h4>How do you prevent shell trading companies?</h4>
-            <p style="font-size:14px;color:#475569;">We cross-check business registrations against actual production lines, machinery, inventory, and on-site operations rather than relying solely on online profiles.</p>
+            <h4>What does the US$1 Quick Paper Quote include?</h4>
+            <p style="font-size:14px;color:#475569;">One paper grade, one gsm/size specification, one container quantity, and one destination port per request: indicative FOB/CIF pricing and lead-time check. The US$1 fee is credited toward your formal order.</p>
           </div>
           <div class="service-card">
-            <h4>Which languages do you support?</h4>
-            <p style="font-size:14px;color:#475569;">We support English, Traditional Chinese, Simplified Chinese, and Spanish across our site and client communications.</p>
+            <h4>Can we combine different paper grades in one container?</h4>
+            <p style="font-size:14px;color:#475569;">Yes. We can consolidate A4 copy paper with Offset, Bond, Bank, Linen, Gloss Sticker, NCR paper, or Packaging Boards in a single 20GP or 40HQ shipment from South China ports.</p>
           </div>
         </div>
       </div>
-
       <!-- TAB 6: CONTACT US -->
       <div id="tab-contact" class="tab-panel">
         <div class="callout-box" data-i18n="contact_callout">
-          <strong>Direct China Execution Desk:</strong> Share your product specs, target quantity, inspection schedule, or US$1 quote inquiry below. We respond within 24 hours.
+          <strong>Direct A4 Paper &amp; OEM Export Desk:</strong> Share your required gsm (70/75/80g), paper grade, packaging (Neutral or OEM), container volume, and destination port. We respond within 24 hours.
         </div>
         <div class="inquiry-box" id="inquiryFormSection">
-          <h3 data-i18n="form_title">Submit Sourcing / Audit / Quote Inquiry</h3>
+          <h3 data-i18n="form_title">Request A4 Copy Paper / Commercial Paper FOB &amp; CIF Quote</h3>
           <form onsubmit="handleContactSubmit(event)">
             <div class="form-grid">
               <div class="form-group">
                 <label for="cName" data-i18n="lbl_name">Your Name / Company</label>
-                <input type="text" id="cName" required placeholder="e.g., Alex Chen / Pacific Trading" />
+                <input type="text" id="cName" required placeholder="e.g., Alex Chen / Pacific Paper Distributors" />
               </div>
               <div class="form-group">
                 <label for="cEmail" data-i18n="lbl_email">Email or WhatsApp / WeChat</label>
                 <input type="text" id="cEmail" required placeholder="name@company.com / +86..." />
               </div>
               <div class="form-group">
-                <label for="cService" data-i18n="lbl_service">Service Type</label>
+                <label for="cService" data-i18n="lbl_service">Paper Grade / Inquiry Type</label>
                 <select id="cService">
-                  <option value="US$1 Quick Price Quote">US$1 Quick Price Quote (1 Product)</option>
-                  <option value="Factory Audit & Verification">On-Site Factory &amp; Supplier Audit</option>
-                  <option value="Pre-Shipment QC & Loading">Pre-Shipment QC &amp; Container Loading</option>
-                  <option value="Private Label OEM Sourcing">Private Label OEM &amp; Sourcing</option>
-                  <option value="Monthly China Operations Partner">Monthly China Operations Partner</option>
+                  <option value="A4 Copy Paper (70/75/80gsm) Export">A4 Copy Paper (70gsm / 75gsm / 80gsm) Export</option>
+                  <option value="Private Label (OEM) Copy Paper">Private Label (OEM) Copy Paper Branding</option>
+                  <option value="US$1 Quick Paper Price Quote">US$1 Quick Paper Price Quote (1 Spec)</option>
+                  <option value="Commercial Printing & Sticker Paper">Offset / Bond / Bank / Gloss / Sticker / NCR Paper</option>
+                  <option value="Packaging Boards (Board / Manila Board)">Packaging Board / Manila Board Paper</option>
+                  <option value="Mill Audit & Container Loading QC">Mill Audit &amp; 20GP/40HQ Loading QC</option>
                 </select>
               </div>
               <div class="form-group">
                 <label for="cDest" data-i18n="lbl_dest">Destination Country / Port</label>
-                <input type="text" id="cDest" placeholder="e.g., Fiji, USA, Spain, Malaysia" />
+                <input type="text" id="cDest" placeholder="e.g., Port Vila, Jebel Ali, Manila, Los Angeles" />
               </div>
               <div class="form-group full">
-                <label for="cMessage" data-i18n="lbl_msg">Product Details, Specs, Quantity &amp; Timeline</label>
-                <textarea id="cMessage" rows="4" required placeholder="Describe the product, specifications, estimated quantity, target price or inspection date..."></textarea>
+                <label for="cMessage" data-i18n="lbl_msg">Grammage (gsm), Packaging (Neutral/OEM), Container Qty &amp; Target Timeline</label>
+                <textarea id="cMessage" rows="4" required placeholder="e.g., 1 x 20GP 80gsm A4 Copy Paper, 500 sheets/ream, 5 reams/box, custom OEM carton, CIF destination port..."></textarea>
               </div>
             </div>
-            <button type="submit" class="btn-submit" data-i18n="btn_submit">Send Inquiry</button>
+            <button type="submit" class="btn-submit" data-i18n="btn_submit">Send Paper Inquiry</button>
           </form>
         </div>
       </div>
     </div>
   </main>
-
   <!-- Floating Quick Contact Bar -->
   <div class="floating-bar" aria-label="Quick Contact">
-    <div class="float-btn fb-email" onclick="jumpToContact('Email Inquiry')">
+    <div class="float-btn fb-email" onclick="jumpToContact('A4 Copy Paper')">
       ✉️<span class="tooltip">Email: wzt0328@gmail.com</span>
     </div>
-    <div class="float-btn fb-wechat" onclick="jumpToContact('WeChat Inquiry')">
+    <div class="float-btn fb-wechat" onclick="jumpToContact('A4 Copy Paper')">
       💬<span class="tooltip">WeChat: 21004498</span>
     </div>
-    <div class="float-btn fb-whatsapp" onclick="jumpToContact('WhatsApp Inquiry')">
+    <div class="float-btn fb-whatsapp" onclick="jumpToContact('A4 Copy Paper')">
       📱<span class="tooltip">WhatsApp / Tel: +86 186 7616 5700</span>
     </div>
     <div class="float-btn fb-phone" onclick="openQuickQuoteModal()">
-      $1<span class="tooltip" data-i18n="qq_cta_btn">Get My China Quote (US$1)</span>
+      $1<span class="tooltip" data-i18n="qq_cta_btn">Get Paper Quote (US$1)</span>
     </div>
     <div class="float-btn fb-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
       ↑<span class="tooltip">Top</span>
     </div>
   </div>
-
   <!-- Modal 1: General Info / Case / Private Label Copy Paper OEM -->
   <div id="infoModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('infoModal')">
     <div class="modal-panel wide-modal">
@@ -1551,7 +1589,6 @@
       <div class="modal-body md-content" id="infoModalBody"></div>
     </div>
   </div>
-
   <!-- Modal 2: Image Zoom Preview -->
   <div id="imageModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('imageModal')">
     <div class="modal-panel wide-modal">
@@ -1564,43 +1601,53 @@
       </div>
     </div>
   </div>
-
-  <!-- Modal 3: US$1 China Product Quote Request Popup -->
+  <!-- Modal 3: US$1 China Paper Quote Request Popup -->
   <div id="quickQuoteModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('quickQuoteModal')">
     <div class="modal-panel">
       <div class="modal-header">
-        <div class="modal-title" id="qqModalTitle" data-i18n="qq_modal_title">China Product Quote Request — US$1</div>
+        <div class="modal-title" id="qqModalTitle" data-i18n="qq_modal_title">China Paper Quote Request — US$1</div>
         <button type="button" class="modal-close" onclick="closeModal('quickQuoteModal')" aria-label="Close">&times;</button>
       </div>
       <div class="modal-body">
         <div class="quote-modal-banner" id="qqModalBanner" data-i18n="qq_modal_banner">
-          <strong>Quotation Request Fee: US$1.00</strong> — One product, one specification, one quantity, and one destination per request. Creditable toward formal sourcing orders. Indicative price research only (not a guaranteed factory quote or full supplier audit).
+          <strong>Quotation Request Fee: US$1.00</strong> — One paper grade, one gsm/size specification, one container quantity, and one destination port per request. Creditable toward formal orders.
         </div>
         <form id="quickQuoteForm" onsubmit="handleQuickQuoteSubmit(event)">
           <div class="form-grid" style="margin-top:0;">
             <div class="form-group">
-              <label for="qqProduct" data-i18n="qq_lbl_product">1. What product do you need? *</label>
-              <input type="text" id="qqProduct" required data-i18n-placeholder="qq_ph_product" placeholder="e.g., 12W LED Downlight / A4 80gsm Copy Paper" />
+              <label for="qqProduct" data-i18n="qq_lbl_product">1. Paper Grade *</label>
+              <select id="qqProduct" required>
+                <option value="A4 Copy Paper (80gsm)">A4 Copy Paper (80gsm)</option>
+                <option value="A4 Copy Paper (75gsm)">A4 Copy Paper (75gsm)</option>
+                <option value="A4 Copy Paper (70gsm)">A4 Copy Paper (70gsm)</option>
+                <option value="Private Label (OEM) A4 Copy Paper">Private Label (OEM) A4 Copy Paper</option>
+                <option value="Offset Paper">Offset Paper</option>
+                <option value="Bond Paper / Bank Paper">Bond Paper / Bank Paper</option>
+                <option value="Linen Paper / Gloss Paper">Linen Paper / Gloss Paper</option>
+                <option value="Gloss Sticker Paper">Gloss Sticker Paper</option>
+                <option value="NCR (Carbonless) Paper">NCR (Carbonless) Paper</option>
+                <option value="Board Paper / Manila Board Paper">Board Paper / Manila Board Paper</option>
+              </select>
             </div>
             <div class="form-group">
-              <label for="qqSpecs" data-i18n="qq_lbl_specs">2. Product specifications *</label>
-              <input type="text" id="qqSpecs" required data-i18n-placeholder="qq_ph_specs" placeholder="e.g., AC110-240V, IP44, CRI>80, custom logo" />
+              <label for="qqSpecs" data-i18n="qq_lbl_specs">2. Packaging &amp; Size Specs *</label>
+              <input type="text" id="qqSpecs" required data-i18n-placeholder="qq_ph_specs" placeholder="e.g., A4, 500 sheets/ream, 5 reams/box, Neutral or OEM" />
             </div>
             <div class="form-group">
-              <label for="qqQty" data-i18n="qq_lbl_qty">3. Estimated quantity *</label>
-              <input type="text" id="qqQty" required data-i18n-placeholder="qq_ph_qty" placeholder="e.g., 1,000 pcs or 1 x 20GP" />
+              <label for="qqQty" data-i18n="qq_lbl_qty">3. Estimated Container Quantity *</label>
+              <input type="text" id="qqQty" required data-i18n-placeholder="qq_ph_qty" placeholder="e.g., 1 x 20GP (1,560 boxes) or 2 x 40HQ" />
             </div>
             <div class="form-group">
-              <label for="qqDest" data-i18n="qq_lbl_dest">4. Destination country *</label>
-              <input type="text" id="qqDest" required data-i18n-placeholder="qq_ph_dest" placeholder="e.g., Fiji, France, Mexico" />
+              <label for="qqDest" data-i18n="qq_lbl_dest">4. Destination Country / Port *</label>
+              <input type="text" id="qqDest" required data-i18n-placeholder="qq_ph_dest" placeholder="e.g., Port Vila, Jebel Ali, Manila, Mexico" />
             </div>
             <div class="form-group">
-              <label for="qqLink" data-i18n="qq_lbl_link">5. Product link or reference (optional)</label>
-              <input type="text" id="qqLink" data-i18n-placeholder="qq_ph_link" placeholder="URL or photo/model reference note" />
+              <label for="qqLink" data-i18n="qq_lbl_link">5. Trade Term &amp; Reference (optional)</label>
+              <input type="text" id="qqLink" data-i18n-placeholder="qq_ph_link" placeholder="e.g., FOB Nansha or CIF destination port / target brand" />
             </div>
             <div class="form-group">
-              <label for="qqEmail" data-i18n="qq_lbl_email">6. Your email address *</label>
-              <input type="email" id="qqEmail" required data-i18n-placeholder="qq_ph_email" placeholder="buyer@company.com" />
+              <label for="qqEmail" data-i18n="qq_lbl_email">6. Your Email or WhatsApp *</label>
+              <input type="text" id="qqEmail" required data-i18n-placeholder="qq_ph_email" placeholder="buyer@company.com / +1..." />
             </div>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
@@ -1613,7 +1660,6 @@
       </div>
     </div>
   </div>
-
   <!-- Modal 4: Payment Method & Checkout Selector -->
   <div id="paymentModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('paymentModal')">
     <div class="modal-panel">
@@ -1624,12 +1670,11 @@
       <div class="modal-body">
         <div class="payment-summary-bar">
           <div>
-            <div style="font-size:12px;color:#cbd5e1;" data-i18n="pay_item_label">Single-Product Indicative Price Check (Creditable)</div>
+            <div style="font-size:12px;color:#cbd5e1;" data-i18n="pay_item_label">Single-Paper-Grade FOB/CIF Quote Check (Creditable)</div>
             <div id="payProductSummary" style="font-size:14px;font-weight:700;color:#ffffff;margin-top:2px;">—</div>
           </div>
           <div class="payment-amount">US$1.00</div>
         </div>
-
         <div style="font-size:13px;font-weight:700;color:#0f2537;margin-bottom:10px;" data-i18n="pay_choose_prompt">Choose your preferred payment method:</div>
         <div class="payment-methods-grid" id="paymentMethodsGrid">
           <button type="button" class="pay-method-btn selected" data-method="paypal" onclick="selectPaymentMethod('paypal', this)">
@@ -1649,10 +1694,8 @@
             <span class="pay-method-sub" data-i18n="pay_m_direct_sub">Submit request first &amp; receive payment link</span>
           </button>
         </div>
-
         <!-- Dynamic Payment Info Panel -->
         <div id="payDetailPanel" class="pay-detail-panel"></div>
-
         <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;">
           <button type="button" class="btn-case" onclick="backToQuoteModal()" data-i18n="pay_btn_back">← Back to Quote Form</button>
           <button type="button" class="btn-gold-cta" onclick="confirmPaymentSelection()" data-i18n="pay_btn_confirm">Confirm &amp; Generate Order Summary</button>
@@ -1661,14 +1704,13 @@
       </div>
     </div>
   </div>
-
   <!-- Footer -->
   <footer>
     <div class="container">
       <div class="footer-grid">
         <div>
-          <strong style="color:#fde047;font-size:15px;">DINLOVE CHINA</strong>
-          <p style="margin-top:6px;">Zhongshan, Guangdong (Greater Bay Area), China</p>
+          <strong style="color:#fde047;font-size:15px;">DINLOVE CHINA · PAPER EXPORT &amp; OEM</strong>
+          <p style="margin-top:6px;">Zhongshan, Guangdong (Greater Bay Area / Nansha &amp; Shenzhen Ports), China</p>
         </div>
         <div>
           <p>WeChat: <strong>21004498</strong> ｜ WhatsApp / Tel: <strong>+86 186 7616 5700</strong></p>
@@ -1680,11 +1722,9 @@
       </div>
     </div>
   </footer>
-
   <script>
     let currentLang = 'en';
     let selectedPayMethod = 'paypal';
-
     const PAYMENT_GATEWAY_CONFIG = {
       paypalRecipientEmail: 'wzt0328@gmail.com',
       paypalCheckoutUrl: '',
@@ -1692,61 +1732,60 @@
       wechatQrImage: 'images/wechat-qr.jpg',
       alipayQrImage: 'images/alipay-qr.jpg'
     };
-
     const I18N = {
       en: {
-        top_notice: 'CHINA INTELLIGENCE + CHINA EXECUTION ｜ Independent Supplier Verification & Supply Chain Risk Control',
-        logo_sub: 'Operations & Risk Control',
-        tagline: 'Your trusted external operations & verification team in China — preventing supplier fraud, enforcing quality standards, and securing cross-border deliveries.',
+        top_notice: 'CHINA A4 COPY PAPER & COMMERCIAL PAPER EXPORT ｜ Private Label OEM & Container Loading QC',
+        logo_sub: 'Paper Export, OEM & QC',
+        tagline: 'Your dedicated China paper export & OEM execution partner in Guangdong — supplying 70/75/80gsm A4 copy paper, printing & sticker papers, packaging boards, and verified container loading QC.',
         nav_home: 'Home',
-        nav_services: 'Risk Control & QC',
-        nav_sourcing: 'OEM & Sourcing',
-        nav_matrix: 'Project Matrix',
+        nav_sourcing: 'Paper & OEM Matrix',
+        nav_services: 'Mill Audit & Loading QC',
+        nav_matrix: 'Export Specs & Cases',
         nav_faq: 'FAQ',
         nav_contact: 'Contact Us',
-        search_placeholder: 'Search audit, QC, OEM, matrix...',
-        hero_badge: 'GREATER BAY AREA · ZHONGSHAN, CHINA',
-        hero_title: 'Your Boots-on-the-Ground Operations & Risk Control Team in China',
-        hero_sub: 'Based in Zhongshan, Guangdong (Greater Bay Area), we verify genuine manufacturers, inspect shipments before balance release, and support reliable cross-border procurement and delivery.',
+        search_placeholder: 'Search A4 paper, 80gsm, OEM, QC...',
+        hero_badge: 'GREATER BAY AREA · ZHONGSHAN & NANSHA PORT, CHINA',
+        hero_title: 'China A4 Copy Paper Export, Private Label OEM & Quality Control',
+        hero_sub: 'Based in Zhongshan, Guangdong — Direct mill supply for 70gsm / 75gsm / 80gsm A4 copy paper, offset, bond, sticker & packaging boards with custom OEM branding and full 20GP / 40HQ container loading supervision.',
         bread_prefix: 'Current Location:',
-        bread_home: 'Home & Contact',
-        pitch_heading: 'Partner With Your <span class="highlight">China Execution Team</span> Today',
-        pitch_p1: 'Whether you are an overseas SME owner, engineering firm, importer, or project buyer, sourcing from China without reliable local oversight exposes you to shell trading companies, material substitution, and costly delays.',
-        pitch_p2: 'We are not a commission-only middleman. Based in Zhongshan, Guangdong (Greater Bay Area), we deliver disciplined factory verification, pre-shipment QC, and monthly external operations management.',
+        bread_home: 'A4 Paper Export & Quick Quote',
+        pitch_heading: 'Source Direct <span class="highlight">A4 Copy Paper & Commercial Paper</span> From China',
+        pitch_p1: 'Importing copy paper or commercial printing sheets from China requires strict control over grammage accuracy, pulp brightness, moisture resistance, and tight container loading.',
+        pitch_p2: 'Working directly with our vetted Guangdong converting mills, we supply both neutral export cartons and custom private-label (OEM) brands — backed by pre-shipment gsm testing and on-site port loading supervision.',
         card_wechat_title: 'WeChat / Direct ID',
         card_wechat_sub: 'Zhongshan, Guangdong, China',
         card_phone_title: 'Phone / WhatsApp',
         card_phone_sub: 'English / Cantonese / Mandarin',
         card_email_title: 'Direct Email',
-        card_email_sub: '24-Hour Executive Response',
-        sec_services_title: 'Three Pillars of Our China External Team',
-        sec_services_sub: 'Transparent, fixed-scope execution designed to protect your capital and supply chain.',
-        qq_badge: 'LOW-BARRIER ENTRY · US$1 / PRODUCT',
-        qq_title: 'Get a China Price Quote for Just US$1',
-        qq_desc: '1 product, 1 spec, 1 qty & 1 destination — indicative China supply price & initial sourcing check (deductible toward formal sourcing).',
-        qq_cta_btn: 'Get My China Quote (US$1)',
+        card_email_sub: '24-Hour FOB / CIF Quote Desk',
+        strip_label: 'Core Export Paper Matrix:',
+        sec_services_title: 'Three Pillars of Our China Paper & OEM Execution',
+        sec_services_sub: 'Mill-direct supply, private-label packaging customization, and strict pre-shipment container supervision.',
+        qq_badge: 'LOW-BARRIER ENTRY · US$1 / PAPER GRADE',
+        qq_title: 'Get an A4 & Commercial Paper Quote for Just US$1',
+        qq_desc: '1 paper grade, 1 gsm/size, 1 container qty & 1 destination port — indicative FOB/CIF pricing & loading check (deductible toward formal order).',
+        qq_cta_btn: 'Get Paper Quote (US$1)',
         qq_click_banner: 'Click Image to Open Form →',
-        qq_fallback_sub: 'Click to open US$1 quote form',
-        qq_disclaimer_short: 'Indicative reference only.',
-        qq_modal_title: 'China Product Quote Request — US$1',
-        qq_modal_banner: '<strong>Quotation Request Fee: US$1.00</strong> — One product, one specification, one quantity, and one destination per request. Creditable toward formal sourcing orders. Indicative price research only (not a guaranteed factory quote or full supplier audit).',
-        qq_lbl_product: '1. What product do you need? *',
-        qq_ph_product: 'e.g., 12W LED Downlight / A4 80gsm Copy Paper',
-        qq_lbl_specs: '2. Product specifications *',
-        qq_ph_specs: 'e.g., AC110-240V, IP44, CRI>80, custom logo',
-        qq_lbl_qty: '3. Estimated quantity *',
-        qq_ph_qty: 'e.g., 1,000 pcs or 1 x 20GP',
-        qq_lbl_dest: '4. Destination country *',
-        qq_ph_dest: 'e.g., Fiji, France, Mexico',
-        qq_lbl_link: '5. Product link or reference (optional)',
-        qq_ph_link: 'URL or photo/model reference note',
-        qq_lbl_email: '6. Your email address *',
-        qq_ph_email: 'buyer@company.com',
+        qq_fallback_sub: 'Click to open US$1 paper quote form',
+        qq_disclaimer_short: 'Creditable toward 20GP/40HQ order.',
+        qq_modal_title: 'China Paper Quote Request — US$1',
+        qq_modal_banner: '<strong>Quotation Request Fee: US$1.00</strong> — One paper grade, one gsm/size specification, one container quantity, and one destination port per request. Creditable toward formal orders.',
+        qq_lbl_product: '1. Paper Grade *',
+        qq_lbl_specs: '2. Packaging & Size Specs *',
+        qq_ph_specs: 'e.g., A4, 500 sheets/ream, 5 reams/box, Neutral or OEM',
+        qq_lbl_qty: '3. Estimated Container Quantity *',
+        qq_ph_qty: 'e.g., 1 x 20GP (1,560 boxes) or 2 x 40HQ',
+        qq_lbl_dest: '4. Destination Country / Port *',
+        qq_ph_dest: 'e.g., Port Vila, Jebel Ali, Manila, Mexico',
+        qq_lbl_link: '5. Trade Term & Reference (optional)',
+        qq_ph_link: 'e.g., FOB Nansha or CIF destination port / target brand',
+        qq_lbl_email: '6. Your Email or WhatsApp *',
+        qq_ph_email: 'buyer@company.com / +1...',
         qq_btn_pay: 'Select Payment Method (US$1) →',
         qq_btn_review: 'Review Summary',
         qq_btn_contact: 'Send to Contact Form Instead',
         pay_modal_title: 'Select Payment Method — US$1.00',
-        pay_item_label: 'Single-Product Indicative Price Check (Creditable)',
+        pay_item_label: 'Single-Paper-Grade FOB/CIF Quote Check (Creditable)',
         pay_choose_prompt: 'Choose your preferred payment method:',
         pay_m_card: '💳 Credit / Debit Card (Stripe)',
         pay_m_card_sub: 'Visa, Mastercard, Amex · Instant international checkout',
@@ -1760,62 +1799,62 @@
         pay_btn_confirm: 'Confirm & Generate Order Summary',
         o1_hint: 'Click for Private Label Copy Paper OEM Details',
         btn_zoom: 'Zoom View',
-        btn_view_case: 'View Case',
+        btn_view_case: 'View Export Case',
         img_placeholder_hint: 'Will display automatically after uploading photo'
       },
       zh_tw: {
-        top_notice: '中國情報 ＋ 中國落地執行 ｜ 獨立供應商核實與供應鏈風險管控',
-        logo_sub: '營運與風險管控',
-        tagline: '你在中國值得信賴的外部營運與核查團隊——防範空殼貿易商與偷工減料、嚴守品質標準、確保跨境交付安全。',
+        top_notice: '中國 A4 影印紙與商業用紙出口 ｜ 自有品牌 OEM 貼牌與裝櫃品控（QC）',
+        logo_sub: '紙品出口・OEM 與品控',
+        tagline: '立足廣東中山的中國紙品出口與 OEM 執行夥伴——專營 70/75/80gsm A4 影印紙、雙膠/書寫/不乾膠標籤與包裝紙板，提供全程裝櫃監裝保障。',
         nav_home: '首頁',
-        nav_services: '風控與品檢',
-        nav_sourcing: 'OEM 與尋源',
-        nav_matrix: '項目矩陣',
+        nav_sourcing: '紙品與 OEM 矩陣',
+        nav_services: '紙廠核查與裝櫃 QC',
+        nav_matrix: '出口規格與案例',
         nav_faq: '常見問題',
         nav_contact: '聯絡我們',
-        search_placeholder: '搜尋驗廠、品檢、OEM、矩陣...',
-        hero_badge: '粵港澳大灣區 · 中國廣東中山',
-        hero_title: '你在中國的實地營運與供應鏈風險管控團隊',
-        hero_sub: '立足廣東中山（粵港澳大灣區），協助核實真實工廠、在付尾款前完成出貨品檢，並支援穩健的跨境採購與交付執行。',
+        search_placeholder: '搜尋 A4 影印紙、80gsm、OEM、裝櫃...',
+        hero_badge: '粵港澳大灣區 · 中山與南沙／深圳出口港',
+        hero_title: '中國 A4 影印紙出口、自有品牌 OEM 定制與裝櫃品質管控',
+        hero_sub: '立足廣東中山——直連合作造紙與裁切工廠，供應 70g / 75g / 80g A4 影印紙、雙膠紙、打字紙、不乾膠標籤與包裝紙板，提供 OEM 彩盒包裝與 20GP / 40HQ 滿櫃監裝。',
         bread_prefix: '目前位置：',
-        bread_home: '首頁與聯絡',
-        pitch_heading: '立即與你的<span class="highlight">中國執行團隊</span>合作',
-        pitch_p1: '無論你是海外中小企業主、工程公司、進口商或專案買家，缺乏在地把關的中國採購容易面臨空殼貿易商、材質替換與交期延誤等風險。',
-        pitch_p2: '我們不是只抽佣的中間商。立足廣東中山，我們提供嚴謹的實地驗廠、出貨前品檢與包月外部營運管理。',
+        bread_home: 'A4 紙出口與快速報價',
+        pitch_heading: '直連中國源頭工廠採購 <span class="highlight">A4 影印紙與商業印刷用紙</span>',
+        pitch_p1: '從中國進口影印紙或商業印刷用紙，最關鍵的是克重準確度、木漿白度、防潮包裝以及高效率滿櫃裝載。',
+        pitch_p2: '我們與廣東配合緊密的裁切與包裝紙廠直接對接，同時供應中性出口包裝與自有品牌（OEM）貼牌定制，出貨前嚴格實測克重並於港口現場監裝。',
         card_wechat_title: '微信 / 直連帳號',
         card_wechat_sub: '中國廣東中山',
         card_phone_title: '電話 / WhatsApp',
         card_phone_sub: '支援英語 / 粵語 / 普通話',
         card_email_title: '直達信箱',
-        card_email_sub: '24 小時內主管級回覆',
-        sec_services_title: '中國外部團隊三大核心支柱',
-        sec_services_sub: '範圍清晰、流程透明的在地執行，守護你的資金與供應鏈安全。',
-        qq_badge: '低門檻引流入口 · 單品 US$1',
-        qq_title: '只需 US$1 取得初步中國報價',
-        qq_desc: '1 種產品、1 項規格、1 個數量與 1 個目的國——查詢中國指示性供應價格與初步採購評估（後續轉正式採購可抵扣）。',
-        qq_cta_btn: '取得我的中國報價（US$1）',
+        card_email_sub: '24 小時 FOB / CIF 報價',
+        strip_label: '核心出口紙品矩陣：',
+        sec_services_title: '中國紙品出口與 OEM 執行三大支柱',
+        sec_services_sub: '源頭紙廠直供、自有品牌包裝客製，以及嚴格的出貨前裝櫃品質把關。',
+        qq_badge: '低門檻查價 · 單一紙種 US$1',
+        qq_title: '只需 US$1 取得 A4 紙與商業用紙報價',
+        qq_desc: '1 種紙品、1 項克重／規格、1 個櫃量與 1 個目的港——查詢最新 FOB/CIF 報價與裝櫃方案（後續轉正式訂單可全額抵扣）。',
+        qq_cta_btn: '取得紙品報價（US$1）',
         qq_click_banner: '點擊圖片開啟表單 →',
-        qq_fallback_sub: '點擊開啟 US$1 報價表單',
-        qq_disclaimer_short: '僅供初步參考。',
-        qq_modal_title: '中國產品初步報價申請 — US$1',
-        qq_modal_banner: '<strong>報價查詢費：US$1.00</strong> —— 每次限 1 種產品、1 項規格、1 個數量與 1 個目的國；後續轉正式採購可抵扣。僅供初步價格參考，非保證工廠合約報價或完整驗廠。',
-        qq_lbl_product: '1. 你需要什麼產品？ *',
-        qq_ph_product: '例如：12W LED 筒燈 / A4 80gsm 影印紙',
-        qq_lbl_specs: '2. 產品規格要求 *',
-        qq_ph_specs: '例如：AC110-240V、IP44、顯指>80、自有 Logo',
-        qq_lbl_qty: '3. 預估採購數量 *',
-        qq_ph_qty: '例如：1,000 件 或 1 x 20GP',
+        qq_fallback_sub: '點擊開啟 US$1 紙品報價表單',
+        qq_disclaimer_short: '正式下單 20GP/40HQ 可抵扣。',
+        qq_modal_title: '中國紙品出口報價申請 — US$1',
+        qq_modal_banner: '<strong>報價查詢費：US$1.00</strong> —— 每次限 1 種紙品、1 項克重／規格、1 個櫃量與 1 個目的港；後續轉正式訂單可全額抵扣。',
+        qq_lbl_product: '1. 選擇紙張品類 *',
+        qq_lbl_specs: '2. 包裝與尺寸規格 *',
+        qq_ph_specs: '例如：A4、500張/包、5包/箱、中性包裝或 OEM 貼牌',
+        qq_lbl_qty: '3. 預估採購櫃量 *',
+        qq_ph_qty: '例如：1 x 20GP（約 1,560 箱）或 2 x 40HQ',
         qq_lbl_dest: '4. 目的國家／港口 *',
-        qq_ph_dest: '例如：斐濟、法國、墨西哥',
-        qq_lbl_link: '5. 產品連結或參考說明（選填）',
-        qq_ph_link: '網址或型號／圖片參考說明',
-        qq_lbl_email: '6. 你的電子信箱 *',
-        qq_ph_email: 'buyer@company.com',
+        qq_ph_dest: '例如：維拉港、杜拜傑貝阿里、馬尼拉、墨西哥',
+        qq_lbl_link: '5. 貿易條款或參考品牌（選填）',
+        qq_ph_link: '例如：FOB 南沙 或 CIF 目的港／對標品牌',
+        qq_lbl_email: '6. 你的電子信箱或 WhatsApp *',
+        qq_ph_email: 'buyer@company.com / +852...',
         qq_btn_pay: '選擇支付方式（US$1）→',
-        qq_btn_review: '預覽申請摘要',
+        qq_btn_review: '預覽報價申請摘要',
         qq_btn_contact: '改送至聯絡表單',
         pay_modal_title: '選擇支付方式 — US$1.00',
-        pay_item_label: '單品初步報價查詢（可抵扣後續正式採購）',
+        pay_item_label: '單一紙品 FOB/CIF 報價查詢（下單可抵扣）',
         pay_choose_prompt: '請選擇你要使用的支付方式：',
         pay_m_card: '💳 信用卡 / 簽帳金融卡（Stripe）',
         pay_m_card_sub: '支援 Visa、Mastercard、Amex · 國際即時結帳',
@@ -1827,64 +1866,64 @@
         pay_m_direct_sub: '先送出查詢明細並取得專屬付款連結',
         pay_btn_back: '← 返回報價表單',
         pay_btn_confirm: '確認並產生訂單摘要',
-        o1_hint: '點擊查看「你的紙張，你的品牌」自有品牌影印紙方案',
+        o1_hint: '點擊查看「你的紙張，你的品牌」自有品牌影印紙 OEM 方案',
         btn_zoom: '放大檢視',
-        btn_view_case: '查看案例',
+        btn_view_case: '查看出口案例',
         img_placeholder_hint: '上傳照片至 GitHub images/ 後自動顯示'
       },
       zh_cn: {
-        top_notice: '中国情报 ＋ 中国落地执行 ｜ 独立供应商核实与供应链风险管控',
-        logo_sub: '运营与风险管控',
-        tagline: '你在中国值得信赖的外部运营与核查团队——防范空壳贸易商与以次充好、严守品质标准、保障跨境交付。',
+        top_notice: '中国 A4 复印纸与商业用纸出口 ｜ 自有品牌 OEM 贴牌与装柜品控（QC）',
+        logo_sub: '纸品出口・OEM 与品控',
+        tagline: '立足广东中山的中国纸品出口与 OEM 执行伙伴——专营 70/75/80gsm A4 复印纸、双胶/书写/不干胶标签与包装纸板，提供全程装柜监装保障。',
         nav_home: '首页',
-        nav_services: '风控与品检',
-        nav_sourcing: 'OEM 与寻源',
-        nav_matrix: '项目矩阵',
+        nav_sourcing: '纸品与 OEM 矩阵',
+        nav_services: '纸厂核查与装柜 QC',
+        nav_matrix: '出口规格与案例',
         nav_faq: '常见问题',
         nav_contact: '联系我们',
-        search_placeholder: '搜索验厂、品检、OEM、矩阵...',
-        hero_badge: '粤港澳大湾区 · 中国广东中山',
-        hero_title: '你在中国的实地运营与供应链风险管控团队',
-        hero_sub: '立足广东中山（粤港澳大湾区），协助核实真实工厂、在支付尾款前完成出货品检，并支持可靠的跨境采购与交付。',
+        search_placeholder: '搜索 A4 复印纸、80gsm、OEM、装柜...',
+        hero_badge: '粤港澳大湾区 · 中山与南沙／深圳出口港',
+        hero_title: '中国 A4 复印纸出口、自有品牌 OEM 定制与装柜品质管控',
+        hero_sub: '立足广东中山——直连合作造纸与裁切工厂，供应 70g / 75g / 80g A4 复印纸、双胶纸、打字纸、不干胶标签与包装纸板，提供 OEM 彩盒包装与 20GP / 40HQ 满柜监装。',
         bread_prefix: '当前位置：',
-        bread_home: '首页与联系',
-        pitch_heading: '立即与你的<span class="highlight">中国执行团队</span>合作',
-        pitch_p1: '无论你是海外中小企业主、工程公司、进口商或项目买家，缺乏本地把关的中国采购容易面临空壳贸易商、材质替换与交期延误等风险。',
-        pitch_p2: '我们不是只赚佣金的中间商。立足广东中山，我们提供严谨的实地验厂、出货前品检与包月外部运营管理。',
+        bread_home: 'A4 纸出口与快速报价',
+        pitch_heading: '直连中国源头工厂采购 <span class="highlight">A4 复印纸与商业印刷用纸</span>',
+        pitch_p1: '从中国进口复印纸或商业印刷用纸，最关键的是克重准确度、木浆白度、防潮包装以及高效率满柜装载。',
+        pitch_p2: '我们与广东配合紧密的裁切与包装纸厂直接对接，同时供应中性出口包装与自有品牌（OEM）贴牌定制，出货前严格实测克重并于港口现场监装。',
         card_wechat_title: '微信 / 直连账号',
         card_wechat_sub: '中国广东中山',
         card_phone_title: '电话 / WhatsApp',
         card_phone_sub: '支持英语 / 粤语 / 普通话',
         card_email_title: '直达邮箱',
-        card_email_sub: '24 小时内回复',
-        sec_services_title: '中国外部团队三大核心支柱',
-        sec_services_sub: '范围清晰、流程透明的本地执行，守护你的资金与供应链安全。',
-        qq_badge: '低门槛引流入口 · 单品 US$1',
-        qq_title: '只需 US$1 获取初步中国报价',
-        qq_desc: '1 种产品、1 项规格、1 个数量与 1 个目的国——查询中国指示性供应价格与初步采购评估（后续转正式采购可抵扣）。',
-        qq_cta_btn: '获取我的中国报价（US$1）',
+        card_email_sub: '24 小时 FOB / CIF 报价',
+        strip_label: '核心出口纸品矩阵：',
+        sec_services_title: '中国纸品出口与 OEM 执行三大支柱',
+        sec_services_sub: '源头纸厂直供、自有品牌包装定制，以及严格的出货前装柜品质把关。',
+        qq_badge: '低门槛查价 · 单一纸种 US$1',
+        qq_title: '只需 US$1 获取 A4 纸与商业用纸报价',
+        qq_desc: '1 种纸品、1 项克重／规格、1 个柜量与 1 个目的港——查询最新 FOB/CIF 报价与装柜方案（后续转正式订单可全额抵扣）。',
+        qq_cta_btn: '获取纸品报价（US$1）',
         qq_click_banner: '点击图片打开表单 →',
-        qq_fallback_sub: '点击打开 US$1 报价表单',
-        qq_disclaimer_short: '仅供初步参考。',
-        qq_modal_title: '中国产品初步报价申请 — US$1',
-        qq_modal_banner: '<strong>报价查询费：US$1.00</strong> —— 每次限 1 种产品、1 项规格、1 个数量与 1 个目的国；后续转正式采购可抵扣。仅供初步价格参考，非保证工厂合约报价或完整验厂。',
-        qq_lbl_product: '1. 你需要什么产品？ *',
-        qq_ph_product: '例如：12W LED 筒灯 / A4 80gsm 复印纸',
-        qq_lbl_specs: '2. 产品规格要求 *',
-        qq_ph_specs: '例如：AC110-240V、IP44、显指>80、自有 Logo',
-        qq_lbl_qty: '3. 预估采购数量 *',
-        qq_ph_qty: '例如：1,000 件 或 1 x 20GP',
+        qq_fallback_sub: '点击打开 US$1 纸品报价表单',
+        qq_disclaimer_short: '正式下单 20GP/40HQ 可抵扣。',
+        qq_modal_title: '中国纸品出口报价申请 — US$1',
+        qq_modal_banner: '<strong>报价查询费：US$1.00</strong> —— 每次限 1 种纸品、1 项克重／规格、1 个柜量与 1 个目的港；后续转正式订单可全额抵扣。',
+        qq_lbl_product: '1. 选择纸张品类 *',
+        qq_lbl_specs: '2. 包装与尺寸规格 *',
+        qq_ph_specs: '例如：A4、500张/包、5包/箱、中性包装或 OEM 贴牌',
+        qq_lbl_qty: '3. 预估采购柜量 *',
+        qq_ph_qty: '例如：1 x 20GP（约 1,560 箱）或 2 x 40HQ',
         qq_lbl_dest: '4. 目的国家／港口 *',
-        qq_ph_dest: '例如：斐济、法国、墨西哥',
-        qq_lbl_link: '5. 产品链接或参考说明（选填）',
-        qq_ph_link: '网址或型号／图片参考说明',
-        qq_lbl_email: '6. 你的电子邮箱 *',
-        qq_ph_email: 'buyer@company.com',
+        qq_ph_dest: '例如：维拉港、迪拜杰贝阿里、马尼拉、墨西哥',
+        qq_lbl_link: '5. 贸易条款或参考品牌（选填）',
+        qq_ph_link: '例如：FOB 南沙 或 CIF 目的港／对标品牌',
+        qq_lbl_email: '6. 你的电子邮箱或 WhatsApp *',
+        qq_ph_email: 'buyer@company.com / +86...',
         qq_btn_pay: '选择支付方式（US$1）→',
-        qq_btn_review: '预览申请摘要',
+        qq_btn_review: '预览报价申请摘要',
         qq_btn_contact: '改送至联系表单',
         pay_modal_title: '选择支付方式 — US$1.00',
-        pay_item_label: '单品初步报价查询（可抵扣后续正式采购）',
+        pay_item_label: '单一纸品 FOB/CIF 报价查询（下单可抵扣）',
         pay_choose_prompt: '请选择你要使用的支付方式：',
         pay_m_card: '💳 信用卡 / 借记卡（Stripe）',
         pay_m_card_sub: '支持 Visa、Mastercard、Amex · 国际即时结账',
@@ -1896,64 +1935,64 @@
         pay_m_direct_sub: '先提交查询明细并获取专属付款链接',
         pay_btn_back: '← 返回报价表单',
         pay_btn_confirm: '确认并生成订单摘要',
-        o1_hint: '点击查看「你的纸张，你的品牌」自有品牌复印纸方案',
+        o1_hint: '点击查看「你的纸张，你的品牌」自有品牌复印纸 OEM 方案',
         btn_zoom: '放大查看',
-        btn_view_case: '查看案例',
+        btn_view_case: '查看出口案例',
         img_placeholder_hint: '上传照片至 GitHub images/ 后自动显示'
       },
       es: {
-        top_notice: 'INTELIGENCIA EN CHINA + EJECUCIÓN EN CHINA ｜ Verificación Independiente y Control de Riesgos',
-        logo_sub: 'Operaciones y Control de Riesgos',
-        tagline: 'Su equipo externo de operaciones y verificación en China para prevenir fraudes, asegurar la calidad y proteger sus entregas.',
+        top_notice: 'EXPORTACIÓN DE PAPEL COPIA A4 Y PAPEL COMERCIAL DE CHINA ｜ OEM Marca Propia y Control de Carga',
+        logo_sub: 'Exportación de Papel, OEM y QC',
+        tagline: 'Su socio directo en Guangdong para exportación de papel copia A4 (70/75/80gsm), papeles comerciales y adhesivos, marca propia OEM y supervisión de carga.',
         nav_home: 'Inicio',
-        nav_services: 'Riesgos y QC',
-        nav_sourcing: 'OEM y Abastecimiento',
-        nav_matrix: 'Matriz de Proyectos',
+        nav_sourcing: 'Matriz de Papel y OEM',
+        nav_services: 'Auditoría y Carga QC',
+        nav_matrix: 'Especificaciones y Casos',
         nav_faq: 'Preguntas Frecuentes',
         nav_contact: 'Contacto',
-        search_placeholder: 'Buscar auditoría, QC, OEM...',
-        hero_badge: 'GRAN ÁREA DE LA BAHÍA · ZHONGSHAN, CHINA',
-        hero_title: 'Su Equipo Operativo y de Control de Riesgos en China',
-        hero_sub: 'Con base en Zhongshan, Guangdong, verificamos fabricantes reales, inspeccionamos cargas antes del pago final y respaldamos entregas transfronterizas.',
+        search_placeholder: 'Buscar papel A4, 80gsm, OEM, QC...',
+        hero_badge: 'GRAN ÁREA DE LA BAHÍA · ZHONGSHAN Y PUERTO NANSHA, CHINA',
+        hero_title: 'Exportación de Papel Copia A4, Marca Propia (OEM) y Control de Calidad',
+        hero_sub: 'Desde Zhongshan, Guangdong — Suministro directo de fábrica para papel copia A4 70/75/80gsm, offset, bond, adhesivo y cartulinas con empaque OEM y supervisión 20GP / 40HQ.',
         bread_prefix: 'Ubicación actual:',
-        bread_home: 'Inicio y Contacto',
-        pitch_heading: 'Asóciese Hoy con Su <span class="highlight">Equipo en China</span>',
-        pitch_p1: 'Comprar en China sin supervisión local expone a empresas intermediarias ficticias, cambios de material y retrasos costosos.',
-        pitch_p2: 'No somos un simple intermediario a comisión. Desde Zhongshan ofrecemos auditorías de fábrica, inspección previa al envío y gestión operativa mensual.',
+        bread_home: 'Exportación de Papel A4 y Cotización',
+        pitch_heading: 'Importe Directo <span class="highlight">Papel Copia A4 y Papel Comercial</span> Desde China',
+        pitch_p1: 'Importar papel de oficina o impresión desde China requiere control estricto de gramaje, blancura, protección contra humedad y carga optimizada de contenedores.',
+        pitch_p2: 'Trabajamos directamente con fábricas convertidoras auditadas en Guangdong, ofreciendo cajas neutras o marca propia (OEM) con inspección previa al embarque.',
         card_wechat_title: 'WeChat / ID Directo',
         card_wechat_sub: 'Zhongshan, Guangdong, China',
         card_phone_title: 'Teléfono / WhatsApp',
         card_phone_sub: 'Inglés / Cantonés / Mandarín',
         card_email_title: 'Correo Directo',
-        card_email_sub: 'Respuesta Ejecutiva en 24h',
-        sec_services_title: 'Tres Pilares de Nuestro Equipo en China',
-        sec_services_sub: 'Ejecución clara y estructurada para proteger su capital y cadena de suministro.',
-        qq_badge: 'ENTRADA RÁPIDA · US$1 / PRODUCTO',
-        qq_title: 'Cotización Inicial en China por Solo US$1',
-        qq_desc: '1 producto, 1 especificación, 1 cantidad y 1 destino — precio indicativo y revisión inicial (acreditable en pedidos formales).',
-        qq_cta_btn: 'Solicitar Cotización US$1',
+        card_email_sub: 'Cotizaciones FOB / CIF en 24h',
+        strip_label: 'Matriz Principal de Papeles:',
+        sec_services_title: 'Tres Pilares de Nuestra Ejecución en Papel y OEM',
+        sec_services_sub: 'Suministro directo de molino, empaque personalizado OEM y supervisión en puerto.',
+        qq_badge: 'CONSULTA RÁPIDA · US$1 / TIPO DE PAPEL',
+        qq_title: 'Cotización de Papel A4 y Comercial por Solo US$1',
+        qq_desc: '1 tipo de papel, 1 gramaje/tamaño, 1 cantidad de contenedor y 1 puerto destino — precios FOB/CIF indicativos (acreditables en pedidos formales).',
+        qq_cta_btn: 'Cotizar Papel (US$1)',
         qq_click_banner: 'Clic en la Imagen →',
         qq_fallback_sub: 'Clic para abrir formulario de US$1',
-        qq_disclaimer_short: 'Referencia indicativa.',
-        qq_modal_title: 'Solicitud de Cotización en China — US$1',
-        qq_modal_banner: '<strong>Tarifa de Cotización: US$1.00</strong> — Un producto, una especificación, una cantidad y un destino por solicitud. Acreditable en pedidos formales. Referencia indicativa únicamente.',
-        qq_lbl_product: '1. ¿Qué producto necesita? *',
-        qq_ph_product: 'Ej.: Downlight LED 12W / Papel copia A4 80gsm',
-        qq_lbl_specs: '2. Especificaciones del producto *',
-        qq_ph_specs: 'Ej.: AC110-240V, IP44, CRI>80, logo propio',
-        qq_lbl_qty: '3. Cantidad estimada *',
-        qq_ph_qty: 'Ej.: 1,000 uds o 1 x 20GP',
-        qq_lbl_dest: '4. País de destino *',
-        qq_ph_dest: 'Ej.: Fiyi, Francia, México',
-        qq_lbl_link: '5. Enlace o referencia (opcional)',
-        qq_ph_link: 'URL o nota de modelo/foto',
-        qq_lbl_email: '6. Su correo electrónico *',
-        qq_ph_email: 'comprador@empresa.com',
+        qq_disclaimer_short: 'Acreditable en pedido 20GP/40HQ.',
+        qq_modal_title: 'Solicitud de Cotización de Papel — US$1',
+        qq_modal_banner: '<strong>Tarifa de Consulta: US$1.00</strong> — Un tipo de papel, un gramaje/tamaño, una cantidad de contenedor y un puerto de destino. Acreditable en pedidos formales.',
+        qq_lbl_product: '1. Tipo de Papel *',
+        qq_lbl_specs: '2. Empaque y Tamaño *',
+        qq_ph_specs: 'Ej.: A4, 500 hojas/resma, 5 resmas/caja, Neutro o OEM',
+        qq_lbl_qty: '3. Cantidad Estimada de Contenedor *',
+        qq_ph_qty: 'Ej.: 1 x 20GP (1,560 cajas) o 2 x 40HQ',
+        qq_lbl_dest: '4. País / Puerto de Destino *',
+        qq_ph_dest: 'Ej.: Manzanillo, Callao, Valparaíso, Valencia',
+        qq_lbl_link: '5. Incoterm o Referencia (opcional)',
+        qq_ph_link: 'Ej.: FOB Nansha o CIF puerto destino',
+        qq_lbl_email: '6. Su Correo o WhatsApp *',
+        qq_ph_email: 'comprador@empresa.com / +34...',
         qq_btn_pay: 'Elegir Método de Pago (US$1) →',
         qq_btn_review: 'Revisar Resumen',
         qq_btn_contact: 'Enviar al Formulario de Contacto',
         pay_modal_title: 'Elegir Método de Pago — US$1.00',
-        pay_item_label: 'Consulta Indicativa por Producto (Acreditable)',
+        pay_item_label: 'Consulta FOB/CIF de Papel (Acreditable)',
         pay_choose_prompt: 'Seleccione su método de pago preferido:',
         pay_m_card: '💳 Tarjeta de Crédito / Débito (Stripe)',
         pay_m_card_sub: 'Visa, Mastercard, Amex · Pago internacional inmediato',
@@ -1967,11 +2006,10 @@
         pay_btn_confirm: 'Confirmar y Generar Resumen',
         o1_hint: 'Clic para Ver Detalles OEM de Papel de Copia Marca Propia',
         btn_zoom: 'Ampliar',
-        btn_view_case: 'Ver Caso',
+        btn_view_case: 'Ver Caso de Exportación',
         img_placeholder_hint: 'Se mostrará automáticamente tras subir la imagen a images/'
       }
     };
-
     const PAYMENT_CHANNEL_TEXT = {
       zh_tw: {
         paypalPrefix: 'PayPal 收款郵箱：',
@@ -1980,73 +2018,73 @@
         paypalDesc: '點擊下方按鈕將直接以你的 PayPal 收款郵箱帶入 US$1.00（USD）結帳參數跳轉至 PayPal 完成付款。',
         paypalBtn: '前往 PayPal 安全支付（US$1.00）→',
         qrTitle: '微信支付 & 支付寶收款二維碼（同一頁面掃碼）',
-        qrDesc: '請使用手機微信或支付寶掃描下方對應二維碼支付 US$1.00（約人民幣 7.2 元），付款備註請填寫你的信箱或產品名稱。點擊二維碼可放大檢視。',
+        qrDesc: '請使用手機微信或支付寶掃描下方對應二維碼支付 US$1.00（約人民幣 7.2 元），付款備註請填寫你的信箱或紙品規格。點擊二維碼可放大檢視。',
         wechatLabel: '微信支付 WeChat Pay',
         alipayLabel: '支付寶 Alipay',
         qrUploadHint: '上傳至 GitHub 後自動顯示',
         qrZoomHint: '點擊放大掃碼',
         directTitle: '付款連結 / 客服人工對接',
-        directDesc: '若你需要專案報價單、多品項打包或指定收款連結，請點擊下方按鈕將已填寫的產品明細帶入聯絡表單，我們將在 24 小時內回覆。',
+        directDesc: '若你需要多紙種拼櫃報價單或指定收款連結，請點擊下方按鈕將已填寫的紙品明細帶入聯絡表單，我們將在 24 小時內回覆。',
         directBtn: '帶入聯絡表單並取得付款連結 →',
-        confirmedTitle: '已確認支付方式與訂單摘要（US$1.00）',
-        copyBtn: '複製訂單摘要',
+        confirmedTitle: '已確認支付方式與紙品報價摘要（US$1.00）',
+        copyBtn: '複製報價摘要',
         toContactBtn: '帶入聯絡表單送出 →',
-        copiedAlert: '已複製訂單摘要。'
+        copiedAlert: '已複製報價摘要。'
       },
       zh_cn: {
         paypalPrefix: 'PayPal 收款邮箱：',
-        cardUnderConstruction: '建設中.......請先用其他方式支付',
+        cardUnderConstruction: '建设中.......请先用其他方式支付',
         paypalTitle: 'PayPal 国际安全结账通道',
         paypalDesc: '点击下方按钮将直接以你的 PayPal 收款邮箱带入 US$1.00（USD）结账参数跳转至 PayPal 完成付款。',
         paypalBtn: '前往 PayPal 安全支付（US$1.00）→',
         qrTitle: '微信支付 & 支付宝收款二维码（同一页面扫码）',
-        qrDesc: '请使用手机微信或支付宝扫描下方对应二维码支付 US$1.00（约人民币 7.2 元），付款备注请填写你的邮箱或产品名称。点击二维码可放大查看。',
+        qrDesc: '请使用手机微信或支付宝扫描下方对应二维码支付 US$1.00（约人民币 7.2 元），付款备注请填写你的邮箱或纸品规格。点击二维码可放大查看。',
         wechatLabel: '微信支付 WeChat Pay',
         alipayLabel: '支付宝 Alipay',
         qrUploadHint: '上传至 GitHub 后自动显示',
         qrZoomHint: '点击放大扫码',
         directTitle: '付款链接 / 客服人工对接',
-        directDesc: '若你需要项目报价单、多品项打包或指定收款链接，请点击下方按钮将已填写的产品明细带入联系表单，我们将在 24 小时内回复。',
+        directDesc: '若你需要多纸种拼柜报价单或指定收款链接，请点击下方按钮将已填写的纸品明细带入联系表单，我们将在 24 小时内回复。',
         directBtn: '带入联系表单并获取付款链接 →',
-        confirmedTitle: '已确认支付方式与订单摘要（US$1.00）',
-        copyBtn: '复制订单摘要',
+        confirmedTitle: '已确认支付方式与纸品报价摘要（US$1.00）',
+        copyBtn: '复制报价摘要',
         toContactBtn: '带入联系表单提交 →',
-        copiedAlert: '已复制订单摘要。'
+        copiedAlert: '已复制报价摘要。'
       },
       en: {
         paypalPrefix: 'PayPal Receiving Email: ',
-        cardUnderConstruction: '建設中.......請先用其他方式支付',
+        cardUnderConstruction: 'Under construction — please use PayPal, QR, or Direct Desk.',
         paypalTitle: 'PayPal Secure Gateway',
         paypalDesc: 'Click below to launch PayPal checkout for US$1.00 (USD) using your configured PayPal receiving email.',
         paypalBtn: 'Proceed to PayPal Checkout (US$1.00) →',
         qrTitle: 'WeChat Pay & Alipay QR Codes (Side-by-Side)',
-        qrDesc: 'Scan either QR code below with WeChat or Alipay to pay US$1.00 (~RMB 7.2). Include your email or product name in the payment note. Click any QR code to zoom.',
+        qrDesc: 'Scan either QR code below with WeChat or Alipay to pay US$1.00 (~RMB 7.2). Include your email or paper grade in the payment note. Click any QR code to zoom.',
         wechatLabel: 'WeChat Pay',
         alipayLabel: 'Alipay',
         qrUploadHint: 'Displays once uploaded to GitHub',
         qrZoomHint: 'Click to zoom QR',
         directTitle: 'Payment Link / Direct Desk',
-        directDesc: 'Prefer an invoice link or multi-item bundle? Transfer your filled product details into our contact form and receive a direct payment link within 24 hours.',
+        directDesc: 'Prefer a multi-grade container quote or direct payment link? Transfer your filled paper specs into our contact form and receive a response within 24 hours.',
         directBtn: 'Send to Contact Form for Payment Link →',
-        confirmedTitle: 'Payment Method Confirmed & Order Summary (US$1.00)',
-        copyBtn: 'Copy Order Summary',
+        confirmedTitle: 'Payment Method Confirmed & Paper Quote Summary (US$1.00)',
+        copyBtn: 'Copy Quote Summary',
         toContactBtn: 'Send to Contact Form →',
-        copiedAlert: 'Order summary copied.'
+        copiedAlert: 'Quote summary copied.'
       },
       es: {
         paypalPrefix: 'Correo receptor PayPal: ',
-        cardUnderConstruction: '建設中.......請先用其他方式支付',
+        cardUnderConstruction: 'En construcción — por favor use PayPal, QR o Contacto Directo.',
         paypalTitle: 'Pasarela Segura PayPal',
         paypalDesc: 'Haga clic abajo para abrir el pago de US$1.00 (USD) en PayPal vinculado a su correo receptor.',
         paypalBtn: 'Ir al Pago con PayPal (US$1.00) →',
         qrTitle: 'Códigos QR de WeChat Pay y Alipay (En la Misma Vista)',
-        qrDesc: 'Escanee cualquiera de los códigos QR con WeChat o Alipay para pagar US$1.00 (~RMB 7.2). Indique su correo o producto en la nota. Haga clic para ampliar.',
+        qrDesc: 'Escanee cualquiera de los códigos QR con WeChat o Alipay para pagar US$1.00 (~RMB 7.2). Indique su correo o tipo de papel en la nota.',
         wechatLabel: 'WeChat Pay',
         alipayLabel: 'Alipay',
         qrUploadHint: 'Se mostrará al subir a GitHub',
         qrZoomHint: 'Clic para ampliar QR',
         directTitle: 'Enlace de Pago / Atención Directa',
-        directDesc: '¿Prefiere un enlace de pago directo? Pase los datos de su producto al formulario de contacto y le responderemos en 24 horas.',
+        directDesc: '¿Prefiere cotizar varios tipos de papel en un contenedor? Pase los datos al formulario de contacto y le responderemos en 24 horas.',
         directBtn: 'Enviar al Formulario de Contacto →',
         confirmedTitle: 'Método Confirmado y Resumen (US$1.00)',
         copyBtn: 'Copiar Resumen',
@@ -2054,103 +2092,100 @@
         copiedAlert: 'Resumen copiado.'
       }
     };
-
     const PRIVATE_LABEL_PAPER_CONTENT = {
       zh_tw: {
-        title: '你的紙張，你的品牌。打造專屬自有品牌影印紙',
+        title: '你的紙張，你的品牌。打造專屬自有品牌影印紙（OEM）',
         html: `
-          <h1>你的紙張，你的品牌。打造專屬自有品牌影印紙</h1>
-          <p><strong>頻道板塊：</strong>OEM 與尋源 &raquo; 辦公用紙與商業印刷</p>
-          <h2>一、 為什麼做自有品牌影印紙？</h2>
+          <h1>你的紙張，你的品牌。打造專屬自有品牌影印紙（OEM）</h1>
+          <p><strong>頻道板塊：</strong>紙品與 OEM 矩陣 &raquo; A4 影印紙與商業用紙</p>
+          <h2>一、 標準出口規格與櫃容參數</h2>
           <ul>
-            <li><strong>建立品牌辨識度：</strong>在辦公室、校園、政府標案或零售通路使用自家品牌包裝，擺脫同質化價格戰。</li>
-            <li><strong>規格與成本可控：</strong>依目標市場需求設定克重（如 70gsm / 75gsm / 80gsm）、尺寸（A4 / Letter / Legal）與白度／挺度等級。</li>
-            <li><strong>出口包裝在地化：</strong>依目的國語言與條碼規範印製彩盒／牛皮紙箱，提升終端陳列與物流辨識效率。</li>
+            <li><strong>克重選擇：</strong>70gsm / 75gsm / 80gsm（100% 原生木漿／高白度配方，ISO 白度 98%–104%）。</li>
+            <li><strong>標準包裝：</strong>每包 500 張（防潮覆膜包裝紙），每箱 5 包或 10 包加厚瓦楞外箱。</li>
+            <li><strong>20GP 裝櫃量：</strong>無托盤散裝約 <strong>1,560–1,600 箱</strong>（7,800–8,000 包），1 個 20 尺櫃即可啟動自有品牌貼牌。</li>
           </ul>
-          <h2>二、 我們的中國端執行重點</h2>
+          <h2>二、 我們的廣東紙廠執行與品控保障</h2>
           <ul>
-            <li><strong>供應商與產能核實：</strong>篩選具備穩定造紙／裁切／包裝能力的工廠，避免純貿易商層層轉包。</li>
-            <li><strong>出貨前品質抽檢：</strong>核對單張克重、裁切尺寸精度、包裝密封性、箱嘜資訊與裝櫃數量。</li>
-            <li><strong>報價與合作路徑：</strong>先透過 <strong>US$1 初步報價</strong>確認基礎價格區間，再進入多廠比價、打樣核樣與正式驗廠品檢。</li>
+            <li><strong>包裝在地化印刷：</strong>依目的國語言（英／法／西／阿語）、條碼與箱嘜規範印製專屬包裝紙與外箱。</li>
+            <li><strong>出貨前實測品檢：</strong>逐批核對單張克重、裁切尺寸精度（無紙粉、雙面高速列印不卡紙）與含水率。</li>
+            <li><strong>南沙／深圳港現場監裝：</strong>全程清點箱數、檢查空櫃乾燥度、拍攝封條與裝櫃報告。</li>
           </ul>
           <div style="margin-top:18px;">
-            <button type="button" class="btn-gold-cta" onclick="closeModal('infoModal');jumpToContact('Private Label Copy Paper OEM');">申請自有品牌影印紙方案 →</button>
+            <button type="button" class="btn-gold-cta" onclick="closeModal('infoModal');jumpToContact('Private Label');">申請自有品牌影印紙 OEM 報價 →</button>
           </div>
         `
       },
       zh_cn: {
-        title: '你的纸张，你的品牌。打造专属自有品牌复印纸',
+        title: '你的纸张，你的品牌。打造专属自有品牌复印纸（OEM）',
         html: `
-          <h1>你的纸张，你的品牌。打造专属自有品牌复印纸</h1>
-          <p><strong>频道板块：</strong>OEM 与寻源 &raquo; 办公用纸与商业印刷</p>
-          <h2>一、 为什么做自有品牌复印纸？</h2>
+          <h1>你的纸张，你的品牌。打造专属自有品牌复印纸（OEM）</h1>
+          <p><strong>频道板块：</strong>纸品与 OEM 矩阵 &raquo; A4 复印纸与商业用纸</p>
+          <h2>一、 标准出口规格与柜容参数</h2>
           <ul>
-            <li><strong>建立品牌辨识度：</strong>在办公、政企采购或渠道分销中使用自有品牌包装，减少同质化竞争。</li>
-            <li><strong>规格与成本可控：</strong>按目标市场需求设定克重（如 70gsm / 75gsm / 80gsm）、规格（A4 / Letter / Legal）与纸张表现。</li>
-            <li><strong>出口包装本地化：</strong>按目的国语言、条码与箱规印刷包装，便于渠道销售与集装箱装运。</li>
+            <li><strong>克重选择：</strong>70gsm / 75gsm / 80gsm（100% 原生木浆／高白度配方，ISO 白度 98%–104%）。</li>
+            <li><strong>标准包装：</strong>每包 500 张（防潮覆膜包装纸），每箱 5 包或 10 包加厚瓦楞外箱。</li>
+            <li><strong>20GP 装柜量：</strong>无托盘散装约 <strong>1,560–1,600 箱</strong>（7,800–8,000 包），1 个 20 尺柜即可启动自有品牌贴牌。</li>
           </ul>
-          <h2>二、 我们的中国端执行重点</h2>
+          <h2>二、 我们的广东纸厂执行与品控保障</h2>
           <ul>
-            <li><strong>供应商与产能核实：</strong>核查实际裁切与包装产能，降低中间转包风险。</li>
-            <li><strong>出货前品质抽检：</strong>核对克重、尺寸、包装完整度、唛头与装柜清点。</li>
-            <li><strong>低门槛起步：</strong>可先使用 <strong>US$1 初步报价</strong>了解基础价格区间，再推进深度比价与验厂品检。</li>
+            <li><strong>包装本地化印刷：</strong>按目的国语言（英／法／西／阿语）、条码与箱唛规范印制专属包装纸与外箱。</li>
+            <li><strong>出货前实测品检：</strong>逐批核对单张克重、裁切尺寸精度（无纸粉、双面高速打印不卡纸）与含水率。</li>
+            <li><strong>南沙／深圳港现场监装：</strong>全程清点箱数、检查空柜干燥度、拍摄封条与装柜报告。</li>
           </ul>
           <div style="margin-top:18px;">
-            <button type="button" class="btn-gold-cta" onclick="closeModal('infoModal');jumpToContact('Private Label Copy Paper OEM');">申请自有品牌复印纸方案 →</button>
+            <button type="button" class="btn-gold-cta" onclick="closeModal('infoModal');jumpToContact('Private Label');">申请自有品牌复印纸 OEM 报价 →</button>
           </div>
         `
       },
       en: {
-        title: 'Your Paper, Your Brand — Private Label Copy Paper OEM',
+        title: 'Your Paper, Your Brand — Private Label A4 Copy Paper OEM',
         html: `
-          <h1>Your Paper, Your Brand — Private Label Copy Paper OEM</h1>
-          <p><strong>Channel Section:</strong> OEM &amp; Sourcing &raquo; Office Paper &amp; Commercial Printing</p>
-          <h2>1. Why Launch Private Label Copy Paper?</h2>
+          <h1>Your Paper, Your Brand — Private Label A4 Copy Paper OEM</h1>
+          <p><strong>Channel Section:</strong> Paper &amp; OEM Matrix &raquo; A4 Copy Paper</p>
+          <h2>1. Standard Export Specifications &amp; Container Load</h2>
           <ul>
-            <li><strong>Brand Ownership:</strong> Build recurring brand equity across office supply, corporate, institutional, and retail channels.</li>
-            <li><strong>Tailored Specs:</strong> Align gsm weight (e.g., 70 / 75 / 80 gsm), sheet size (A4 / Letter / Legal), and performance grades with local demand.</li>
-            <li><strong>Export-Ready Packaging:</strong> Localize ream wrappers and master cartons with target-market language, barcodes, and shipping marks.</li>
+            <li><strong>Grammage Options:</strong> 70gsm, 75gsm &amp; 80gsm (100% virgin wood pulp / high-brightness grades, 98%–104% ISO whiteness).</li>
+            <li><strong>Standard Packing:</strong> 500 sheets/ream (moisture-resistant PE-coated wrapper), 5 reams/box or 10 reams/box heavy-duty export carton.</li>
+            <li><strong>20GP Container Load:</strong> Approx. <strong>1,560–1,600 boxes</strong> (7,800–8,000 reams) unpalletized — OEM branding starts from 1 × 20GP.</li>
           </ul>
-          <h2>2. How Our China Team Supports Execution</h2>
+          <h2>2. Guangdong Mill Execution &amp; Loading QC</h2>
           <ul>
-            <li><strong>Supplier Screening:</strong> Verify real converting, wrapping, and carton capabilities before committing deposits.</li>
-            <li><strong>Pre-Shipment QC:</strong> Inspect gsm/dimensions, wrapper sealing, carton strength, and container loading counts.</li>
-            <li><strong>Step-by-Step Path:</strong> Start with a <strong>US$1 Quick Quote</strong> for an indicative price range, then advance to supplier comparison, samples, and full QC.</li>
+            <li><strong>Localized OEM Artwork:</strong> Custom wrapper and outer carton printing with target-market languages, barcodes, and shipping marks.</li>
+            <li><strong>Pre-Shipment Spec Verification:</strong> Digital gsm testing, precision rotary cut verification (jam-free double-sided printing), and moisture checks.</li>
+            <li><strong>Port Container Supervision:</strong> On-site tally and seal verification at Nansha / Shenzhen ports with full photo &amp; video proof.</li>
           </ul>
           <div style="margin-top:18px;">
-            <button type="button" class="btn-gold-cta" onclick="closeModal('infoModal');jumpToContact('Private Label Copy Paper OEM');">Request Private Label Paper Quote →</button>
+            <button type="button" class="btn-gold-cta" onclick="closeModal('infoModal');jumpToContact('Private Label');">Request Private Label Copy Paper Quote →</button>
           </div>
         `
       },
       es: {
-        title: 'Su Papel, Su Marca — Papel de Copia Marca Propia (OEM)',
+        title: 'Su Papel, Su Marca — Papel Copia A4 Marca Propia (OEM)',
         html: `
-          <h1>Su Papel, Su Marca — Papel de Copia Marca Propia (OEM)</h1>
-          <p><strong>Sección:</strong> OEM y Abastecimiento &raquo; Papel de Oficina e Impresión Comercial</p>
-          <h2>1. Ventajas de la Marca Propia</h2>
+          <h1>Su Papel, Su Marca — Papel Copia A4 Marca Propia (OEM)</h1>
+          <p><strong>Sección:</strong> Matriz de Papel y OEM &raquo; Papel Copia A4</p>
+          <h2>1. Especificaciones Estándar y Carga de Contenedor</h2>
           <ul>
-            <li><strong>Identidad de Marca:</strong> Posicione su propia marca en oficinas, licitaciones y distribución comercial.</li>
-            <li><strong>Especificaciones a Medida:</strong> Ajuste gramaje (70 / 75 / 80 gsm), formato (A4 / Letter / Legal) y empaque según su mercado.</li>
-            <li><strong>Empaque de Exportación:</strong> Adapte idiomas, códigos de barras y marcas de envío para el país de destino.</li>
+            <li><strong>Gramajes:</strong> 70gsm, 75gsm y 80gsm (100% pulpa virgen / alta blancura 98%–104% ISO).</li>
+            <li><strong>Empaque Estándar:</strong> 500 hojas/resma (envoltorio antihumedad), 5 o 10 resmas por caja reforzada de exportación.</li>
+            <li><strong>Carga 20GP:</strong> Aprox. <strong>1,560–1,600 cajas</strong> (7,800–8,000 resmas) sin pallets — Marca propia desde 1 × 20GP.</li>
           </ul>
-          <h2>2. Ejecución en China</h2>
+          <h2>2. Ejecución en Fábrica y Control de Carga</h2>
           <ul>
-            <li><strong>Verificación de Proveedores:</strong> Confirmamos capacidad real de corte y empaque antes de avanzar.</li>
-            <li><strong>Control de Calidad Previo al Embarque:</strong> Revisamos gramaje, medidas, sellado, cajas y carga de contenedor.</li>
-            <li><strong>Inicio Ágil:</strong> Comience con una <strong>Cotización Rápida de US$1</strong> para obtener un rango indicativo antes de pasar a auditoría o pedido formal.</li>
+            <li><strong>Diseño OEM Localizado:</strong> Impresión personalizada en español/inglés con códigos de barras y marcas de embarque.</li>
+            <li><strong>Inspección Previa al Embarque:</strong> Control de gramaje real, corte de precisión y resistencia de cajas.</li>
+            <li><strong>Supervisión en Puerto:</strong> Conteo completo y sellado de contenedor 20GP/40HQ con reporte fotográfico y video.</li>
           </ul>
           <div style="margin-top:18px;">
-            <button type="button" class="btn-gold-cta" onclick="closeModal('infoModal');jumpToContact('Private Label Copy Paper OEM');">Solicitar Propuesta OEM de Papel →</button>
+            <button type="button" class="btn-gold-cta" onclick="closeModal('infoModal');jumpToContact('Private Label');">Solicitar Propuesta OEM de Papel A4 →</button>
           </div>
         `
       }
     };
-
     function setLang(lang, btnEl) {
       currentLang = lang;
       document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
       if (btnEl) btnEl.classList.add('active');
-
       const dict = I18N[lang] || I18N.en;
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
@@ -2164,7 +2199,6 @@
           el.setAttribute('placeholder', dict[key]);
         }
       });
-
       renderPaymentDetailPanel();
       updatePaymentSummaryHeader();
       const infoModal = document.getElementById('infoModal');
@@ -2172,12 +2206,10 @@
         openPrivateLabelPaperModal();
       }
     }
-
     function switchTab(tabId, btnEl) {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
       const target = document.getElementById('tab-' + tabId);
       if (target) target.classList.add('active');
-
       document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
       if (btnEl) {
         btnEl.classList.add('active');
@@ -2185,7 +2217,6 @@
         if (bc) bc.textContent = btnEl.textContent.trim();
       }
     }
-
     function jumpToContact(serviceHint) {
       const contactBtn = Array.from(document.querySelectorAll('.nav-btn')).find(b => b.getAttribute('onclick')?.includes("'contact'"));
       switchTab('contact', contactBtn || null);
@@ -2203,28 +2234,28 @@
       const sec = document.getElementById('inquiryFormSection');
       if (sec) sec.scrollIntoView({ behavior: 'smooth' });
     }
-
     function openPrivateLabelPaperModal() {
-      const payload = PRIVATE_LABEL_PAPER_CONTENT[currentLang] || PRIVATE_LABEL_PAPER_CONTENT.zh_tw;
+      const payload = PRIVATE_LABEL_PAPER_CONTENT[currentLang] || PRIVATE_LABEL_PAPER_CONTENT.en;
       const modal = document.getElementById('infoModal');
       modal.dataset.mode = 'paper_oem';
       document.getElementById('infoModalTitle').textContent = payload.title;
       document.getElementById('infoModalBody').innerHTML = payload.html;
       modal.classList.add('open');
     }
-
     function openCaseDoc(path, title) {
       const modal = document.getElementById('infoModal');
       modal.dataset.mode = 'case_doc';
-      document.getElementById('infoModalTitle').textContent = title || 'Case Study';
+      document.getElementById('infoModalTitle').textContent = title || 'Export Case Study';
       document.getElementById('infoModalBody').innerHTML = `
-        <h1>${title || 'Case Study'}</h1>
-        <p><strong>Reference File:</strong> <code>${path}</code></p>
-        <p>This case record is stored in your repository under <code>${path}</code>. Upload or view the markdown file in your GitHub repository for full project notes.</p>
+        <h1>${title || 'A4 Copy Paper 20GP Export Case'}</h1>
+        <p><strong>Shipment Summary:</strong> 1,596 Cartons (19.965 MT) A4 Copy Paper exported from Nansha Port, Guangdong.</p>
+        <ul>
+          <li><strong>Scope:</strong> Mill verification, pre-shipment grammage &amp; carton inspection, full floor-loaded 20GP container tally, and export customs documentation.</li>
+          <li><strong>Repository Record:</strong> <code>${path}</code></li>
+        </ul>
       `;
       modal.classList.add('open');
     }
-
     function openImageModal(src, title) {
       document.getElementById('imageModalTitle').textContent = title || 'Image Preview';
       const img = document.getElementById('imageModalImg');
@@ -2232,13 +2263,11 @@
       img.alt = title || 'Preview';
       document.getElementById('imageModal').classList.add('open');
     }
-
     function openQuickQuoteModal() {
       const preview = document.getElementById('qqPreviewBox');
       if (preview) preview.classList.remove('visible');
       document.getElementById('quickQuoteModal').classList.add('open');
     }
-
     function openPaymentModalFromQuote() {
       closeModal('quickQuoteModal');
       updatePaymentSummaryHeader();
@@ -2247,12 +2276,10 @@
       if (confirmBox) confirmBox.classList.remove('visible');
       document.getElementById('paymentModal').classList.add('open');
     }
-
     function backToQuoteModal() {
       closeModal('paymentModal');
       document.getElementById('quickQuoteModal').classList.add('open');
     }
-
     function selectPaymentMethod(methodKey, btnEl) {
       selectedPayMethod = methodKey;
       document.querySelectorAll('.pay-method-btn').forEach(b => b.classList.remove('selected'));
@@ -2261,7 +2288,6 @@
       if (confirmBox) confirmBox.classList.remove('visible');
       renderPaymentDetailPanel();
     }
-
     function updatePaymentSummaryHeader() {
       const p = (document.getElementById('qqProduct')?.value || '').trim();
       const q = (document.getElementById('qqQty')?.value || '').trim();
@@ -2270,20 +2296,18 @@
       if (!el) return;
       const parts = [p, q, d].filter(Boolean);
       const fallbackByLang = {
-        zh_tw: '尚未填寫產品明細（可先選支付方式或返回填寫）',
-        zh_cn: '尚未填写产品明细（可先选支付方式或返回填写）',
-        en: 'No product details entered yet (select a method or go back)',
-        es: 'Sin detalles de producto aún (elija un método o vuelva atrás)'
+        zh_tw: '尚未填寫櫃量與目的港（可先選支付方式或返回填寫）',
+        zh_cn: '尚未填写柜量与目的港（可先选支付方式或返回填写）',
+        en: 'Enter container qty & port (or select payment method)',
+        es: 'Indique cantidad y puerto (o elija método de pago)'
       };
       el.textContent = parts.length ? parts.join(' · ') : (fallbackByLang[currentLang] || fallbackByLang.en);
     }
-
     function renderPaymentDetailPanel() {
       const panel = document.getElementById('payDetailPanel');
       if (!panel) return;
       const t = PAYMENT_CHANNEL_TEXT[currentLang] || PAYMENT_CHANNEL_TEXT.en;
       const paypalEmail = (PAYMENT_GATEWAY_CONFIG.paypalRecipientEmail || '').trim();
-
       if (selectedPayMethod === 'paypal') {
         panel.innerHTML = `
           <div class="pay-channel-header">
@@ -2340,18 +2364,14 @@
         `;
       }
     }
-
     function buildPayPalCheckoutUrl() {
       const customUrl = (PAYMENT_GATEWAY_CONFIG.paypalCheckoutUrl || '').trim();
       if (customUrl) return customUrl;
-
       const recipient = (PAYMENT_GATEWAY_CONFIG.paypalRecipientEmail || '').trim();
       if (!recipient) return '';
-
-      const product = (document.getElementById('qqProduct')?.value || 'China Indicative Price Check').trim();
-      const qty = (document.getElementById('qqQty')?.value || '1').trim();
+      const product = (document.getElementById('qqProduct')?.value || 'A4 Copy Paper Quote').trim();
+      const qty = (document.getElementById('qqQty')?.value || '1x20GP').trim();
       const itemName = `${product} (${qty}) - US$1 Quote`;
-
       const params = new URLSearchParams({
         cmd: '_xclick',
         business: recipient,
@@ -2360,10 +2380,8 @@
         currency_code: 'USD',
         no_shipping: '1'
       });
-
       return `https://www.paypal.com/cgi-bin/webscr?${params.toString()}`;
     }
-
     function launchGatewayCheckout(channel) {
       if (channel === 'paypal') {
         const url = buildPayPalCheckoutUrl();
@@ -2374,7 +2392,6 @@
         }
       }
     }
-
     function getPaymentMethodLabel(methodKey) {
       const dict = I18N[currentLang] || I18N.en;
       const map = {
@@ -2385,7 +2402,6 @@
       };
       return map[methodKey] || methodKey;
     }
-
     function buildLocalizedQuoteSummary(payMethodLabel) {
       const product = (document.getElementById('qqProduct')?.value || '').trim() || 'N/A';
       const specs = (document.getElementById('qqSpecs')?.value || '').trim() || 'N/A';
@@ -2393,59 +2409,57 @@
       const dest = (document.getElementById('qqDest')?.value || '').trim() || 'N/A';
       const link = (document.getElementById('qqLink')?.value || '').trim() || 'N/A';
       const email = (document.getElementById('qqEmail')?.value || '').trim() || 'N/A';
-
       if (currentLang === 'zh_tw') {
         return [
-          '【US$1 中國初步報價申請】',
-          `1. 產品：${product}`,
-          `2. 規格：${specs}`,
-          `3. 預估數量：${qty}`,
+          '【US$1 中國紙品出口報價申請】',
+          `1. 紙張品類：${product}`,
+          `2. 包裝與規格：${specs}`,
+          `3. 預估櫃量：${qty}`,
           `4. 目的國家／港口：${dest}`,
-          `5. 連結／參考：${link}`,
-          `6. 電子信箱：${email}`,
+          `5. 貿易條款／參考：${link}`,
+          `6. 聯絡信箱／WhatsApp：${email}`,
           ...(payMethodLabel ? [`支付方式：${payMethodLabel}`] : []),
-          '查詢費用：US$1.00（後續轉正式採購可抵扣；僅供初步價格參考）'
+          '查詢費用：US$1.00（後續轉正式訂單可全額抵扣）'
         ].join('\n');
       }
       if (currentLang === 'zh_cn') {
         return [
-          '【US$1 中国初步报价申请】',
-          `1. 产品：${product}`,
-          `2. 规格：${specs}`,
-          `3. 预估数量：${qty}`,
+          '【US$1 中国纸品出口报价申请】',
+          `1. 纸张品类：${product}`,
+          `2. 包装与规格：${specs}`,
+          `3. 预估柜量：${qty}`,
           `4. 目的国家／港口：${dest}`,
-          `5. 链接／参考：${link}`,
-          `6. 电子邮箱：${email}`,
+          `5. 贸易条款／参考：${link}`,
+          `6. 联系邮箱／WhatsApp：${email}`,
           ...(payMethodLabel ? [`支付方式：${payMethodLabel}`] : []),
-          '查询费用：US$1.00（后续转正式采购可抵扣；仅供初步价格参考）'
+          '查询费用：US$1.00（后续转正式订单可全额抵扣）'
         ].join('\n');
       }
       if (currentLang === 'es') {
         return [
-          '[Solicitud de Cotización Rápida en China - US$1]',
-          `1. Producto: ${product}`,
-          `2. Especificaciones: ${specs}`,
-          `3. Cantidad estimada: ${qty}`,
+          '[Solicitud de Cotización de Papel en China - US$1]',
+          `1. Tipo de Papel: ${product}`,
+          `2. Empaque y Tamaño: ${specs}`,
+          `3. Cantidad de Contenedor: ${qty}`,
           `4. Destino: ${dest}`,
-          `5. Enlace / Referencia: ${link}`,
-          `6. Correo: ${email}`,
+          `5. Incoterm / Referencia: ${link}`,
+          `6. Correo / WhatsApp: ${email}`,
           ...(payMethodLabel ? [`Método de pago: ${payMethodLabel}`] : []),
-          'Tarifa: US$1.00 (Acreditable en pedidos formales; referencia indicativa)'
+          'Tarifa: US$1.00 (Acreditable en pedidos formales)'
         ].join('\n');
       }
       return [
-        '[US$1 China Quick Quote Request]',
-        `1. Product: ${product}`,
-        `2. Specs: ${specs}`,
-        `3. Estimated Quantity: ${qty}`,
-        `4. Destination: ${dest}`,
-        `5. Link / Reference: ${link}`,
-        `6. Email: ${email}`,
+        '[US$1 China Paper Quote Request]',
+        `1. Paper Grade: ${product}`,
+        `2. Packaging & Size Specs: ${specs}`,
+        `3. Estimated Container Qty: ${qty}`,
+        `4. Destination Country / Port: ${dest}`,
+        `5. Trade Term / Reference: ${link}`,
+        `6. Email / WhatsApp: ${email}`,
         ...(payMethodLabel ? [`Payment Method: ${payMethodLabel}`] : []),
-        'Fee: US$1.00 (Creditable toward formal sourcing; indicative price check only)'
+        'Fee: US$1.00 (Creditable toward formal container order)'
       ].join('\n');
     }
-
     function confirmPaymentSelection() {
       const t = PAYMENT_CHANNEL_TEXT[currentLang] || PAYMENT_CHANNEL_TEXT.en;
       const methodLabel = getPaymentMethodLabel(selectedPayMethod);
@@ -2462,36 +2476,30 @@
       `;
       box.classList.add('visible');
     }
-
     function closeModal(id) {
       const el = document.getElementById(id);
       if (el) el.classList.remove('open');
     }
-
     function markMissingImage(imgEl) {
       const wrap = imgEl.closest('.proof-img-wrap, .quote-visual-trigger');
       if (wrap) wrap.classList.add('is-missing');
     }
-
     function markMissingQr(imgEl) {
       const wrap = imgEl.closest('.qr-img-frame');
       if (wrap) wrap.classList.add('is-missing');
     }
-
     function getProofTitle(key) {
       const map = {
-        proof1: 'On-Site Factory Audit & Production Check',
-        proof2: 'Pre-Shipment QC & Equipment Testing',
-        proof3: 'Container Loading & Cross-Border Follow-Through'
+        proof1: 'Converting Mill & Slitting Line Audit',
+        proof2: '20GP Container Loading & Carton Tally (A4 Copy Paper)',
+        proof3: 'Grammage, Packaging & Port Dispatch QC'
       };
       return map[key] || 'Field Proof';
     }
-
     function getCaseTitle(key) {
-      const map = { paper: 'Supply Chain & OEM Case Study' };
+      const map = { paper: 'A4 Copy Paper 20GP Export & Loading Supervision Case' };
       return map[key] || 'Case Study';
     }
-
     function filterMatrix(cat, chipEl) {
       document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
       if (chipEl) chipEl.classList.add('active');
@@ -2503,15 +2511,13 @@
         }
       });
     }
-
     function handleSearch(e) {
       if (e.key === 'Enter') triggerSearch();
     }
-
     function triggerSearch() {
       const q = (document.getElementById('searchInput')?.value || '').trim().toLowerCase();
       if (!q) return;
-      if (q.includes('paper') || q.includes('oem') || q.includes('紙') || q.includes('纸')) {
+      if (q.includes('paper') || q.includes('oem') || q.includes('a4') || q.includes('gsm') || q.includes('紙') || q.includes('纸')) {
         const btn = Array.from(document.querySelectorAll('.nav-btn')).find(b => b.getAttribute('onclick')?.includes("'products'"));
         switchTab('products', btn || null);
       } else if (q.includes('1') || q.includes('quote') || q.includes('報價') || q.includes('报价')) {
@@ -2526,7 +2532,6 @@
         switchTab('matrix', btn || null);
       }
     }
-
     function handleQuickQuoteSubmit(e) {
       e.preventDefault();
       const summaryText = buildLocalizedQuoteSummary('');
@@ -2541,21 +2546,17 @@
       `;
       box.classList.add('visible');
     }
-
     function sendQuoteToContactForm(includePayment) {
       const dest = (document.getElementById('qqDest')?.value || '').trim();
       const email = (document.getElementById('qqEmail')?.value || '').trim();
       const methodLabel = includePayment ? getPaymentMethodLabel(selectedPayMethod) : '';
-
       closeModal('quickQuoteModal');
       closeModal('paymentModal');
-      jumpToContact('US$1 Quick Price Quote');
-
+      jumpToContact('US$1 Quick Paper');
       if (email) document.getElementById('cEmail').value = email;
       if (dest) document.getElementById('cDest').value = dest;
       document.getElementById('cMessage').value = buildLocalizedQuoteSummary(methodLabel);
     }
-
     function copyTextToClipboard(txt) {
       const t = PAYMENT_CHANNEL_TEXT[currentLang] || PAYMENT_CHANNEL_TEXT.en;
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -2564,12 +2565,10 @@
         alert(t.copiedAlert);
       }
     }
-
     function handleContactSubmit(e) {
       e.preventDefault();
-      alert('Thank you. Your inquiry has been prepared on screen — please also send via email (wzt0328@gmail.com), WeChat (21004498), or WhatsApp (+86 186 7616 5700) if your form endpoint is not yet connected.');
+      alert('Thank you. Your paper inquiry is ready — please also reach us directly via Email (wzt0328@gmail.com), WeChat (21004498), or WhatsApp (+86 186 7616 5700) for fastest FOB/CIF response.');
     }
-
     renderPaymentDetailPanel();
   </script>
 </body>
